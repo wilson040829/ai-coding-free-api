@@ -1,4 +1,1 @@
-{
-  "updatedAt": null,
-  "samples": []
-}
+{"updatedAt":"2026-11-26T09:27:59.612Z","samples":[{"at":"2026-11-26T09:27:59.612Z","sites":{"agentrouter":{"up":true,"blocked":false,"models":2,"latency":313},"docode":{"up":true,"blocked":false,"models":0,"latency":1738},"xingchi":{"up":true,"blocked":false,"models":0,"latency":758}}}]}
