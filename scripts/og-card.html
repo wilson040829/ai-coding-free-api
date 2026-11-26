@@ -1,0 +1,59 @@
+<!doctype html>
+<!--
+  分享卡片源文件：建议在本地或 CI 用无头 Chrome 截图导出为 docs/assets/og.png (1200x630)
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --bg: #090b10;
+    --card: #151a26;
+    --line: #242b3d;
+    --fg: #eef2fa;
+    --fg-dim: #9aa4bc;
+    --accent: #7c5cff;
+    --accent-2: #22d3ee;
+    --ok: #34d399;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative; padding: 64px 80px 56px; display: flex; flex-direction: column;
+    background:
+      radial-gradient(700px 420px at 8% -12%, rgba(124, 92, 255, 0.38), transparent 62%),
+      radial-gradient(640px 400px at 102% 4%, rgba(34, 211, 238, 0.26), transparent 58%),
+      var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", "Microsoft YaHei", sans-serif;
+  }
+  .top { display: flex; align-items: center; gap: 14px; font-size: 22px; color: var(--fg-dim); }
+  .badge { display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px; border-radius: 999px; background: rgba(21, 26, 38, 0.88); border: 1px solid var(--line); }
+  .live { width: 12px; height: 12px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 5px rgba(52, 211, 153, 0.18); }
+  h1 { margin-top: 46px; font-size: 86px; line-height: 1.08; font-weight: 800; letter-spacing: -1.5px; }
+  h1 .grad { background: linear-gradient(92deg, var(--accent) 0%, #a78bfa 45%, var(--accent-2) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { margin-top: 24px; font-size: 34px; line-height: 1.4; color: #c9cfe0; font-weight: 500; }
+  .en { margin-top: 12px; font-size: 24px; color: var(--fg-dim); }
+  .chips { margin-top: auto; display: flex; gap: 14px; flex-wrap: wrap; }
+  .chip { display: inline-flex; align-items: center; gap: 10px; padding: 11px 20px; border-radius: 14px; background: rgba(21, 26, 38, 0.9); border: 1px solid var(--line); font-size: 22px; color: var(--fg); }
+  .chip i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+  .url { margin-top: 28px; font: 500 22px/1 ui-monospace, monospace; color: var(--fg-dim); }
+  .url b { color: var(--fg); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <span class="badge"><span class="live"></span>实测可用 · 响应流畅 · 原生满血不降智</span>
+    <span class="badge">简体中文 · English</span>
+  </div>
+  <h1>AI Coding <span class="grad">Free API</span> 精选</h1>
+  <p class="sub">严选实测可用、满血不降智的 Claude Code / Codex 免费 API</p>
+  <p class="en">Verified Uptime, Smooth Latency &amp; Full-Strength AI Coding API Credits</p>
+  <div class="chips">
+    <span class="chip"><i style="background: var(--ok)"></i>推荐理由 · 注册门槛一目了然</span>
+    <span class="chip"><i style="background: var(--accent)"></i>交互筛选 · 按次 vs 按量横评</span>
+    <span class="chip"><i style="background: var(--accent-2)"></i>多客户端配置一键复制</span>
+  </div>
+  <p class="url"><b>wilson040829.github.io</b>/ai-coding-free-api</p>
+</body>
+</html>

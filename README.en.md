@@ -1,0 +1,114 @@
+# AI Coding Free API Directory
+
+[简体中文](README.md) · **English**
+
+Verified Uptime · Smooth Latency · Full-Strength Models — Curated Free API Credits for Claude Code, Codex & Cursor
+
+[Live Website](https://wilson040829.github.io/ai-coding-free-api/en/) · [GitHub Repo](https://github.com/wilson040829/ai-coding-free-api)
+
+Curated selection of 3 verified, responsive, full-strength AI coding API relays with genuine referral bonuses — no dead links, no watered-down models.
+
+**Snapshot updated:** 2026-11-26 09:21 UTC
+
+## Top Verified Providers
+
+| Provider | Status | First-day credits | Daily renewal | Threshold | Why We Recommend It | Claim Credits &amp; Register |
+| --- | --- | --- | --- | --- | --- | --- |
+| **AgentRouter** | Reachable | **$175** | $25/day · Daily check-in | GitHub &gt;= 1 yr or LinuxDO | Full-strength Claude Code daily driver: $175 first day + $25 daily check-in, fast native Anthropic &amp; OpenAI routes, no group required. | [Claim Credits &amp; Register](https://agentrouter.org/register?aff=rk8f) |
+| **DoCode** | Reachable | **300 site units (not USD)** | Free prize draw + top-up coupons | Email signup (no GitHub age limit) | Zero GitHub age barrier (email signup only), fast US direct mirror, and full-strength Claude &amp; GPT models with 1-click CC Switch import. | [Claim Credits &amp; Register](https://docode.cc/register?aff=DOds) |
+| **星驰管家** | Reachable | **$1000** | See dashboard | Telegram account (1-click Bot) | Massive $1,000 promotional credits via Telegram Bot with a 0.25x ultra-low multiplier and full-strength GPT6a access. | [Claim Credits &amp; Register](https://t.me/xingchi66bot?start=inv_6063051512) |
+
+**Combined first-day USD credits across 2 verified providers: $1175.**
+
+First-day total = signup + referral + first check-in. Site units (DoCode) are shown separately.
+
+## Quick Start
+
+1. Open the provider via our referral link above so your bonus credits apply automatically.
+2. Generate an API key in the dashboard.
+3. Copy the Claude Code or Codex config snippet (or run scripts/quickstart.sh).
+
+## AgentRouter
+
+> **Why We Recommend It:** Full-strength Claude Code daily driver: $175 first day + $25 daily check-in, fast native Anthropic & OpenAI routes, no group required.
+
+- **Best For:** Primary full-strength Claude Code usage | **Threshold:** GitHub >= 1 yr or LinuxDO
+- **First-day credits:** $175
+- **Signup:** $100
+- **Referral bonus:** $50
+- **Daily renewal:** $25/day · Daily check-in
+- **Status:** Reachable
+- **Snapshot updated:** 2026-11-26 09:21 UTC
+- **Notes:** 1+ yr GitHub or LinuxDO; 5 supported prompt languages
+
+[Claim Credits & Register](https://agentrouter.org/register?aff=rk8f) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/agentrouter/)
+
+### Registration Requirements
+
+Register via the referral link (keep aff=rk8f) using GitHub (1+ year old) or LinuxDO. Re-login once if credits do not appear immediately.
+
+### Key Caveats
+
+No SLA; only Chinese, English, French, German, and Russian prompts are allowed (other languages return HTTP 400).
+
+- Anthropic Base URL: `https://agentrouter.org`
+- OpenAI Base URL: `https://agentrouter.org/v1`
+## DoCode
+
+> **Why We Recommend It:** Zero GitHub age barrier (email signup only), fast US direct mirror, and full-strength Claude & GPT models with 1-click CC Switch import.
+
+- **Best For:** Instant newcomer onboarding & multi-model coding | **Threshold:** Email signup (no GitHub age limit)
+- **First-day credits:** 300 site units (not USD)
+- **Signup:** 50 site units (not USD)
+- **Referral bonus:** 250 site units (not USD)
+- **Daily renewal:** Free prize draw + top-up coupons
+- **Status:** Reachable
+- **Snapshot updated:** 2026-11-26 09:21 UTC
+- **Notes:** Site units != USD; fast US direct mirror included
+
+[Claim Credits & Register](https://docode.cc/register?aff=DOds) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/docode/)
+
+### Registration Requirements
+
+Sign up via email + verification + Turnstile (code: DOds). Verify the invite code field is filled before submitting.
+
+**Invite code (verify before submitting): `DOds`**
+
+### Key Caveats
+
+Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Treated as a paid relay after initial promotional credits.
+
+- Anthropic Base URL: `https://docode.cc`
+- OpenAI Base URL: `https://docode.cc/v1`
+## 星驰管家
+
+> **Why We Recommend It:** Massive $1,000 promotional credits via Telegram Bot with a 0.25x ultra-low multiplier and full-strength GPT6a access.
+
+- **Best For:** High-volume tasks & 0.25x low-cost runs | **Threshold:** Telegram account (1-click Bot)
+- **First-day credits:** $1000
+- **Claim via referral link:** $1000
+- **Daily renewal:** See dashboard
+- **Status:** Reachable
+- **Snapshot updated:** 2026-11-26 09:21 UTC
+- **Notes:** 0.25x multiplier; Telegram Bot onboarding
+
+[Claim Credits & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
+
+### Registration Requirements
+
+Open the referral link (keep start=inv_6063051512) in Telegram and press Start to register via @xingchi66bot.
+
+### Key Caveats
+
+API credentials, Base URL, and model IDs are managed directly inside the Telegram bot.
+
+
+## Disclosure & Safety
+
+- Links in this directory include referral parameters that unlock extra signup bonuses.
+- Do not send confidential company code or production secrets to third-party community proxies.
+- Respect provider terms; avoid multi-accounting or credit abuse.
+
+## Maintained by Automation
+
+Edit data/sites.json and data/referrals.json, then run npm test && npm run build.

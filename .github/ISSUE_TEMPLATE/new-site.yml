@@ -1,0 +1,36 @@
+name: 推荐新的免费 API 站点
+description: 提交一个可免费领取额度的 Claude Code / Codex / Cursor 公益站或中转站
+title: '[推荐] 站点名称'
+labels: [new-site]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 站点名称
+      placeholder: 例如 AgentRouter
+    validations:
+      required: true
+
+  - type: input
+    id: home
+    attributes:
+      label: 站点官网 / 注册页
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: input
+    id: bonus
+    attributes:
+      label: 新人免费额度与门槛
+      placeholder: 例如 注册送 $50，每日签到 $25；需邮箱或 GitHub 登录
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由 & 支持模型 / 协议
+      placeholder: 为什么推荐它？支持 Anthropic 还是 OpenAI 协议？
+    validations:
+      required: true

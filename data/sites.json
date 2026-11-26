@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "AI Coding Free API 精选导航",
+    "tagline": "实测可用 · 响应流畅 · 原生满血不降智 —— Claude Code / Codex / Cursor 精选免费 API 入口",
+    "keywords": [
+      "Claude Code 免费 API",
+      "Claude Code 不降智中转站",
+      "Codex 流畅可用 API",
+      "Cursor 免费 API",
+      "AI Coding 免费额度",
+      "公益站导航",
+      "Anthropic 原生中转",
+      "OpenAI 兼容网关",
+      "New API",
+      "AgentRouter",
+      "DoCode",
+      "星驰管家",
+      "free claude api",
+      "free ai coding api"
+    ],
+    "repoUrl": "https://github.com/wilson040829/ai-coding-free-api",
+    "pagesUrl": "https://wilson040829.github.io/ai-coding-free-api/",
+    "community": null
+  },
+  "sites": [
+    {
+      "id": "agentrouter",
+      "name": "AgentRouter",
+      "tier": "top",
+      "recommended": true,
+      "bestFor": "Claude Code 满血主力 · 高频日常编码",
+      "threshold": "GitHub 满 1 年 / LinuxDO",
+      "noGroup": true,
+      "recommendReason": "原生满血不降智 + 双协议直连超流畅！首日直接领 $175，每天签到再续 $25，免加群即开即用，稳定性第一梯队。",
+      "subtitle": "满血不降智主力站 · 首日 $175 + 每日签到 $25，双协议直连流畅不断供",
+      "remarks": "GitHub 满 1 年或 LinuxDO 登录；限中/英/法/德/俄提示词",
+      "credits": {
+        "signup": 100,
+        "invite": 50,
+        "dailyCheckin": 25,
+        "approx": false
+      },
+      "signupUrl": "https://agentrouter.org/register",
+      "homeUrl": "https://agentrouter.org",
+      "docsUrl": "https://agentrouter.org/docs/index.html",
+      "statusApi": "https://agentrouter.org/api/status",
+      "pricingApi": "https://agentrouter.org/api/pricing",
+      "mirrors": [
+        {
+          "label": "大陆高速备用域名",
+          "homeUrl": "https://ps.air-outer.com",
+          "signupUrl": "https://ps.air-outer.com/register"
+        }
+      ],
+      "tags": ["满血不降智", "长期可用", "响应流畅", "Claude Code", "Codex", "每日签到 $25"],
+      "highlights": [
+        "原生满血响应不降智：直连 Anthropic & OpenAI 双协议，拒绝廉价套壳，代码生成与长上下文推理稳定可靠",
+        "首日 $175 + 每日签到 $25：注册 $100 + 邀请奖励 $50 + 首签 $25，每天签到持续续命，真正能长期白嫖的主力站",
+        "双线接入极速流畅：自带大陆备用域名与十余种客户端官方教程，Claude Code / Codex / Cline / Cursor 复制配置秒连"
+      ],
+      "endpoints": {
+        "anthropic": "https://agentrouter.org",
+        "openai": "https://agentrouter.org/v1"
+      },
+      "register": {
+        "methods": ["GitHub OAuth", "LinuxDO OAuth"],
+        "requirements": [
+          "务必通过本页完整邀请链接注册{inviteSuffix}，否则拿不到额外 $50 邀请额度（事后无法补领）",
+          "使用 GitHub 登录需账号注册满 1 年，也可直接使用 LinuxDO 账号登录",
+          "注册成功后退出再重新登录一次，赠送额度即可刷新到账"
+        ]
+      },
+      "earnMore": [
+        "每日登录后台点击签到再领 $25",
+        "绑定邮箱参与官方不定期抽奖兑换码",
+        "邀请他人注册可获额外邀请奖励"
+      ],
+      "caveats": [
+        "请求语言放行中 / 英 / 法 / 德 / 俄五种语言，混入其它小语种会返回 400",
+        "纯公益站不承诺商业级 SLA，严禁批量小号刷量或倒卖额度"
+      ],
+      "community": [
+        "Discord: https://discord.gg/aYq5B4RW3",
+        "X: https://x.com/AgentRouter_0"
+      ]
+    },
+    {
+      "id": "docode",
+      "name": "DoCode",
+      "tier": "top",
+      "recommended": false,
+      "bestFor": "新人零门槛秒上手 · 美区直连超流畅",
+      "threshold": "邮箱秒注（免老 GitHub 号）",
+      "noGroup": true,
+      "recommendReason": "不卡 GitHub 号龄、邮箱直接开号！填码秒领 300 站内刀，Claude & GPT 满血不降智同架，配美区高速直连入口与一键导入。",
+      "subtitle": "新人零门槛直连站 · 邮箱秒注领 300 站内刀，Claude & GPT 满血同架不降智",
+      "remarks": "站内刀非美元（¥1≈25~50刀）；自带美区直连备用域",
+      "credits": {
+        "signup": 50,
+        "invite": 250,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "site-usd",
+        "dailyNote": "免费抽奖 + 充值优惠券"
+      },
+      "signupUrl": "https://docode.cc/register",
+      "inviteCode": "",
+      "homeUrl": "https://docode.cc",
+      "docsUrl": null,
+      "statusApi": "https://docode.cc/api/status",
+      "pricingApi": null,
+      "mirrors": [
+        {
+          "label": "直连美国高速入口",
+          "homeUrl": "https://api.docode.cc",
+          "signupUrl": "https://api.docode.cc/register"
+        }
+      ],
+      "tags": ["免老GitHub号", "美区高速流畅", "满血不降智", "Claude + GPT", "一键导入"],
+      "highlights": [
+        "零老号门槛秒注册：纯邮箱即可注册，填邀请码立加 250 站内刀（首日共 300 站内刀），新人立即可测",
+        "满血模型双协议同架：Claude（Sonnet / 按次 Opus）与 GPT pro/plus、Grok、Gemini 齐备，Anthropic 与 OpenAI 原生路由双开不降智",
+        "美区直连超流畅：额外提供 api.docode.cc 直连线路，后台支持 CC Switch / Cherry Studio 等客户端 deeplink 一键推入配置"
+      ],
+      "endpoints": {
+        "anthropic": "https://docode.cc",
+        "openai": "https://docode.cc/v1"
+      },
+      "modelsNote": "该站定价页需登录后查看（/api/pricing 鉴权）。主站访问慢或被墙时可直接切换直连备用入口 api.docode.cc，账号与额度完全互通。",
+      "register": {
+        "methods": ["邮箱 + 密码"],
+        "requirements": [
+          "通过本页邀请链接注册{inviteCodeSuffix}；提交前务必核对表单内「邀请码」栏已自动填入，漏填仅得 50 站内刀且无法补领",
+          "需邮箱验证码与 Cloudflare Turnstile 人机校验",
+          "如主域名加载慢，直接点下方「直连美国高速入口」注册登录，邀请码同样生效"
+        ]
+      },
+      "earnMore": [
+        "每日可在后台免费抽奖与领取充值优惠券",
+        "邀请好友注册可获站内拉新额度"
+      ],
+      "caveats": [
+        "「站内刀」为平台内计价单位（充值比例约 ¥1 = 25~50 刀），非美元现金，且部分分组按倍率扣费",
+        "免费额度用尽后属于付费中转站，适合新人零门槛体验与备用高速通道"
+      ],
+      "community": []
+    },
+    {
+      "id": "xingchi",
+      "name": "星驰管家",
+      "tier": "top",
+      "recommended": false,
+      "bestFor": "高频大用量 · 0.25 超低倍率畅跑",
+      "threshold": "Telegram 一键启动",
+      "noGroup": true,
+      "recommendReason": "邀请即领 $1000 超高额度 + 0.25 超低倍率！可用满血 GPT6a，Telegram 机器人一键开号、额度充足响应流畅不心疼。",
+      "subtitle": "Telegram 超高配额站 · 邀请即领 $1000，0.25 超低倍率满血畅用 GPT6a",
+      "remarks": "0.25 超低倍率；通过本页完整 TG 邀请链接一键领取",
+      "panel": "relay",
+      "credits": {
+        "signup": 1000,
+        "signupLabel": "通过本页邀请链接领取",
+        "invite": null,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "usd",
+        "note": "通过本页邀请链接启动 Telegram 机器人完成注册即可获得 $1000 超高体验额度。"
+      },
+      "signupUrl": "https://t.me/xingchi66bot",
+      "homeUrl": "https://t.me/xingchi66bot",
+      "docsUrl": null,
+      "statusApi": "https://t.me/xingchi66bot",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": ["超高额度 $1000", "0.25 超低倍率", "GPT6a 满血", "响应流畅", "Telegram"],
+      "highlights": [
+        "起步即享 $1000 大额度：告别抠抠搜搜算 Token，通过本页邀请链接注册直接发放 $1000，额度极其充裕",
+        "0.25 超低倍率更耐造：相当于官方价四折消耗，高频跑长对话、批量代码重构也不心疼",
+        "满血可用 GPT6a 且流畅稳定：全流程在 Telegram 机器人（@xingchi66bot）内完成注册与 Key 管理，免繁琐邮箱验证"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": null
+      },
+      "setup": {
+        "client": "机器人内一键获取",
+        "note": "在 Telegram 中完成注册后，直接在机器人菜单内一键查看接入 Base URL、API Key 与可用模型 ID。",
+        "steps": [
+          "点击上方邀请链接在 Telegram 中打开 @xingchi66bot{inviteSuffix}",
+          "点击 Start / 开始，按机器人提示完成一键注册即可看到 $1000 额度",
+          "在机器人菜单内获取接入地址、API Key 与 GPT6a 调用名，填入客户端即可开跑"
+        ]
+      },
+      "modelsSummary": "GPT6a",
+      "modelsNote": "可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。",
+      "faq": [
+        ["星驰管家的 $1000 额度怎么领取？", "在 Telegram 中打开本页完整邀请链接，保留邀请参数点击 Start / 开始即可按提示领取 $1000 额度。"],
+        ["星驰管家的 API 地址和 Key 在哪里看？", "注册成功后，直接在 @xingchi66bot 机器人内点击对应菜单即可获取 Base URL、API Key 与模型名称。"]
+      ],
+      "register": {
+        "methods": ["Telegram 机器人"],
+        "requirements": [
+          "需要 Telegram 客户端与 TG 账号",
+          "务必通过本页完整邀请链接启动 @xingchi66bot{inviteSuffix}，否则无法触发 $1000 邀请额度"
+        ]
+      },
+      "earnMore": [],
+      "caveats": [
+        "需使用 Telegram 访问并获取 API 凭证；实际模型名称与最新规则以机器人内公告为准"
+      ],
+      "community": []
+    }
+  ]
+}

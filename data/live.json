@@ -1,0 +1,229 @@
+{
+  "generatedAt": "2026-11-26T09:21:42.616Z",
+  "sites": [
+    {
+      "id": "agentrouter",
+      "checkedAt": "2026-11-26T09:21:40.916Z",
+      "apiOk": true,
+      "pricingOk": true,
+      "latencyMs": 1240,
+      "error": null,
+      "systemName": "Agent Router",
+      "version": "init-20261016-861e4557",
+      "registerOpen": null,
+      "passwordRegister": null,
+      "checkinEnabled": null,
+      "loginMethods": [
+        "GitHub",
+        "LinuxDO"
+      ],
+      "githubMinAccountAgeDays": null,
+      "quotaPerUnit": 500000,
+      "inviteeBonusUsd": 50,
+      "inviterBonusUsd": 50,
+      "topupEnabled": false,
+      "services": [],
+      "announcements": [
+        {
+          "id": 20,
+          "date": "2026-11-06",
+          "text": "## gpt-6-astra 限量供应通知 gpt-6-astra 已调整为限量供应，**每天北京时间上午 10:00 投放一次，用完即止**。 预计每天仍有 **18 小时以上**可用，具体以实际可用情况为准。"
+        },
+        {
+          "id": 19,
+          "date": "2026-10-24",
+          "text": "📢 重要通知 claude-opus-5.5 暂时下线，恢复时间另行通知。 gpt-6-astra 取消限量，现已全天候供应，欢迎随时使用。 gpt-6.1sol 不限量低倍率供应，建议优先使用。 📢 Important Notice claude-opus-5.5 is temporarily unavailable. Further updates will follow. gpt-6-astra is now unlimite"
+        },
+        {
+          "id": 18,
+          "date": "2026-10-19",
+          "text": "### 📢 供应调整公告 / Supply Adjustment Notice 即日起，**claude-opus-5-5** 模型将实行单独限量供应。每日于**北京时间 9:00**（对应 **UTC 1:00**）投放额度，**用完即止**。 Effective immediately, the **claude-opus-5-5** model will be supplied in limited quantities. Qu"
+        },
+        {
+          "id": 17,
+          "date": "2026-09-18",
+          "text": "【分组调整】 不当使用者（非编程用户或使用不支持客户端）将进入 **probation** 分组，**倍率翻倍**并动态更新，以减少浪费。请珍惜额度。 ✅支持客户端： claude-code⭐, codex⭐, openclaw, pi, opencode, ohmyopencode, kilo-code, roocode, cline, crush, droid, qwencode, hermes, zcode, qoder, kim"
+        },
+        {
+          "id": 16,
+          "date": "2026-08-28",
+          "text": "为保障服务长期运行，Claude 和 GPT 模型已调整为限量供应，每日分批次发放，用完即止。最新的投放时间为🕙北京时间10:00和19:00（对应UTC时间02:00和11:00），请大家注意时间变更，避免跑空。🕙 额度用完后会报错“402 Budget pool quota has been exhausted.”，等待下一批或切换至 DeepSeek即可继续使用。"
+        }
+      ],
+      "models": [
+        {
+          "name": "gpt-6.2-astra",
+          "ratio": 5,
+          "completionRatio": 5,
+          "fixedPrice": null,
+          "inputPerMTok": 10,
+          "outputPerMTok": 50,
+          "groups": [
+            "core",
+            "default",
+            "probation",
+            "svip",
+            "test"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "gpt-6.2-sol",
+          "ratio": 3.5,
+          "completionRatio": 5,
+          "fixedPrice": null,
+          "inputPerMTok": 7,
+          "outputPerMTok": 35,
+          "groups": [
+            "default",
+            "probation",
+            "svip",
+            "test",
+            "core"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        }
+      ],
+      "modelsSource": "public-api",
+      "defaults": {
+        "claude": null,
+        "openai": "gpt-6.2-astra"
+      },
+      "signup": {
+        "status": 200,
+        "ok": true,
+        "ms": 2096,
+        "attempts": 1,
+        "url": "https://agentrouter.org/register?aff=rk8f"
+      },
+      "mirrors": [
+        {
+          "homeUrl": "https://ps.air-outer.com",
+          "online": true
+        }
+      ],
+      "probeBlocked": false,
+      "online": true,
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": []
+    },
+    {
+      "id": "docode",
+      "checkedAt": "2026-11-26T09:21:41.092Z",
+      "apiOk": true,
+      "pricingOk": false,
+      "latencyMs": 2950,
+      "error": null,
+      "systemName": "DoCode",
+      "version": "",
+      "registerOpen": true,
+      "passwordRegister": true,
+      "checkinEnabled": false,
+      "loginMethods": [
+        "账号密码"
+      ],
+      "githubMinAccountAgeDays": null,
+      "quotaPerUnit": 500000,
+      "inviteeBonusUsd": null,
+      "inviterBonusUsd": null,
+      "topupEnabled": null,
+      "services": [],
+      "announcements": [
+        {
+          "id": 40,
+          "date": "2026-11-22",
+          "text": "新上架GPT【ultrafast】分组，8 倍速度极致体验。"
+        },
+        {
+          "id": 39,
+          "date": "2026-11-14",
+          "text": "gemini 3 系 4 系，不管是按量还是按次，都大部分时间无法使用，以后能正常使用会通知。"
+        },
+        {
+          "id": 38,
+          "date": "2026-11-12",
+          "text": "gemini由于大面积深度杀号，导致上游疯狂涨价，现在按次由原额度 2/次 涨至额度 3/次。"
+        },
+        {
+          "id": 37,
+          "date": "2026-11-08",
+          "text": "Claude特殊渠道受不可抗拒原因，倍率上调"
+        },
+        {
+          "id": 36,
+          "date": "2026-10-22",
+          "text": "Gemini Ultra分组上架，仅Gemini 4 Argon，高中低三档模型"
+        }
+      ],
+      "models": [],
+      "modelsSource": "login-required",
+      "defaults": {
+        "claude": null,
+        "openai": null
+      },
+      "signup": {
+        "status": 200,
+        "ok": true,
+        "ms": 1764,
+        "attempts": 1,
+        "url": "https://docode.cc/register?aff=DOds"
+      },
+      "mirrors": [
+        {
+          "homeUrl": "https://api.docode.cc",
+          "online": true
+        }
+      ],
+      "probeBlocked": false,
+      "online": true,
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": []
+    },
+    {
+      "id": "xingchi",
+      "checkedAt": "2026-11-26T09:21:39.682Z",
+      "apiOk": true,
+      "pricingOk": false,
+      "latencyMs": 1654,
+      "error": null,
+      "systemName": null,
+      "version": null,
+      "registerOpen": null,
+      "passwordRegister": null,
+      "checkinEnabled": null,
+      "loginMethods": [],
+      "githubMinAccountAgeDays": null,
+      "quotaPerUnit": null,
+      "inviteeBonusUsd": null,
+      "inviterBonusUsd": null,
+      "topupEnabled": null,
+      "services": [],
+      "announcements": [],
+      "models": [],
+      "modelsSource": "login-required",
+      "defaults": {
+        "claude": null,
+        "openai": null
+      },
+      "signup": {
+        "status": 200,
+        "ok": true,
+        "ms": 1967,
+        "attempts": 1,
+        "url": "https://t.me/xingchi66bot?start=inv_6063051512"
+      },
+      "mirrors": [],
+      "probeBlocked": false,
+      "online": true,
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "ai-coding-free-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Coding 免费 API 与公益中转站精选导航：推荐理由、自动测活、额度横评与一键接入配置",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "history": "node scripts/history.mjs",
+    "backfill": "node scripts/history.mjs --backfill",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "notify": "node scripts/notify.mjs",
+    "test": "node scripts/test.mjs",
+    "all": "npm test && npm run refresh && npm run history && npm run build && npm run check"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "free-api",
+    "ai-coding",
+    "new-api",
+    "anthropic-api",
+    "openai-api",
+    "llm-gateway",
+    "free-credits"
+  ],
+  "license": "MIT"
+}
