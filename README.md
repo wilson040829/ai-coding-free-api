@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-3%20%E7%AB%99-blue" alt="严选可用">
   <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-3%2F3-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--11--27%2008.40%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--11--27%2021.21%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center"><a href="https://wilson040829.github.io/ai-coding-free-api/"><b>🌐 交互式精选导航站（推荐）</b></a> · <a href="https://wilson040829.github.io/ai-coding-free-api/compare/">📊 按次 vs 按量横评</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/status/">🩺 可用性监控</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/changelog/">🗓 变动日志</a></p>
@@ -108,7 +108,7 @@ wire_api = "chat"
 | `gpt-6.2-astra` | 5 | $10 | $50 | openai |
 | `gpt-6.2-sol` | 3.5 | $7 | $35 | openai |
 
-**实时探测**：延迟 301 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 259 ms · 开放注册 — · 每日签到 —
 
 **备用入口**
 - 大陆高速备用域名：https://ps.air-outer.com/register?aff=rk8f
@@ -172,7 +172,7 @@ wire_api = "chat"
 
 > 该站定价页需登录后查看（/api/pricing 鉴权）。主站访问慢或被墙时可直接切换直连备用入口 api.docode.cc，账号与额度完全互通。
 
-**实时探测**：延迟 2358 ms · 开放注册 ✅ · 每日签到 ❌
+**实时探测**：延迟 1897 ms · 开放注册 ✅ · 每日签到 ❌
 
 **备用入口**
 - 直连美国高速入口：https://api.docode.cc/register?aff=DOds
@@ -212,7 +212,7 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 1348 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1257 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -220,7 +220,7 @@ wire_api = "chat"
 
 ## 🔔 自动更新与订阅
 
-GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 3 次快照，覆盖约 1 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
+GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 4 次快照，覆盖约 1.5 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
 
 ## 🤝 提交新站点 & 维护方式
 

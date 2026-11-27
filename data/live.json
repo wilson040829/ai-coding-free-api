@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-27T08:40:07.157Z",
+  "generatedAt": "2026-11-27T21:21:18.197Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-11-27T08:40:00.947Z",
+      "checkedAt": "2026-11-27T21:21:12.237Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 301,
+      "latencyMs": 259,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261016-861e4557",
@@ -96,7 +96,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1450,
+        "ms": 1121,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
@@ -125,10 +125,10 @@
     },
     {
       "id": "docode",
-      "checkedAt": "2026-11-27T08:39:57.054Z",
+      "checkedAt": "2026-11-27T21:21:08.190Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 2358,
+      "latencyMs": 1897,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -180,7 +180,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1702,
+        "ms": 1247,
         "attempts": 1,
         "url": "https://docode.cc/register?aff=DOds"
       },
@@ -198,10 +198,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-11-27T08:39:55.836Z",
+      "checkedAt": "2026-11-27T21:21:07.395Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1348,
+      "latencyMs": 1257,
       "error": null,
       "systemName": null,
       "version": null,
@@ -225,7 +225,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1348,
+        "ms": 1258,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
