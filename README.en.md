@@ -8,7 +8,7 @@ Verified Uptime · Smooth Latency · Full-Strength Models — Curated Free API C
 
 Curated selection of 3 verified, responsive, full-strength AI coding API relays with genuine referral bonuses — no dead links, no watered-down models.
 
-**Snapshot updated:** 2026-11-28 20:10 UTC
+**Snapshot updated:** 2026-11-29 07:32 UTC
 
 ## Top Verified Providers
 
@@ -63,7 +63,7 @@ No SLA; only Chinese, English, French, German, and Russian prompts are allowed (
 - **Referral bonus:** 250 site units (not USD)
 - **Daily renewal:** Free prize draw + top-up coupons
 - **Status:** Reachable
-- **Snapshot updated:** 2026-11-28 20:09 UTC
+- **Snapshot updated:** 2026-11-29 07:31 UTC
 - **Notes:** Site units != USD; fast US direct mirror included
 
 [Claim Credits & Register](https://docode.cc/register?aff=DOds) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/docode/)
@@ -89,7 +89,7 @@ Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Treated as
 - **Claim via referral link:** $1000
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
-- **Snapshot updated:** 2026-11-28 20:09 UTC
+- **Snapshot updated:** 2026-11-29 07:31 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Claim Credits & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
