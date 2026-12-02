@@ -15,6 +15,9 @@
       "AgentRouter",
       "DoCode",
       "星驰管家",
+      "OmniAI",
+      "Omniai 公益站",
+      "GPT-6 API",
       "free claude api",
       "free ai coding api"
     ],
@@ -209,6 +212,88 @@
         "需使用 Telegram 访问并获取 API 凭证；实际模型名称与最新规则以机器人内公告为准"
       ],
       "community": []
+    },
+    {
+      "id": "omniai",
+      "name": "OmniAI",
+      "tier": "solid",
+      "recommended": false,
+      "bestFor": "GPT-6 API 不限额体验 · 每日领兑换码",
+      "threshold": "社媒/群聊推广截图私聊 @omniai_cc 领码",
+      "noGroup": false,
+      "noAffiliateLink": true,
+      "recommendReason": "GPT-6 系列 API 免费不限额度与次数，配合领取中心（invite.omniai.cc）每日领额度兑换码，适合高频免费调用体验。",
+      "subtitle": "GPT-6 系列公益站 · 免费不限额 + 领取中心每日领额度兑换码",
+      "remarks": "站长 @omniai_cc；领取中心 invite.omniai.cc 每日可领兑换码",
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": "每日可在领取中心领额度兑换码",
+        "approx": false,
+        "unit": "tokens",
+        "note": "GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。"
+      },
+      "signupUrl": "https://sub.omniai.cc",
+      "homeUrl": "https://sub.omniai.cc",
+      "docsUrl": null,
+      "statusApi": "https://sub.omniai.cc/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": ["GPT-6 API", "免费不限额", "每日兑换码", "Sub2API", "公益站"],
+      "highlights": [
+        "GPT-6 系列 API 免费使用，不限调用额度与次数，专注写代码不被 Token 焦虑束缚",
+        "官方领取中心（https://invite.omniai.cc）支持每日领取额度兑换码，持续补充可用额度",
+        "新进群无邀请码时，在社媒或 AI 相关群聊完成一次推广（关键词：Omniai 公益站、GPT-6 API）并截图私聊站长 @omniai_cc 即可领取"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": null
+      },
+      "setup": {
+        "client": "控制台内查看",
+        "note": "注册登录后前往 sub.omniai.cc 控制台创建 API Key 并查看接入地址；每日兑换码可在 invite.omniai.cc 领取后到控制台兑换。",
+        "steps": [
+          "进站方 TG 群（https://t.me/omniai_zh）或在社媒 / AI 相关群聊发一次推广（文案自拟，包含关键词「Omniai 公益站」「GPT-6 API」；社媒禁外链时保存带链接图片发送），截图私聊站长 @omniai_cc 领邀请码",
+          "打开公益站网址 https://sub.omniai.cc 完成注册；每日可到领取中心 https://invite.omniai.cc 领取额度兑换码",
+          "登录控制台创建 API Key，按站内模型列表与接口说明配置客户端"
+        ],
+        "dashboardUrl": "https://sub.omniai.cc"
+      },
+      "modelsSummary": "GPT-6 系列",
+      "modelsNote": "主打 GPT-6 系列模型；具体模型名称、调用端点与实时公告请登录 https://sub.omniai.cc 控制台查看。",
+      "faq": [
+        [
+          "新进群没有 OmniAI 邀请码怎么领取？",
+          "请在社媒或 AI 相关群聊完成一次推广，文案自行编写并带上关键词「Omniai 公益站」「GPT-6 API」（社媒一般不允许发链接，可保存群内带链接图片发送），完成后截图私聊站长 @omniai_cc 领取。注意：拿到邀请码就删推广贴会直接禁用账号，需保留满三天后才可删帖。"
+        ],
+        [
+          "每日额度兑换码在哪里领取？",
+          "前往官方领取中心 https://invite.omniai.cc 即可每日领取额度兑换码，再到公益站 https://sub.omniai.cc 控制台兑换。"
+        ]
+      ],
+      "register": {
+        "methods": ["账号密码（启用邀请码）"],
+        "requirements": [
+          "公益站网址：https://sub.omniai.cc ｜ 站长 Telegram：@omniai_cc ｜ TG 群：https://t.me/omniai_zh",
+          "无邀请码的新用户请在社媒或 AI 相关群聊完成一次推广（文案自拟，须含关键词「Omniai 公益站」「GPT-6 API」）",
+          "注意：社媒一般不允许发链接，图片里有链接，保存群内带链接图片发送即可；完成后截图私聊站长 @omniai_cc 获取邀请码",
+          "获得邀请码就删推广贴的直接禁用账号，推广贴须保留满三天后才可删帖"
+        ]
+      },
+      "earnMore": [
+        "每日前往领取中心 https://invite.omniai.cc 领取额度兑换码"
+      ],
+      "caveats": [
+        "⚠️ 严禁领码即删帖：获得邀请码后三天内删除推广贴将被直接禁用账号，满三天后才可删帖",
+        "若访问领取中心 invite.omniai.cc 遇跳转异常，可在 TG 群 https://t.me/omniai_zh 查看最新通知或联系站长 @omniai_cc"
+      ],
+      "community": [
+        "公益站网址：https://sub.omniai.cc",
+        "每日额度兑换码领取中心：https://invite.omniai.cc",
+        "站长：@omniai_cc ｜ TG 群：https://t.me/omniai_zh"
+      ]
     }
   ]
 }

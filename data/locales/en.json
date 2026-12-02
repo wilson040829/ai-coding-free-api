@@ -22,7 +22,7 @@
     "submitText": "Know a fast, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 3 verified, responsive, full-strength AI coding API relays with genuine referral bonuses — no dead links, no watered-down models.",
+    "intro": "Curated selection of verified, responsive, full-strength AI coding API relays with genuine bonuses and transparent rules.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -120,6 +120,15 @@
       "notes": "API credentials, Base URL, and model IDs are managed directly inside the Telegram bot.",
       "signupLabel": "Claim via referral link",
       "remarks": "0.25x multiplier; Telegram Bot onboarding"
+    },
+    "omniai": {
+      "summary": "Free, unlimited GPT-6 API community relay (sub.omniai.cc) with daily credit redeem codes available at invite.omniai.cc.",
+      "bestFor": "Unlimited GPT-6 API & daily redeem codes",
+      "threshold": "Promo post + DM @omniai_cc for invite code",
+      "registration": "New members without an invite code: post once on social media or an AI group with keywords 'Omniai 公益站' and 'GPT-6 API' (save and send the promo image with link if direct URLs are blocked), then DM screenshot to @omniai_cc. Deleting the post before 3 days results in an immediate account ban.",
+      "notes": "Claim daily credit redeem codes at https://invite.omniai.cc and redeem on https://sub.omniai.cc. Maintainer: @omniai_cc. Keep promo posts live for at least 3 days.",
+      "dailyNote": "Daily credit codes at invite.omniai.cc",
+      "remarks": "Admin @omniai_cc; daily codes at invite.omniai.cc"
     }
   }
 }

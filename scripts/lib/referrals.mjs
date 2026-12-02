@@ -96,7 +96,7 @@ export function applyReferrals(sitesData, referralsData = null) {
 export function auditReferrals(sites) {
   const warnings = [];
   for (const s of sites) {
-    if (s.archived) continue;
+    if (s.archived || s.noAffiliateLink) continue;
     const param = extractInviteParam(s.signupUrl);
     if (!param && !s.inviteCode) {
       warnings.push(`${s.name} (${s.id})：当前为官网裸链，请在 data/referrals.json 填入你的专属邀请链接/邀请码`);

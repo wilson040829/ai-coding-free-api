@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T02:41:25.346Z",
+  "generatedAt": "2026-12-02T03:21:29.628Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-02T02:41:19.052Z",
-      "apiOk": false,
-      "pricingOk": false,
-      "latencyMs": 321,
-      "error": "invalid json",
+      "checkedAt": "2026-12-02T03:21:24.501Z",
+      "apiOk": true,
+      "pricingOk": true,
+      "latencyMs": 5483,
+      "error": null,
       "systemName": "Agent Router",
-      "version": "init-20261016-861e4557",
+      "version": "init-20261202-0ce81443",
       "registerOpen": null,
       "passwordRegister": null,
       "checkinEnabled": null,
@@ -52,12 +52,12 @@
       ],
       "models": [
         {
-          "name": "gpt-6.2-astra",
-          "ratio": 5,
-          "completionRatio": 5,
+          "name": "deepseek-v4.1-flash",
+          "ratio": 4,
+          "completionRatio": 4,
           "fixedPrice": null,
-          "inputPerMTok": 10,
-          "outputPerMTok": 50,
+          "inputPerMTok": 8,
+          "outputPerMTok": 32,
           "groups": [
             "core",
             "default",
@@ -66,44 +66,77 @@
             "test"
           ],
           "protocols": [
+            "openai",
+            "anthropic"
+          ]
+        },
+        {
+          "name": "gemini-4-carbon",
+          "ratio": 7,
+          "completionRatio": 5,
+          "fixedPrice": null,
+          "inputPerMTok": 14,
+          "outputPerMTok": 70,
+          "groups": [
+            "svip",
+            "test"
+          ],
+          "protocols": [
+            "gemini",
+            "openai"
+          ]
+        },
+        {
+          "name": "gemini-4-neon",
+          "ratio": 4,
+          "completionRatio": 5,
+          "fixedPrice": null,
+          "inputPerMTok": 8,
+          "outputPerMTok": 40,
+          "groups": [
+            "svip",
+            "test"
+          ],
+          "protocols": [
+            "gemini",
             "openai"
           ]
         },
         {
           "name": "gpt-6.2-sol",
-          "ratio": 3.5,
+          "ratio": 6,
           "completionRatio": 5,
           "fixedPrice": null,
-          "inputPerMTok": 7,
-          "outputPerMTok": 35,
+          "inputPerMTok": 12,
+          "outputPerMTok": 60,
           "groups": [
-            "default",
-            "probation",
             "svip",
             "test",
-            "core"
+            "core",
+            "default",
+            "probation"
           ],
           "protocols": [
             "openai"
           ]
         }
       ],
-      "modelsSource": "cached",
+      "modelsSource": "public-api",
       "defaults": {
         "claude": null,
-        "openai": "gpt-6.2-astra"
+        "openai": "gpt-6.2-sol"
       },
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1312,
+        "ms": 5197,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
       "mirrors": [
         {
           "homeUrl": "https://ps.air-outer.com",
-          "online": false
+          "online": true
         }
       ],
       "probeBlocked": false,
@@ -111,24 +144,15 @@
       "dataStale": true,
       "staleFrom": "2026-11-26T09:21:40.916Z",
       "staleFields": [
-        "systemName",
-        "version",
-        "loginMethods",
-        "quotaPerUnit",
-        "inviteeBonusUsd",
-        "inviterBonusUsd",
-        "topupEnabled",
-        "announcements",
-        "models",
-        "defaults"
+        "inviterBonusUsd"
       ]
     },
     {
       "id": "docode",
-      "checkedAt": "2026-12-02T02:41:14.649Z",
+      "checkedAt": "2026-12-02T03:21:20.906Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1861,
+      "latencyMs": 1858,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -180,7 +204,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1158,
+        "ms": 1353,
         "attempts": 1,
         "url": "https://docode.cc/register?aff=DOds"
       },
@@ -198,10 +222,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-02T02:41:13.542Z",
+      "checkedAt": "2026-12-02T03:21:20.762Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 938,
+      "latencyMs": 1732,
       "error": null,
       "systemName": null,
       "version": null,
@@ -225,9 +249,51 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 939,
+        "ms": 1695,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
+      },
+      "mirrors": [],
+      "probeBlocked": false,
+      "online": true,
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": []
+    },
+    {
+      "id": "omniai",
+      "checkedAt": "2026-12-02T03:21:21.117Z",
+      "apiOk": true,
+      "pricingOk": false,
+      "latencyMs": 1343,
+      "error": null,
+      "systemName": "OmniAi",
+      "version": "0.2.18",
+      "registerOpen": true,
+      "passwordRegister": true,
+      "checkinEnabled": null,
+      "loginMethods": [
+        "账号密码"
+      ],
+      "githubMinAccountAgeDays": null,
+      "quotaPerUnit": null,
+      "inviteeBonusUsd": null,
+      "inviterBonusUsd": null,
+      "topupEnabled": false,
+      "services": [],
+      "announcements": [],
+      "models": [],
+      "modelsSource": "login-required",
+      "defaults": {
+        "claude": null,
+        "openai": null
+      },
+      "signup": {
+        "status": 200,
+        "ok": true,
+        "ms": 1815,
+        "attempts": 1,
+        "url": "https://sub.omniai.cc"
       },
       "mirrors": [],
       "probeBlocked": false,

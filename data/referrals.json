@@ -1,5 +1,5 @@
 {
-  "_readme": "集中管理每个站点的启用状态与你的专属邀请链接。当前仅启用已配置好邀请链接的 3 个精选站（AgentRouter / DoCode / 星驰管家）。",
+  "_readme": "集中管理每个站点的启用状态与你的专属邀请链接。当前启用 AgentRouter / DoCode / 星驰管家 / OmniAI 共 4 个站点。",
   "sites": {
     "agentrouter": {
       "enabled": true,
@@ -66,7 +66,7 @@
       "mirrors": []
     },
     "omniai": {
-      "enabled": false,
+      "enabled": true,
       "signupUrl": "https://sub.omniai.cc",
       "inviteCode": "",
       "mirrors": []

@@ -6,9 +6,9 @@ Verified Uptime · Smooth Latency · Full-Strength Models — Curated Free API C
 
 [Live Website](https://wilson040829.github.io/ai-coding-free-api/en/) · [GitHub Repo](https://github.com/wilson040829/ai-coding-free-api)
 
-Curated selection of 3 verified, responsive, full-strength AI coding API relays with genuine referral bonuses — no dead links, no watered-down models.
+Curated selection of verified, responsive, full-strength AI coding API relays with genuine bonuses and transparent rules.
 
-**Snapshot updated:** 2026-12-02 02:41 UTC
+**Snapshot updated:** 2026-12-02 03:21 UTC
 
 ## Top Verified Providers
 
@@ -17,6 +17,7 @@ Curated selection of 3 verified, responsive, full-strength AI coding API relays 
 | **AgentRouter** | Reachable | **$175** | $25/day · Daily check-in | GitHub &gt;= 1 yr or LinuxDO | Full-strength Claude Code daily driver: $175 first day + $25 daily check-in, fast native Anthropic &amp; OpenAI routes, no group required. | [Claim Credits &amp; Register](https://agentrouter.org/register?aff=rk8f) |
 | **DoCode** | Reachable | **300 site units (not USD)** | Free prize draw + top-up coupons | Email signup (no GitHub age limit) | Zero GitHub age barrier (email signup only), fast US direct mirror, and full-strength Claude &amp; GPT models with 1-click CC Switch import. | [Claim Credits &amp; Register](https://docode.cc/register?aff=DOds) |
 | **星驰管家** | Reachable | **$1000** | See dashboard | Telegram account (1-click Bot) | Massive $1,000 promotional credits via Telegram Bot with a 0.25x ultra-low multiplier and full-strength GPT6a access. | [Claim Credits &amp; Register](https://t.me/xingchi66bot?start=inv_6063051512) |
+| **OmniAI** | Reachable | **See dashboard** | Daily credit codes at invite.omniai.cc | Promo post + DM @omniai_cc for invite code | Free, unlimited GPT-6 API community relay (sub.omniai.cc) with daily credit redeem codes available at invite.omniai.cc. | [Claim Credits &amp; Register](https://sub.omniai.cc) |
 
 **Combined first-day USD credits across 2 verified providers: $1175.**
 
@@ -63,7 +64,7 @@ No SLA; only Chinese, English, French, German, and Russian prompts are allowed (
 - **Referral bonus:** 250 site units (not USD)
 - **Daily renewal:** Free prize draw + top-up coupons
 - **Status:** Reachable
-- **Snapshot updated:** 2026-12-02 02:41 UTC
+- **Snapshot updated:** 2026-12-02 03:21 UTC
 - **Notes:** Site units != USD; fast US direct mirror included
 
 [Claim Credits & Register](https://docode.cc/register?aff=DOds) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/docode/)
@@ -89,7 +90,7 @@ Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Treated as
 - **Claim via referral link:** $1000
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
-- **Snapshot updated:** 2026-12-02 02:41 UTC
+- **Snapshot updated:** 2026-12-02 03:21 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Claim Credits & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -101,6 +102,27 @@ Open the referral link (keep start=inv_6063051512) in Telegram and press Start t
 ### Key Caveats
 
 API credentials, Base URL, and model IDs are managed directly inside the Telegram bot.
+
+## OmniAI
+
+> **Why We Recommend It:** Free, unlimited GPT-6 API community relay (sub.omniai.cc) with daily credit redeem codes available at invite.omniai.cc.
+
+- **Best For:** Unlimited GPT-6 API & daily redeem codes | **Threshold:** Promo post + DM @omniai_cc for invite code
+- **First-day credits:** See dashboard
+- **Daily renewal:** Daily credit codes at invite.omniai.cc
+- **Status:** Reachable
+- **Snapshot updated:** 2026-12-02 03:21 UTC
+- **Notes:** Admin @omniai_cc; daily codes at invite.omniai.cc
+
+[Claim Credits & Register](https://sub.omniai.cc) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
+
+### Registration Requirements
+
+New members without an invite code: post once on social media or an AI group with keywords 'Omniai 公益站' and 'GPT-6 API' (save and send the promo image with link if direct URLs are blocked), then DM screenshot to @omniai_cc. Deleting the post before 3 days results in an immediate account ban.
+
+### Key Caveats
+
+Claim daily credit redeem codes at https://invite.omniai.cc and redeem on https://sub.omniai.cc. Maintainer: @omniai_cc. Keep promo posts live for at least 3 days.
 
 
 ## Disclosure & Safety

@@ -323,8 +323,8 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
   </header>
 
   <section id="sites">
-    <h2>三家严选 · 为什么只留这三个？</h2>
-    <p class="hint">拒绝凑数与失效死链，严选实测<strong>可用、流畅、原生满血不降智</strong>的三条主力通道；支持按场景与协议快速筛选。</p>
+    <h2>${sites.length} 家严选 · 核心推荐入口</h2>
+    <p class="hint">拒绝凑数与失效死链，严选实测<strong>可用、流畅、原生满血不降智</strong>的优质通道；支持按场景与协议快速筛选。</p>
     ${quickPicks(sites)}
 
     <div class="toolbar" id="site-toolbar">

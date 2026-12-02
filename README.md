@@ -5,17 +5,17 @@
 <p align="center"><b>实测可用 · 响应流畅 · 原生满血不降智 —— Claude Code / Codex / Cursor 精选免费 API 入口</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-3%20%E7%AB%99-blue" alt="严选可用">
-  <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-3%2F3-brightgreen" alt="实测在线">
+  <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-4%20%E7%AB%99-blue" alt="严选可用">
+  <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-4%2F4-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--02%2002.41%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--02%2003.21%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center"><a href="https://wilson040829.github.io/ai-coding-free-api/"><b>🌐 交互式精选导航站（推荐）</b></a> · <a href="https://wilson040829.github.io/ai-coding-free-api/compare/">📊 按次 vs 按量横评</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/status/">🩺 可用性监控</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/changelog/">🗓 变动日志</a></p>
 
-## 🎯 三家严选 · 为什么只推这三个？（可用 · 流畅 · 不降智）
+## 🎯 4 家严选 · 为什么推荐它们？（可用 · 流畅 · 不降智）
 
-拒绝堆砌凑数与死链，只留实测**响应流畅、原生满血不降智、注册即拿高额福利**的三条主力路线：
+拒绝堆砌凑数与死链，严选实测**响应流畅、原生满血不降智、注册即享高额或免费额度**的优质入口：
 
 - **⚡ 满血主力首推 → [AgentRouter](https://agentrouter.org/register?aff=rk8f)**：原生满血不降智 + 双协议直连超流畅！首日直接领 $175，每天签到再续 $25，免加群即开即用，稳定性第一梯队。
 - **🎯 零门槛免老号 → [DoCode](https://docode.cc/register?aff=DOds)**：不卡 GitHub 号龄、邮箱直接开号！填码秒领 300 站内刀，Claude & GPT 满血不降智同架，配美区高速直连入口与一键导入。
@@ -28,6 +28,7 @@
 | **AgentRouter** | ⭐ 首推 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | GitHub 满 1 年 / LinuxDO | 原生满血不降智 + 双协议直连超流畅！首日直接领 $175，每天签到再续 $25，免加群即开即用，稳定性第一梯队。 | [立即注册 →](https://agentrouter.org/register?aff=rk8f) | 链接自带 |
 | **DoCode** | ⭐ 首推 | 🟢 在线 | **300 站内刀** | 免费抽奖 + 充值优惠券 | Anthropic + OpenAI | 邮箱秒注（免老 GitHub 号） | 不卡 GitHub 号龄、邮箱直接开号！填码秒领 300 站内刀，Claude &amp; GPT 满血不降智同架，配美区高速直连入口与一键导入。 | [立即注册 →](https://docode.cc/register?aff=DOds) | `DOds` |
 | **星驰管家** | ⭐ 首推 | 🟢 在线 | **$1000** | — | 机器人内一键获取 | Telegram 一键启动 | 邀请即领 $1000 超高额度 + 0.25 超低倍率！可用满血 GPT6a，Telegram 机器人一键开号、额度充足响应流畅不心疼。 | [立即注册 →](https://t.me/xingchi66bot?start=inv_6063051512) | 链接自带 |
+| **OmniAI** | 👍 备选 | 🟢 在线 | GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 | 每日可在领取中心领额度兑换码 | 控制台内查看 | 社媒/群聊推广截图私聊 @omniai_cc 领码 | GPT-6 系列 API 免费不限额度与次数，配合领取中心（invite.omniai.cc）每日领额度兑换码，适合高频免费调用体验。 | [立即注册 →](https://sub.omniai.cc) | — |
 
 > 2 个美元口径可注册站合计首日约 **$1175** 免费额度（另含 DoCode 另发 300 站内刀，属站内计价单位未并入美元合计）。
 
@@ -87,7 +88,7 @@ claude
 
 ```toml
 # Codex CLI (~/.codex/config.toml)
-model = "gpt-6.2-astra"
+model = "gpt-6.2-sol"
 model_provider = "agentrouter"
 
 [model_providers.agentrouter]
@@ -105,10 +106,12 @@ wire_api = "chat"
 
 | 模型 | 倍率 | 输入 / 1M | 输出 / 1M | 协议 |
 | :-- | :--: | :--: | :--: | :--: |
-| `gpt-6.2-astra` | 5 | $10 | $50 | openai |
-| `gpt-6.2-sol` | 3.5 | $7 | $35 | openai |
+| `deepseek-v4.1-flash` | 4 | $8 | $32 | openai / anthropic |
+| `gemini-4-carbon` | 7 | $14 | $70 | gemini / openai |
+| `gemini-4-neon` | 4 | $8 | $40 | gemini / openai |
+| `gpt-6.2-sol` | 6 | $12 | $60 | openai |
 
-**实时探测**：延迟 321 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 5483 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用域名：https://ps.air-outer.com/register?aff=rk8f
@@ -172,7 +175,7 @@ wire_api = "chat"
 
 > 该站定价页需登录后查看（/api/pricing 鉴权）。主站访问慢或被墙时可直接切换直连备用入口 api.docode.cc，账号与额度完全互通。
 
-**实时探测**：延迟 1861 ms · 开放注册 ✅ · 每日签到 ❌
+**实时探测**：延迟 1858 ms · 开放注册 ✅ · 每日签到 ❌
 
 **备用入口**
 - 直连美国高速入口：https://api.docode.cc/register?aff=DOds
@@ -212,7 +215,49 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 938 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1732 ms · 开放注册 — · 每日签到 —
+
+</details>
+
+---
+
+### 🟢 OmniAI · 👍 备选
+
+> **推荐理由**：GPT-6 系列 API 免费不限额度与次数，配合领取中心（invite.omniai.cc）每日领额度兑换码，适合高频免费调用体验。
+> **适合场景**：GPT-6 API 不限额体验 · 每日领兑换码 ｜ **门槛**：社媒/群聊推广截图私聊 @omniai_cc 领码
+
+<a href="https://sub.omniai.cc"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
+
+- GPT-6 系列 API 免费使用，不限调用额度与次数，专注写代码不被 Token 焦虑束缚
+- 官方领取中心（https://invite.omniai.cc）支持每日领取额度兑换码，持续补充可用额度
+- 新进群无邀请码时，在社媒或 AI 相关群聊完成一次推广（关键词：Omniai 公益站、GPT-6 API）并截图私聊站长 @omniai_cc 即可领取
+
+**额度**：GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 · 之后每天 **每日可在领取中心领额度兑换码**
+
+<details><summary><b>展开：注册要求 / 接入配置 / 避坑与实时数据</b></summary>
+
+**注册要求**
+- 公益站网址：https://sub.omniai.cc ｜ 站长 Telegram：@omniai_cc ｜ TG 群：https://t.me/omniai_zh
+- 无邀请码的新用户请在社媒或 AI 相关群聊完成一次推广（文案自拟，须含关键词「Omniai 公益站」「GPT-6 API」）
+- 注意：社媒一般不允许发链接，图片里有链接，保存群内带链接图片发送即可；完成后截图私聊站长 @omniai_cc 获取邀请码
+- 获得邀请码就删推广贴的直接禁用账号，推广贴须保留满三天后才可删帖
+
+**接入配置**
+> 注册登录后前往 sub.omniai.cc 控制台创建 API Key 并查看接入地址；每日兑换码可在 invite.omniai.cc 领取后到控制台兑换。
+
+1. 进站方 TG 群（https://t.me/omniai_zh）或在社媒 / AI 相关群聊发一次推广（文案自拟，包含关键词「Omniai 公益站」「GPT-6 API」；社媒禁外链时保存带链接图片发送），截图私聊站长 @omniai_cc 领邀请码
+2. 打开公益站网址 https://sub.omniai.cc 完成注册；每日可到领取中心 https://invite.omniai.cc 领取额度兑换码
+3. 登录控制台创建 API Key，按站内模型列表与接口说明配置客户端
+
+控制台入口：<https://sub.omniai.cc>
+
+**⚠️ 注意事项**
+- ⚠️ 严禁领码即删帖：获得邀请码后三天内删除推广贴将被直接禁用账号，满三天后才可删帖
+- 若访问领取中心 invite.omniai.cc 遇跳转异常，可在 TG 群 https://t.me/omniai_zh 查看最新通知或联系站长 @omniai_cc
+
+> 主打 GPT-6 系列模型；具体模型名称、调用端点与实时公告请登录 https://sub.omniai.cc 控制台查看。
+
+**实时探测**：延迟 1343 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -234,6 +279,6 @@ GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格�
 
 <p align="center"><b>如果对你有帮助，欢迎点个 ⭐ Star 收藏关注！</b></p>
 
-<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 流畅可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · New API · AgentRouter · DoCode · 星驰管家 · free claude api · free ai coding api</sub>
+<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 流畅可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · New API · AgentRouter · DoCode · 星驰管家 · OmniAI · Omniai 公益站 · GPT-6 API · free claude api · free ai coding api</sub>
 
 <!-- 本文件由 scripts/build.mjs 自动生成，请勿手改 -->
