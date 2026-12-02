@@ -6,6 +6,8 @@ AI Coding Free API 精选导航 的自动变动记录：站点上下线、额度
 
 > 只记录影响「值不值得注册」的字段；探测被 WAF 拦截时不记作掉线。
 
-_还没有记录到变动，首次 CI 刷新后会自动开始记录。_
+## 2026-12-02
+
+- 🆕 新收录 OmniAI：GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 <sub>03:22 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
