@@ -96,21 +96,21 @@
   },
   "sites": {
     "agentrouter": {
-      "summary": "Full-strength Claude Code daily driver: $175 first day + $25 daily check-in, fast native Anthropic & OpenAI routes, no group required.",
-      "bestFor": "Primary full-strength Claude Code usage",
+      "summary": "Live-listed DeepSeek-V4.1-Flash (Anthropic + OpenAI), GPT-6.2-Sol, and Gemini-4-Carbon/Neon; $175 first day + $25/day check-in.",
+      "bestFor": "DeepSeek-V4.1 / GPT-6.2 / Gemini-4 daily driver",
       "threshold": "GitHub >= 1 yr or LinuxDO",
       "registration": "Register via the referral link{inviteSuffixEn} using GitHub (1+ year old) or LinuxDO. Re-login once if credits do not appear immediately.",
-      "notes": "No SLA; only Chinese, English, French, German, and Russian prompts are allowed (other languages return HTTP 400).",
-      "remarks": "1+ yr GitHub or LinuxDO; 5 supported prompt languages"
+      "notes": "Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-flash supports Anthropic protocol for Claude Code. Prompts allow ZH/EN/FR/DE/RU only.",
+      "remarks": "1+ yr GitHub or LinuxDO; live models: DeepSeek-V4.1 / GPT-6.2 / Gemini-4"
     },
     "docode": {
-      "summary": "Zero GitHub age barrier (email signup only), fast US direct mirror, and full-strength Claude & GPT models with 1-click CC Switch import.",
+      "summary": "Zero GitHub age barrier (email signup only), fast US direct mirror, and GPT (ultrafast / Pro), Claude & Grok with 1-click CC Switch import.",
       "bestFor": "Instant newcomer onboarding & multi-model coding",
       "threshold": "Email signup (no GitHub age limit)",
       "registration": "Sign up via email + verification + Turnstile{inviteCodeSuffixEn}. Verify the invite code field is filled before submitting.",
-      "notes": "Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Treated as a paid relay after initial promotional credits.",
+      "notes": "Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Notices highlight new 8x-speed GPT ultrafast group and Claude channels; Gemini 3/4 is currently unstable.",
       "dailyNote": "Free prize draw + top-up coupons",
-      "remarks": "Site units != USD; fast US direct mirror included"
+      "remarks": "Site units != USD; GPT ultrafast & Claude"
     },
     "xingchi": {
       "summary": "Massive $1,000 promotional credits via Telegram Bot with a 0.25x ultra-low multiplier and full-strength GPT6a access.",

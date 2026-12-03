@@ -138,7 +138,12 @@ function siteCard(site, snap, idx) {
     sub
       ? null
       : snap?.models?.length
-        ? ['模型数量', `${snap.models.length} 个（${snap.models.slice(0, 3).map((m) => esc(m.name)).join('、')} 等）`]
+        ? [
+            '可用模型',
+            snap.models.length <= 5
+              ? snap.models.map((m) => `<code>${esc(m.name)}</code>`).join(' · ')
+              : `${snap.models.length} 个（${snap.models.slice(0, 3).map((m) => esc(m.name)).join('、')} 等）`,
+          ]
         : site.modelsSummary
           ? ['可用模型', `<b>${esc(site.modelsSummary)}</b>`]
           : null,

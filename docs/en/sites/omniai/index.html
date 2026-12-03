@@ -360,11 +360,30 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
       </div>
       <a class="btn btn-primary" href="https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512" target="_blank" rel="noopener">Claim Credits &amp; Register →</a>
       </header>
-    <section><h2>First-day credits</h2><dl class="kv"><dt>First-day credits</dt><dd><b>See dashboard</b></dd><dt>Daily renewal</dt><dd>Daily credit codes at invite.omniai.cc</dd><dt>Status</dt><dd>Reachable</dd><dt>Snapshot updated</dt><dd>2026-12-03 00:39 UTC</dd><dt>Notes</dt><dd>TG Bot @OmniAI_cc_Assistant_Bot; admin @omniai_cc</dd></dl></section>
+    <section><h2>First-day credits</h2><dl class="kv"><dt>First-day credits</dt><dd><b>See dashboard</b></dd><dt>Daily renewal</dt><dd>Daily credit codes at invite.omniai.cc</dd><dt>Status</dt><dd>Reachable</dd><dt>Public Model Snapshot</dt><dd>GPT-6 系列</dd><dt>Snapshot updated</dt><dd>2026-12-03 00:58 UTC</dd><dt>Notes</dt><dd>TG Bot @OmniAI_cc_Assistant_Bot; admin @omniai_cc</dd></dl></section>
     <section><h2>Registration Requirements</h2><p class="section-copy">Start the Telegram assistant via our referral link (keep start=ref_6063051512). New members without an invite code: post once on social media or an AI group with keywords 'Omniai 公益站' and 'GPT-6 API' (send the promo image if links are blocked), then DM screenshot to @omniai_cc. Keep the post up for at least 3 days.</p>
       </section>
     <section><h2>Key Caveats</h2><p class="section-copy">Console: https://sub.omniai.cc. Claim daily credit redeem codes at https://invite.omniai.cc. Maintainer: @omniai_cc. Deleting promo posts within 3 days causes an immediate ban.</p></section>
-    <section><h2>Client Setup</h2><p class="section-copy">Generate an API key in the dashboard. Anthropic base URLs do NOT include /v1; OpenAI-compatible clients include /v1.</p><p class="desc">通过 TG 助手完成引导并在 sub.omniai.cc 控制台创建 API Key、查看接入地址；每日兑换码可在 invite.omniai.cc 领取后到控制台兑换。</p><ol class="hl"><li>在 Telegram 中点击本页邀请链接启动助手 @OmniAI_cc_Assistant_Bot（保留 start=ref_6063051512），并可进入 TG 群 https://t.me/omniai_zh</li><li>无邀请码的新用户可在社媒或 AI 相关群聊发一次推广（文案自拟，包含关键词「Omniai 公益站」「GPT-6 API」；社媒禁外链时保存带链接图片发送），截图私聊站长 @omniai_cc 领邀请码</li><li>打开公益站网址 https://sub.omniai.cc 完成注册并登录控制台创建 API Key；每日可前往 https://invite.omniai.cc 领取额度兑换码</li></ol><p><a class="btn btn-ghost" href="https://sub.omniai.cc" target="_blank" rel="noopener">打开控制台 →</a></p></section>
+    <section><h2>Client Setup</h2><p class="section-copy">Generate an API key in the dashboard. Anthropic base URLs do NOT include /v1; OpenAI-compatible clients include /v1.</p><div class="tab-group">
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" aria-selected="true">Claude Code (Bash)</button><button class="tab-btn" type="button" role="tab" aria-selected="false">PowerShell</button><button class="tab-btn" type="button" role="tab" aria-selected="false">Codex CLI</button><button class="tab-btn" type="button" role="tab" aria-selected="false">OpenAI / Cursor</button></div>
+    <div class="tab-panel active"><pre><code>export ANTHROPIC_BASE_URL=https://sub.omniai.cc
+export ANTHROPIC_AUTH_TOKEN=你的_API_Key
+export ANTHROPIC_MODEL=&lt;登录后查看可用模型&gt;
+npm install -g @anthropic-ai/claude-code@latest &amp;&amp; claude</code></pre><button class="copy" type="button">复制配置</button></div><div class="tab-panel"><pre><code>$env:ANTHROPIC_BASE_URL = &quot;https://sub.omniai.cc&quot;
+$env:ANTHROPIC_AUTH_TOKEN = &quot;你的_API_Key&quot;
+$env:ANTHROPIC_MODEL = &quot;&lt;登录后查看可用模型&gt;&quot;
+claude</code></pre><button class="copy" type="button">复制配置</button></div><div class="tab-panel"><pre><code>model = &quot;&lt;登录后查看可用模型&gt;&quot;
+model_provider = &quot;omniai&quot;
+
+[model_providers.omniai]
+name = &quot;OmniAI&quot;
+base_url = &quot;https://sub.omniai.cc/v1&quot;
+env_key = &quot;OMNIAI_API_KEY&quot;
+wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">复制配置</button></div><div class="tab-panel"><pre><code># 通用客户端 (Cursor / Cherry Studio / OpenAI SDK)
+Base URL: https://sub.omniai.cc/v1
+API Key: 站点后台创建的 Key
+Model: &lt;登录后查看可用模型&gt;</code></pre><button class="copy" type="button">复制配置</button></div>
+  </div></section>
     <section><h2>Full Chinese Guide</h2><p><a href="https://wilson040829.github.io/ai-coding-free-api/sites/omniai/">Full Chinese Guide</a></p></section>
     </main><script>
 (function () {
@@ -424,7 +443,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 </script>
   <footer>
     <h2>Disclosure &amp; Safety</h2><ul><li>Links in this directory include referral parameters that unlock extra signup bonuses.</li><li>Do not send confidential company code or production secrets to third-party community proxies.</li><li>Respect provider terms; avoid multi-accounting or credit abuse.</li></ul>
-    <p>Snapshot updated: 2026-12-03 00:39 UTC · <a href="https://github.com/wilson040829/ai-coding-free-api">GitHub Repo</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/feed.xml">Atom Feed (ZH)</a></p>
+    <p>Snapshot updated: 2026-12-03 00:58 UTC · <a href="https://github.com/wilson040829/ai-coding-free-api">GitHub Repo</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/feed.xml">Atom Feed (ZH)</a></p>
   </footer>
 </div>
 </body>

@@ -6,8 +6,8 @@ import { esc } from './layout.mjs';
 export function renderClientTabs(site, snap, { compact = false } = {}) {
   const anth = site.endpoints?.anthropic;
   const oai = site.endpoints?.openai;
-  const cm = snap?.defaults?.claude ?? '<登录后查看可用模型>';
-  const om = snap?.defaults?.openai ?? '<登录后查看可用模型>';
+  const cm = snap?.defaults?.claude ?? site.defaultClaudeModel ?? '<登录后查看可用模型>';
+  const om = snap?.defaults?.openai ?? site.defaultOpenaiModel ?? '<登录后查看可用模型>';
 
   if (!anth && !oai) {
     const steps = site.setup?.steps ?? [];

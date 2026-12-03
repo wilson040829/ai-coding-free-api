@@ -183,6 +183,20 @@ export function blankSnapshot(site, { apiOk, pricingOk, latencyMs, error }) {
   };
 }
 
+/** 根据模型清单挑选 Claude Code (Anthropic) 与 OpenAI 协议的默认示例模型。 */
+export function defaultModels(models) {
+  return {
+    claude:
+      pickPreferred(models, /^claude/i) ??
+      pickPreferred((models ?? []).filter((m) => m.protocols?.includes('anthropic')), /./) ??
+      null,
+    openai:
+      pickPreferred(models, /^(gpt|o\d|glm|deepseek|qwen|kimi)/i) ??
+      pickPreferred(models, /./) ??
+      null,
+  };
+}
+
 export async function probeNewApi(site, get = fetchJson) {
   const [statusRes, pricingRes] = await Promise.all([
     get(site.statusApi),
@@ -223,10 +237,7 @@ export async function probeNewApi(site, get = fetchJson) {
     ].filter(Boolean),
   });
 
-  snapshot.defaults = {
-    claude: pickPreferred(snapshot.models, /^claude/i),
-    openai: pickPreferred(snapshot.models, /^(gpt|o\d|glm|deepseek|qwen|kimi)/i) ?? pickPreferred(snapshot.models, /./) ?? null,
-  };
+  snapshot.defaults = defaultModels(snapshot.models);
 
   return snapshot;
 }

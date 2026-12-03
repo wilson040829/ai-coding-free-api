@@ -54,6 +54,15 @@ function overviewTable(sites, liveById) {
           : `**${tableText(firstDayLabel(plan))}**`
         : plan.note ?? '站内公示';
     const daily = perDay(plan) ?? (l.checkinEnabled ? '支持签到' : l.checkinEnabled === false ? '无签到' : '—');
+    const models = sub
+      ? `${sub.estimates.length} 种`
+      : l.models?.length
+        ? l.models.length <= 4
+          ? l.models.map((m) => `\`${m.name}\``).join(' · ')
+          : `${l.models.length} 个可查`
+        : s.modelsSummary
+          ? `**${tableText(s.modelsSummary)}**`
+          : '登录后查看';
     const proto =
       [s.endpoints?.anthropic && 'Anthropic', s.endpoints?.openai && 'OpenAI'].filter(Boolean).join(' + ') ||
       s.setup?.client ||
@@ -71,14 +80,14 @@ function overviewTable(sites, liveById) {
     const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : refInLink ? ' 链接自带 |' : ' — |';
 
     return (
-      `| **${s.name}** | ${tier} | ${state} | ${first} | ${tableText(daily)} | ${proto} | ${tableText(threshold)} | ${tableText(reason)} | ${cta} |` +
+      `| **${s.name}** | ${tier} | ${state} | ${first} | ${tableText(daily)} | ${proto} | ${models} | ${tableText(threshold)} | ${tableText(reason)} | ${cta} |` +
       (hasCode ? code : '')
     );
   });
 
   return [
-    `| 站点 | 评级 | 状态 | 首日额度 | 每日续命 | 兼容协议 | 上手门槛 | 推荐理由 | 注册入口 |${hasCode ? ' 邀请码 |' : ''}`,
-    `| :-- | :--: | :--: | :--: | :--: | :--: | :-- | :-- | :--: |${hasCode ? ' :--: |' : ''}`,
+    `| 站点 | 评级 | 状态 | 首日额度 | 每日续命 | 兼容协议 | 可用模型 | 上手门槛 | 推荐理由 | 注册入口 |${hasCode ? ' 邀请码 |' : ''}`,
+    `| :-- | :--: | :--: | :--: | :--: | :--: | :-- | :-- | :-- | :--: |${hasCode ? ' :--: |' : ''}`,
     ...rows,
   ].join('\n');
 }

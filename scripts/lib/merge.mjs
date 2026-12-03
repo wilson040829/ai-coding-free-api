@@ -1,4 +1,4 @@
-import { pickPreferred, looksFiltered, STALE_WARN_HOURS } from './newapi.mjs';
+import { defaultModels, looksFiltered, STALE_WARN_HOURS } from './newapi.mjs';
 
 export const FRESH_ALWAYS = new Set([
   'id',
@@ -42,10 +42,7 @@ export function mergeSnapshot(fresh, old) {
   }
 
   if (reused.includes('models')) out.modelsSource = 'cached';
-  out.defaults = {
-    claude: pickPreferred(out.models, /^claude/i),
-    openai: pickPreferred(out.models, /^(gpt|o\d|glm|deepseek|qwen|kimi)/i) ?? pickPreferred(out.models, /./) ?? null,
-  };
+  out.defaults = defaultModels(out.models);
 
   const answered = Boolean(fresh.apiOk || fresh.signup?.ok);
   const dataFrom = old?.staleFrom ?? old?.checkedAt ?? null;

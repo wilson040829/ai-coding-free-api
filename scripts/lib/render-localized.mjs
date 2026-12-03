@@ -88,6 +88,11 @@ function siteView(site, snap, catalog) {
         ].filter(Boolean)
       : []),
     [ui.state, state],
+    snap?.models?.length
+      ? [ui.models, snap.models.map((m) => m.name).join(', ')]
+      : site.modelsSummary
+        ? [ui.models, site.modelsSummary]
+        : null,
     route.state === 'oauth' ? [ui.signup, interpolate(ui.oauth, { providers: route.oauth.join(' / ') })] : null,
     [ui.updated, date(snap?.staleFrom ?? snap?.checkedAt, ui)],
     site.remarks ? [ui.remarks, copy.remarks] : null,

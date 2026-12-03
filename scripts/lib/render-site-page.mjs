@@ -26,6 +26,11 @@ function factRows(site, snap) {
       : p.dailyNote ? ['每日续命', esc(p.dailyNote)] : null,
     site.bestFor ? ['适用场景', esc(site.bestFor)] : null,
     site.threshold ? ['注册门槛', esc(site.threshold)] : null,
+    snap?.models?.length
+      ? ['可用模型', snap.models.map((m) => `<code>${esc(m.name)}</code>`).join(' · ')]
+      : site.modelsSummary
+        ? ['可用模型', `<b>${esc(site.modelsSummary)}</b>`]
+        : null,
     p.inviter ? ['邀请人奖励', `$${p.inviter}`] : null,
     snap?.systemName ? ['站点名称', esc(snap.systemName)] : null,
     snap?.version ? ['面板版本', `<code>${esc(snap.version)}</code>`] : null,

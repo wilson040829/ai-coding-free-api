@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyReferrals, extractInviteParam, auditReferrals } from './lib/referrals.mjs';
 import { mergeSnapshot } from './lib/merge.mjs';
-import { pickPreferred, staleHours, STALE_WARN_HOURS, looksFiltered, isHttpsUrl } from './lib/newapi.mjs';
+import { defaultModels, pickPreferred, staleHours, STALE_WARN_HOURS, looksFiltered, isHttpsUrl } from './lib/newapi.mjs';
 import { creditPlan, usd, firstDayLabel, usdTotals } from './lib/credits.mjs';
 import { probeSite } from './lib/panels.mjs';
 import { diffSnapshots, majorOnly } from './lib/diff.mjs';
@@ -184,6 +184,13 @@ await test('五种面板适配器均可返回完整 blankSnapshot 结构', async
   assert.equal(r1.systemName, 'X1');
   assert.equal(r1.inviteeBonusUsd, 50);
   assert.equal(r1.defaults.claude, 'claude-sonnet-4-5');
+
+  const dm = defaultModels([
+    { name: 'gpt-6.2-sol', protocols: ['openai'] },
+    { name: 'deepseek-v4.1-flash', protocols: ['openai', 'anthropic'] },
+  ]);
+  assert.equal(dm.claude, 'deepseek-v4.1-flash');
+  assert.equal(dm.openai, 'gpt-6.2-sol');
 
   const r2 = await probeSite({ id: 'x2', panel: 'matrix', statusApi: 'https://m.test/api/health' }, async () => ({
     ok: true, ms: 40, json: { status: 'ok' },
