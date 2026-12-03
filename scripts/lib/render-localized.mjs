@@ -158,21 +158,29 @@ function siteMarkdown(v, { meta, catalog }) {
 export function renderLocalizedReadme({ meta, sites, live, catalog }) {
   const ui = catalog.ui;
   const items = views(sites, live, catalog);
-  const rows = items.map((v) => [
-    `**${md(v.site.name)}**`,
-    md(v.state),
-    v.shut ? `~~${md(v.first)}~~` : `**${md(v.first)}**`,
-    md(v.daily),
-    md(v.copy.threshold),
-    md(v.copy.summary),
-    `[${md(v.shut ? ui.visitClosed : ui.visit)}](${v.site.signupUrl})`,
-  ]);
+  const rows = items.map((v) => {
+    const models = v.snap?.models?.length
+      ? v.snap.models.slice(0, 4).map((m) => `\`${m.name}\``).join(' · ')
+      : v.site.modelsSummary
+        ? `**${md(v.site.modelsSummary)}**`
+        : ui.unpublished;
+    const cta = `[**${md(v.shut ? ui.visitClosed : ui.visit)} →**](${v.site.signupUrl})${v.site.inviteCode ? `<br><sub>Code: \`${v.site.inviteCode}\`</sub>` : ''}`;
+    return [
+      `[**${md(v.site.name)}**](${v.site.signupUrl})<br><sub>${md(v.copy.threshold)}</sub>`,
+      cta,
+      `${v.shut ? `~~${md(v.first)}~~` : `**${md(v.first)}**`}<br><sub>${md(v.daily)}</sub>`,
+      models,
+      md(v.copy.summary),
+    ];
+  });
   return [
     `# ${ui.title}`,
     '',
     readmeLanguages(catalog.locale),
     '',
     ui.tagline,
+    '',
+    items.map((v) => `[**👉 ${v.site.name}**](${v.site.signupUrl})`).join(' · '),
     '',
     `[${ui.website}](${meta.pagesUrl}${language(catalog.locale).path}) · [${ui.repository}](${meta.repoUrl})`,
     '',
@@ -183,7 +191,7 @@ export function renderLocalizedReadme({ meta, sites, live, catalog }) {
     '',
     `## ${ui.overview}`,
     '',
-    markdownTable([ui.site, ui.state, ui.firstDay, ui.daily, ui.threshold, ui.whyRecommend, ui.visit], rows),
+    markdownTable([ui.site, ui.visit, ui.firstDay, ui.models, ui.whyRecommend], rows),
     '',
     `**${totalsText(items, ui)}**`,
     '',
@@ -224,6 +232,9 @@ export function renderLocalizedHome({ meta, sites, live, css, catalog }) {
       ${paragraph(ui.intro)}
       <div class="pills"><span class="pill">${esc(ui.updated)}: <b>${esc(date(live?.generatedAt, ui))}</b></span></div>
       <p><strong>${esc(totalsText(items, ui))}</strong></p>
+      <div class="quick-links" aria-label="Direct Links">${items
+        .map((v) => `<a class="quick-link" href="${esc(v.site.signupUrl)}" target="_blank" rel="noopener">👉 ${esc(v.site.name)} <small>${esc(v.first)}</small></a>`)
+        .join('')}</div>
     </header>
     <section aria-labelledby="overview"><h2 id="overview">${esc(ui.overview)}</h2>
       ${paragraph(ui.totalsNote)}${paragraph(ui.dataNote)}

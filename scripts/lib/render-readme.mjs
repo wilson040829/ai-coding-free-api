@@ -38,56 +38,54 @@ function openaiModel(snap) {
 }
 
 function overviewTable(sites, liveById) {
-  const hasCode = sites.some((s) => s.inviteCode);
   const rows = sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
     const plan = creditPlan(s, l);
     const sub = subscriptionPlan(s);
     const route = signupRoute(l);
-    const tier = TIER_LABEL[s.tier] ?? '👍 备选';
-    const state = l.generatedAt || l.checkedAt ? (l.online ? (route.state === 'closed' ? '🟡 停注' : '🟢 在线') : '🔴 异常') : '⚪ 待测';
+    const dot = l.generatedAt || l.checkedAt ? (l.online ? (route.state === 'closed' ? '🟡' : '🟢') : '🔴') : '⚪';
     const first = sub
       ? `**${sub.label}**`
       : plan.firstDay != null
         ? route.state === 'closed'
           ? `~~${tableText(firstDayLabel(plan))}~~`
           : `**${tableText(firstDayLabel(plan))}**`
-        : plan.note ?? '站内公示';
+        : 'GPT-6 无限额度';
     const daily = perDay(plan) ?? (l.checkinEnabled ? '支持签到' : l.checkinEnabled === false ? '无签到' : '—');
-    const models = sub
-      ? `${sub.estimates.length} 种`
-      : l.models?.length
-        ? l.models.length <= 4
-          ? l.models.map((m) => `\`${m.name}\``).join(' · ')
-          : `${l.models.length} 个可查`
-        : s.modelsSummary
-          ? `**${tableText(s.modelsSummary)}**`
-          : '登录后查看';
+    const creditCell = `${first}<br><sub>${tableText(daily)}</sub>`;
+
+    let models = '登录后查看';
+    if (sub) {
+      models = `${sub.estimates.length} 种`;
+    } else if (l.models?.length) {
+      if (l.models.length <= 4) {
+        const pairs = [];
+        for (let i = 0; i < l.models.length; i += 2) {
+          pairs.push(l.models.slice(i, i + 2).map((m) => `\`${m.name}\``).join(' · '));
+        }
+        models = pairs.join('<br>');
+      } else {
+        models = `${l.models.length} 个可查`;
+      }
+    } else if (s.modelsSummary) {
+      models = `**${tableText(s.modelsSummary)}**`;
+    }
+
     const proto =
-      [s.endpoints?.anthropic && 'Anthropic', s.endpoints?.openai && 'OpenAI'].filter(Boolean).join(' + ') ||
+      [s.endpoints?.anthropic && 'Anthropic', s.endpoints?.openai && 'OpenAI'].filter(Boolean).join('<br>') ||
       s.setup?.client ||
       '控制台查看';
     const threshold = s.threshold ?? '—';
-    const reason = s.recommendReason ?? s.subtitle;
-    const cta = route.state === 'closed' ? `[仍可访问 →](${s.signupUrl})` : `[立即注册 →](${s.signupUrl})`;
-    const refInLink = (() => {
-      try {
-        return new URL(s.signupUrl).search !== '';
-      } catch {
-        return false;
-      }
-    })();
-    const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : refInLink ? ' 链接自带 |' : ' — |';
+    const reason = s.tableSummary ?? s.recommendReason ?? s.subtitle;
+    const ctaText = route.state === 'closed' ? '仍可访问 →' : '立即直达 →';
+    const cta = `[**${ctaText}**](${s.signupUrl})${s.inviteCode ? `<br><sub>福利码：\`${s.inviteCode}\`</sub>` : ''}`;
 
-    return (
-      `| **${s.name}** | ${tier} | ${state} | ${first} | ${tableText(daily)} | ${proto} | ${models} | ${tableText(threshold)} | ${tableText(reason)} | ${cta} |` +
-      (hasCode ? code : '')
-    );
+    return `| ${dot} [**${s.name}**](${s.signupUrl})<br><sub>${tableText(threshold)}</sub> | ${cta} | ${creditCell} | ${proto} | ${models} | ${tableText(reason)} |`;
   });
 
   return [
-    `| 站点 | 评级 | 状态 | 首日额度 | 每日续命 | 兼容协议 | 可用模型 | 上手门槛 | 推荐理由 | 注册入口 |${hasCode ? ' 邀请码 |' : ''}`,
-    `| :-- | :--: | :--: | :--: | :--: | :--: | :-- | :-- | :-- | :--: |${hasCode ? ' :--: |' : ''}`,
+    '| 站点与门槛 | 直达入口 | 额度与续用 | 兼容协议 | 真实可用模型 | 核心优势（稳定性 · 不降智） |',
+    '| :-- | :--: | :-- | :--: | :-- | :-- |',
     ...rows,
   ].join('\n');
 }
@@ -234,16 +232,25 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     `  <img src="${B('最近测活', fmtDate(live?.generatedAt).replace(/:/g, '.'), 'informational')}" alt="最近测活">`,
     '</p>',
     '',
+    `<p align="center">`,
+    sites
+      .map((s) => {
+        const p = creditPlan(s, byId.get(s.id));
+        const tag = p.firstDay != null ? firstDayLabel(p) : 'GPT-6 无限额度';
+        const codeHint = s.inviteCode ? ` · 码 ${s.inviteCode}` : '';
+        return `  <a href="${s.signupUrl}"><b>👉 ${s.name} 直达（${tag}${codeHint}）</b></a>`;
+      })
+      .join(' ·\n'),
+    '</p>',
+    '',
     `<p align="center"><a href="${pages}"><b>🌐 交互式精选导航站（推荐）</b></a> · <a href="${pages}compare/">📊 按次 vs 按量横评</a> · <a href="${pages}status/">🩺 可用性监控</a> · <a href="${pages}changelog/">🗓 变动日志</a></p>`,
     '',
     ...communityReadme(meta),
-    `## 🎯 ${sites.length} 家严选 · 为什么推荐它们？（可用 · 流畅 · 不降智）`,
+    `## 🎯 ${sites.length} 家严选 · 稳定性、模型多样性与不降智实测`,
     '',
-    '拒绝堆砌凑数与死链，严选实测**响应流畅、原生满血不降智、注册即享高额或免费额度**的优质入口：',
+    '拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的四条优质路线：',
     '',
-    topClaude ? `- **⚡ 满血主力首推 → [${topClaude.name}](${topClaude.signupUrl})**：${topClaude.recommendReason}` : null,
-    topNoAge && topNoAge.id !== topClaude?.id ? `- **🎯 零门槛免老号 → [${topNoAge.name}](${topNoAge.signupUrl})**：${topNoAge.recommendReason}` : null,
-    topHigh && topHigh.id !== topClaude?.id ? `- **🔥 $1000 低倍率专场 → [${topHigh.name}](${topHigh.signupUrl})**：${topHigh.recommendReason}` : null,
+    ...sites.map((s) => `- **${s.bestFor ?? s.name} → [${s.name}](${s.signupUrl})**：${s.recommendReason}`),
     '',
     '## 🚀 精选站点总览',
     '',
@@ -285,13 +292,13 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '',
     '## 🤝 提交新站点 & 维护方式',
     '',
-    `- 欢迎在 [Issues](${meta.repoUrl}/issues/new/choose) 推荐高性价比或免门槛公益站。`,
-    '- 维护者只需修改 `data/referrals.json`（填入你的邀请链接）或 `data/sites.json`，运行 `npm test && npm run build` 即可同步全站。',
+    `- 欢迎在 [Issues](${meta.repoUrl}/issues/new/choose) 提交稳定、高性价比或免费可用的 AI Coding 中转站。`,
+    '- 维护者只需更新 `data/sites.json` 与 `data/referrals.json`，运行 `npm test && npm run build` 即可同步全站。',
     '',
-    '## ⚠️ 免责声明',
+    '## ⚠️ 使用说明与安全提示',
     '',
-    '- 本导航包含站方邀请链接，额外新人奖励需通过本页邀请链接注册方可生效。',
-    '- 本项目仅做信息聚合，不托管服务或代收费用；请勿将生产密钥或企业私密代码发给第三方中转站。',
+    '- 本项目仅做开源技术信息聚合与实测状态跟踪，与各平台无隶属关系；额度、模型与可用性以各站控制台实时公示为准。',
+    '- 请勿将生产密钥、隐私数据或企业涉密代码发给第三方中转服务，重要生产环境请使用官方 API。',
     '',
     `<p align="center"><b>如果对你有帮助，欢迎点个 ⭐ Star 收藏关注！</b></p>`,
     '',

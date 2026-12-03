@@ -171,36 +171,29 @@ function siteCard(site, snap, idx) {
         <dl class="kv">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join('')}</dl>
         ${
           site.inviteCode
-            ? `<div class="invite-box"><span>邀请码（注册必填）：<code>${esc(site.inviteCode)}</code></span><button class="copy-code" type="button" data-copy="${esc(site.inviteCode)}">复制邀请码</button></div>`
+            ? `<div class="invite-box"><span>注册福利码（必填）：<code>${esc(site.inviteCode)}</code></span><button class="copy-code" type="button" data-copy="${esc(site.inviteCode)}">复制福利码</button></div>`
             : ''
         }
         ${renderClientTabs(site, snap, { compact: true })}
         <div class="mt-auto"></div>
         <a class="btn ${shut ? 'btn-ghost' : 'btn-primary'}" href="${esc(site.signupUrl)}" target="_blank" rel="noopener">${
-          shut ? `打开 ${esc(site.name)}（已停注）→` : `使用邀请链接注册 ${esc(site.name)} →`
+          shut ? `打开 ${esc(site.name)}（已停注）→` : `立即前往 ${esc(site.name)} →`
         }</a>
         <a class="btn btn-ghost" href="sites/${esc(site.id)}/">详情 / 模型价格 / 避坑指南 →</a>
       </article>`;
 }
 
 function quickPicks(sites) {
-  const agent = sites.find((s) => s.id === 'agentrouter') ?? sites[0];
-  const docode = sites.find((s) => s.id === 'docode') ?? sites[1];
-  const xingchi = sites.find((s) => s.id === 'xingchi') ?? sites[2];
-  const items = [
-    agent && { label: '⚡ 满血不降智 · 长期白嫖首选', site: agent },
-    docode && docode.id !== agent?.id && { label: '🎯 免老号秒注 · 美区直连流畅', site: docode },
-    xingchi && xingchi.id !== agent?.id && { label: '🔥 $1000 超大额 · 0.25 低倍率', site: xingchi },
-  ].filter(Boolean);
-  if (!items.length) return '';
-  return `<div class="picks">${items
-    .map(
-      ({ label, site }) => `<div class="pick-card">
+  if (!sites.length) return '';
+  return `<div class="picks">${sites
+    .map((site) => {
+      const label = site.bestFor ? `✨ ${site.bestFor}` : `✨ ${site.name}`;
+      return `<div class="pick-card">
       <span class="pick-label">${esc(label)}</span>
-      <a class="pick-name" href="${esc(site.signupUrl)}" target="_blank" rel="noopener">${esc(site.name)} →</a>
+      <a class="pick-name" href="${esc(site.signupUrl)}" target="_blank" rel="noopener">${esc(site.name)} 直达注册 →</a>
       <p class="pick-desc">${esc(site.recommendReason ?? site.subtitle)}</p>
-    </div>`,
-    )
+    </div>`;
+    })
     .join('')}</div>`;
 }
 
@@ -261,8 +254,8 @@ function recentSection(groups, history, activeIds) {
 }
 
 const FAQ = [
-  ['通过邀请链接注册有什么额外好处？', '多数站点的邀请奖励（如额外 $50、250 站内刀、600 积分）只在通过邀请链接注册的那一刻发放，直接打开官网裸链通常拿不到，且事后无法补录。'],
-  ['注册完余额没立即显示怎么办？', '部分公益站额度在登录态刷新时结算，退出账号重新登录一次即可；极少数需进站方群或机器人激活的站点已在卡片「门槛」中标出。'],
+  ['怎么领取完整的新手体验额度？', '通过本页各站直达入口注册即可自动关联完整新手额度；需要手动填福利码的站点（如 DoCode 福利码 DOds）提交注册前请确认表单已正确填入。'],
+  ['注册完余额没立即显示怎么办？', '部分站点额度会在登录态刷新时结算，退出账号重新登录一次即可显示；Telegram 机器人站点可在 Bot 菜单内查看。'],
   ['Claude Code 报 401 / Unauthorized？', '请核对三项：1) Anthropic Base URL 末尾不能带 /v1；2) API Key 是否复制完整；3) 所填模型名确实在该站当前可用清单里。'],
   ['不想影响原有的 Claude Pro/Max 官方订阅登录？', '环境变量优先级高于本地订阅登录。切回官方账号时执行 unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN ANTHROPIC_MODEL 后重开终端即可。'],
 ];
@@ -317,14 +310,17 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
       <span class="pill">数据更新 <b>${esc(live?.generatedAt ? fmt(live.generatedAt) : '待首次刷新')}</b></span>
     </div>
     <div class="cta-row">
-      ${
-        first
-          ? `<a class="btn btn-primary" href="${esc(first.signupUrl)}" target="_blank" rel="noopener">首推直达：注册 ${esc(first.name)} →</a>`
-          : `<a class="btn btn-primary" href="#sites">查看站点列表 →</a>`
-      }
+      <a class="btn btn-primary" href="#sites">查看 4 站实测与配置 →</a>
       <a class="btn btn-ghost" href="compare/">按次 vs 按量横评 →</a>
       <a class="btn btn-ghost" href="${esc(meta.repoUrl)}" target="_blank" rel="noopener">GitHub 仓库 ⭐</a>
     </div>
+    <div class="quick-links" aria-label="站点直达入口">${sites
+      .map((s) => {
+        const p = creditPlan(s, byId.get(s.id));
+        const badge = p.firstDay != null ? firstDayLabel(p) : 'GPT-6 无限额度';
+        return `<a class="quick-link" href="${esc(s.signupUrl)}" target="_blank" rel="noopener">👉 ${esc(s.name)} <small>${esc(badge)}</small></a>`;
+      })
+      .join('')}</div>
   </header>
 
   <section id="sites">

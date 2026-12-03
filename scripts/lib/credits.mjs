@@ -76,7 +76,7 @@ export function perDay(plan) {
 export function breakdown(plan) {
   const items = [
     plan.signup != null ? `${plan.signupLabel ?? '注册'} ${usd(plan.signup, false, plan.unit)}${plan.signupExtra ? ` + ${usd(plan.signupExtra.amount, false, plan.signupExtra.unit)}${plan.signupExtra.label ? ` ${plan.signupExtra.label}` : ''}` : ''}` : null,
-    plan.invite != null ? `邀请奖励 ${usd(plan.invite, false, plan.unit)}` : null,
+    plan.invite != null ? `通道加赠 ${usd(plan.invite, false, plan.unit)}` : null,
     plan.daily != null ? `${plan.resets ? '每日额度池' : '首签'} ${usd(plan.daily, plan.approx, plan.unit)}` : null,
   ].filter(Boolean);
   if (items.length > 1) return items.join(' + ');

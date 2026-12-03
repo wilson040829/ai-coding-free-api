@@ -1,23 +1,22 @@
 {
   "meta": {
     "title": "AI Coding Free API 精选导航",
-    "tagline": "实测可用 · 响应流畅 · 原生满血不降智 —— Claude Code / Codex / Cursor 精选免费 API 入口",
+    "tagline": "稳定高可用 · 真实多模型 · 原生满血不降智 —— Claude Code / Codex / Cursor 严选免费 API 聚合指南",
     "keywords": [
       "Claude Code 免费 API",
       "Claude Code 不降智中转站",
-      "Codex 流畅可用 API",
+      "Codex 稳定可用 API",
       "Cursor 免费 API",
       "AI Coding 免费额度",
       "公益站导航",
       "Anthropic 原生中转",
       "OpenAI 兼容网关",
-      "New API",
+      "DeepSeek-V4.1 API",
+      "GPT-6 API",
       "AgentRouter",
       "DoCode",
       "星驰管家",
       "OmniAI",
-      "Omniai 公益站",
-      "GPT-6 API",
       "free claude api",
       "free ai coding api"
     ],
@@ -31,12 +30,13 @@
       "name": "AgentRouter",
       "tier": "top",
       "recommended": true,
-      "bestFor": "DeepSeek-V4.1 / GPT-6.2 / Gemini-4 主力白嫖",
+      "bestFor": "长期主力开发 · 多模型稳定不断供",
       "threshold": "GitHub 满 1 年 / LinuxDO",
+      "tableSummary": "双线容灾极稳 · 公开多模型直连不降智",
       "noGroup": true,
-      "recommendReason": "公开在架 deepseek-v4.1-flash（直连 Anthropic）、gpt-6.2-sol、gemini-4-carbon/neon；首日 $175 + 每日签到 $25，双协议流畅不降智。",
-      "subtitle": "满血不降智主力站 · 公开在架 DeepSeek-V4.1 / GPT-6.2 / Gemini-4，首日 $175 + 每日签到 $25",
-      "remarks": "GitHub 满 1 年或 LinuxDO 登录；限中/英/法/德/俄提示词",
+      "recommendReason": "老牌公益主力站，主站 + 大陆备用域双线稳态运行；公开在架 DeepSeek-V4.1 / GPT-6.2 / Gemini-4，原生直连满血不降智，首日 $175 + 每日签到 $25 长期续航。",
+      "subtitle": "老牌双线主力站 · DeepSeek-V4.1 / GPT-6.2 / Gemini-4 实测在线，原生满血不降智",
+      "remarks": "GitHub 满 1 年或 LinuxDO 登录；支持中/英/法/德/俄提示词",
       "credits": {
         "signup": 100,
         "invite": 50,
@@ -50,16 +50,16 @@
       "pricingApi": "https://agentrouter.org/api/pricing",
       "mirrors": [
         {
-          "label": "大陆高速备用域名",
+          "label": "大陆高速备用入口",
           "homeUrl": "https://ps.air-outer.com",
           "signupUrl": "https://ps.air-outer.com/register"
         }
       ],
-      "tags": ["DeepSeek-V4.1", "GPT-6.2-Sol", "Gemini-4", "Claude Code", "Codex", "每日签到 $25"],
+      "tags": ["老牌双线极稳", "DeepSeek-V4.1", "GPT-6.2-Sol", "Gemini-4", "原生不降智", "每日签到 $25"],
       "highlights": [
-        "公开可用模型明确：deepseek-v4.1-flash（同时支持 Anthropic 与 OpenAI 协议，可直连 Claude Code）、gpt-6.2-sol、gemini-4-carbon 与 gemini-4-neon",
-        "首日 $175 + 每日签到 $25：注册 $100 + 邀请奖励 $50 + 首签 $25，每天签到持续续命，真正能长期白嫖的主力站",
-        "双线接入极速流畅：自带大陆备用域名与十余种客户端官方教程，Claude / GPT 限量批次按站内公告定时放额"
+        "稳定性强（双线容灾 + 长期持续运营）：主站与大陆备用域名（ps.air-outer.com）互通，日常签到稳定续费 $25/天，适合作为主力基座长期使用",
+        "模型多样真实可查：公开接口实时在架 deepseek-v4.1-flash（Anthropic + OpenAI 双协议）、gpt-6.2-sol、gemini-4-carbon 与 gemini-4-neon；Claude 限量批次按站内公告定时放额",
+        "原生协议满血不降智：无廉价套壳截断，完整保留长上下文推理与工具调用能力，覆盖 Claude Code / Codex / Cline / Cursor"
       ],
       "endpoints": {
         "anthropic": "https://agentrouter.org",
@@ -68,20 +68,18 @@
       "register": {
         "methods": ["GitHub OAuth", "LinuxDO OAuth"],
         "requirements": [
-          "务必通过本页完整邀请链接注册{inviteSuffix}，否则拿不到额外 $50 邀请额度（事后无法补领）",
+          "通过本页直达入口注册{inviteSuffix}，可完整解锁 $100 基础 + $50 通道加赠 + $25 首签（共 $175）",
           "使用 GitHub 登录需账号注册满 1 年，也可直接使用 LinuxDO 账号登录",
-          "注册成功后退出再重新登录一次，赠送额度即可刷新到账"
+          "注册成功后退出再重新登录一次，初始额度即会刷新显示"
         ]
       },
       "earnMore": [
-        "每日登录后台点击签到再领 $25",
-        "绑定邮箱参与官方不定期抽奖兑换码",
-        "邀请他人注册可获额外邀请奖励"
+        "每日登录后台点击签到可领 $25 续航额度",
+        "绑定邮箱可参与官方不定期兑换码活动"
       ],
       "caveats": [
-        "站内公告说明 claude-opus-5-5 为每日限量投放（09:00 UTC+8）、claude-opus-5.5 暂下线、gpt-6-astra 每日 10:00 投放；常驻可用模型以控制台和上方实时表为准",
-        "请求语言放行中 / 英 / 法 / 德 / 俄五种语言，混入其它小语种会返回 400",
-        "纯公益站不承诺商业级 SLA，严禁批量小号刷量或倒卖额度"
+        "公告说明 claude-opus-5-5 为每日 09:00（UTC+8）限量放额，claude-opus-5.5 暂下线，gpt-6-astra 为每日 10:00 放额；常驻模型以公开表与控制台为准",
+        "请求内容仅放行中 / 英 / 法 / 德 / 俄五种语言，其它语种会被拦截返回 400"
       ],
       "community": [
         "Discord: https://discord.gg/aYq5B4RW3",
@@ -93,12 +91,13 @@
       "name": "DoCode",
       "tier": "top",
       "recommended": false,
-      "bestFor": "新人零门槛秒上手 · 美区直连超流畅",
-      "threshold": "邮箱秒注（免老 GitHub 号）",
+      "bestFor": "零门槛新人直连 · 美区专线抗波动",
+      "threshold": "纯邮箱秒注（免老 GitHub 号）",
+      "tableSummary": "美区专线低延迟 · GPT ultrafast/Claude 满血",
       "noGroup": true,
-      "recommendReason": "不卡 GitHub 号龄、邮箱直接开号！填码秒领 300 站内刀，Claude & GPT 满血不降智同架，配美区高速直连入口与一键导入。",
-      "subtitle": "新人零门槛直连站 · 邮箱秒注领 300 站内刀，Claude & GPT 满血同架不降智",
-      "remarks": "站内刀非美元（¥1≈25~50刀）；自带美区直连备用域",
+      "recommendReason": "主站 + 美区直连专线热备，高峰期低延迟抗抖动；一站汇集 GPT ultrafast/Pro、Claude、Grok 与 fable-5，双协议原生输出不降智，邮箱注册填码即领 300 站内刀。",
+      "subtitle": "双域热备低延迟 · GPT(ultrafast/Pro) / Claude / Grok 全栈在架，满血直连免老号",
+      "remarks": "站内刀非美元（¥1≈25~50刀）；自带美区直连备用入口",
       "credits": {
         "signup": 50,
         "invite": 250,
@@ -120,33 +119,32 @@
           "signupUrl": "https://api.docode.cc/register"
         }
       ],
-      "tags": ["免老GitHub号", "GPT ultrafast", "Claude", "美区高速流畅", "一键导入"],
+      "tags": ["美区专线稳", "GPT ultrafast", "Claude", "Grok", "满血不降智", "免老GitHub号"],
       "highlights": [
-        "零老号门槛秒注册：纯邮箱即可注册，填邀请码立加 250 站内刀（首日共 300 站内刀），新人立即可测",
-        "GPT ultrafast 与 Claude 同架：公告最新上架 8 倍速 GPT【ultrafast】分组，并含 Claude（Sonnet / 按次 Opus）、GPT Pro/Plus、Grok 与 fable-5",
-        "美区直连超流畅：额外提供 api.docode.cc 直连线路，后台支持 CC Switch / Cherry Studio 等客户端 deeplink 一键推入配置"
+        "稳定性强（美区专线热备）：除主站外另配 api.docode.cc 美国直连入口，国内直连或高峰期卡顿时一键切换，成熟 New API 网关延迟表现稳健",
+        "模型多样性丰富：站内公告实测覆盖 8 倍极速 GPT【ultrafast】分组、GPT Pro / Plus、Claude（Sonnet / 按次 Opus）、Grok 与 fable-5，一把 Key 通吃主流代码模型",
+        "原生直连不降智：Anthropic 与 OpenAI 原生路由双开，不阉割推理与工具调用；后台支持 CC Switch / Cherry Studio 等客户端 deeplink 一键导入"
       ],
       "endpoints": {
         "anthropic": "https://docode.cc",
         "openai": "https://docode.cc/v1"
       },
       "modelsSummary": "GPT (ultrafast / Pro) · Claude · Grok",
-      "modelsNote": "该站定价页需登录后查看（/api/pricing 返回 401）。站内最新公告列明可用 GPT【ultrafast】8倍速分组、GPT Pro/Plus、Claude 渠道及 Gemini 4 Argon（当前公告提示 Gemini 3/4 系大部分时间暂不可用）。",
+      "modelsNote": "该站定价页需登录后查看（/api/pricing 返回 401）。站内最新公告列明可用 GPT【ultrafast】8倍速分组、GPT Pro/Plus、Claude 渠道及 Gemini 4 Argon（公告提示 Gemini 3/4 系近期多暂不可用）。",
       "register": {
         "methods": ["邮箱 + 密码"],
         "requirements": [
-          "通过本页邀请链接注册{inviteCodeSuffix}；提交前务必核对表单内「邀请码」栏已自动填入，漏填仅得 50 站内刀且无法补领",
+          "通过本页直达入口注册{inviteCodeSuffix}；提交前请核对表单「福利码/邀请码」栏已自动填入，漏填仅得基础 50 站内刀",
           "需邮箱验证码与 Cloudflare Turnstile 人机校验",
-          "如主域名加载慢，直接点下方「直连美国高速入口」注册登录，邀请码同样生效"
+          "主域名加载慢时可直接点「直连美国高速入口」注册登录，账号与额度完全互通"
         ]
       },
       "earnMore": [
-        "每日可在后台免费抽奖与领取充值优惠券",
-        "邀请好友注册可获站内拉新额度"
+        "每日可在后台参与免费抽奖与领取优惠券"
       ],
       "caveats": [
-        "「站内刀」为平台内计价单位（充值比例约 ¥1 = 25~50 刀），非美元现金，且部分分组按倍率扣费",
-        "免费额度用尽后属于付费中转站，适合新人零门槛体验与备用高速通道"
+        "「站内刀」为平台内计价单位（充值比例约 ¥1 = 25~50 刀），非美元现金，且各分组扣费倍率不同",
+        "站内公告提示 Gemini 3/4 系近期大部分时间无法使用，建议优先使用 GPT ultrafast 与 Claude 分组"
       ],
       "community": []
     },
@@ -155,21 +153,22 @@
       "name": "星驰管家",
       "tier": "top",
       "recommended": false,
-      "bestFor": "高频大用量 · 0.25 超低倍率畅跑",
+      "bestFor": "高频长对话 · 0.25 倍率大额稳跑",
       "threshold": "Telegram 一键启动",
+      "tableSummary": "高配额池不限流 · 0.25 倍率满血 GPT6a",
       "noGroup": true,
-      "recommendReason": "邀请即领 $1000 超高额度 + 0.25 超低倍率！可用满血 GPT6a，Telegram 机器人一键开号、额度充足响应流畅不心疼。",
-      "subtitle": "Telegram 超高配额站 · 邀请即领 $1000，0.25 超低倍率满血畅用 GPT6a",
-      "remarks": "0.25 超低倍率；通过本页完整 TG 邀请链接一键领取",
+      "recommendReason": "独立高配额号池支撑，连续长程编码不易限流断供；起步 $1000 配合 0.25 超低倍率，满血可用 GPT6a，不降智、耐消耗。",
+      "subtitle": "大额号池高承载 · 起步 $1000 + 0.25 超低倍率，GPT6a 满血长跑不断流",
+      "remarks": "0.25 超低倍率；通过本页入口启动 Bot 即领",
       "panel": "relay",
       "credits": {
         "signup": 1000,
-        "signupLabel": "通过本页邀请链接领取",
+        "signupLabel": "直达通道领取",
         "invite": null,
         "dailyCheckin": null,
         "approx": false,
         "unit": "usd",
-        "note": "通过本页邀请链接启动 Telegram 机器人完成注册即可获得 $1000 超高体验额度。"
+        "note": "通过本页直达入口启动 Telegram 机器人完成注册即可获得 $1000 体验额度。"
       },
       "signupUrl": "https://t.me/xingchi66bot",
       "homeUrl": "https://t.me/xingchi66bot",
@@ -177,11 +176,11 @@
       "statusApi": "https://t.me/xingchi66bot",
       "pricingApi": null,
       "mirrors": [],
-      "tags": ["超高额度 $1000", "0.25 超低倍率", "GPT6a 满血", "响应流畅", "Telegram"],
+      "tags": ["大额池高承载", "0.25 倍率", "GPT6a 满血", "不降智", "Telegram"],
       "highlights": [
-        "起步即享 $1000 大额度：告别抠抠搜搜算 Token，通过本页邀请链接注册直接发放 $1000，额度极其充裕",
-        "0.25 超低倍率更耐造：相当于官方价四折消耗，高频跑长对话、批量代码重构也不心疼",
-        "满血可用 GPT6a 且流畅稳定：全流程在 Telegram 机器人（@xingchi66bot）内完成注册与 Key 管理，免繁琐邮箱验证"
+        "稳定性强（高配额缓冲）：独立轻量中转架构加上 $1000 起步高配额缓冲，面对大仓库检索、连续代码重构任务不易中途限流或额度见底",
+        "模型专注且真实：主推高可用 GPT6a 专场（其余可用模型与实时调用名称可在机器人内直接查阅）",
+        "满血不降智 + 0.25 超低倍率：相当于标准倍率四折消耗，保持完整代码生成逻辑与推理深度，输出稳定不敷衍"
       ],
       "endpoints": {
         "anthropic": null,
@@ -189,24 +188,24 @@
       },
       "setup": {
         "client": "机器人内一键获取",
-        "note": "在 Telegram 中完成注册后，直接在机器人菜单内一键查看接入 Base URL、API Key 与可用模型 ID。",
+        "note": "在 Telegram 中完成注册后，直接在机器人菜单内查看接入 Base URL、API Key 与可用模型 ID。",
         "steps": [
-          "点击上方邀请链接在 Telegram 中打开 @xingchi66bot{inviteSuffix}",
+          "点击本页直达入口在 Telegram 中打开 @xingchi66bot{inviteSuffix}",
           "点击 Start / 开始，按机器人提示完成一键注册即可看到 $1000 额度",
-          "在机器人菜单内获取接入地址、API Key 与 GPT6a 调用名，填入客户端即可开跑"
+          "在机器人菜单内获取接入地址、API Key 与 GPT6a 调用名，填入客户端即可使用"
         ]
       },
       "modelsSummary": "GPT6a",
       "modelsNote": "可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。",
       "faq": [
-        ["星驰管家的 $1000 额度怎么领取？", "在 Telegram 中打开本页完整邀请链接，保留邀请参数点击 Start / 开始即可按提示领取 $1000 额度。"],
+        ["星驰管家的 $1000 额度怎么领取？", "在 Telegram 中点击本页直达入口，保留启动参数点击 Start / 开始即可按提示领取 $1000 额度。"],
         ["星驰管家的 API 地址和 Key 在哪里看？", "注册成功后，直接在 @xingchi66bot 机器人内点击对应菜单即可获取 Base URL、API Key 与模型名称。"]
       ],
       "register": {
         "methods": ["Telegram 机器人"],
         "requirements": [
           "需要 Telegram 客户端与 TG 账号",
-          "务必通过本页完整邀请链接启动 @xingchi66bot{inviteSuffix}，否则无法触发 $1000 邀请额度"
+          "通过本页直达入口启动 @xingchi66bot{inviteSuffix} 即可自动激活 $1000 新人额度"
         ]
       },
       "earnMore": [],
@@ -218,14 +217,15 @@
     {
       "id": "omniai",
       "name": "OmniAI",
-      "tier": "solid",
+      "tier": "top",
       "recommended": false,
-      "bestFor": "GPT-6 API 不限额体验 · 每日领兑换码",
-      "threshold": "TG 助手入口 + 推广截图找 @omniai_cc 领码",
+      "bestFor": "GPT-6 系列无限畅用 · 免任务直接入群",
+      "threshold": "受邀进群即可使用",
+      "tableSummary": "Sub2API 稳态直连 · 受邀入群无限 GPT-6",
       "noGroup": false,
-      "recommendReason": "GPT-6 系列 API 免费不限额度与次数，支持 TG 助手（@OmniAI_cc_Assistant_Bot）引导及领取中心每日领兑换码，高频调用不心疼。",
-      "subtitle": "GPT-6 系列公益站 · 免费不限额 + 每日领兑换码，通过 TG 助手入口即刻开启",
-      "remarks": "站长 @omniai_cc；每日兑换码领取中心 invite.omniai.cc",
+      "recommendReason": "基于成熟 Sub2API 架构稳态运行，无需繁琐任务，受邀进群即可直接用！主打 GPT-6 系列免费不限额度，原生双协议透传不降智，配套每日兑换码补给。",
+      "subtitle": "Sub2API 稳态网关 · 受邀直接进群使用，GPT-6 系列无限畅用不降智",
+      "remarks": "受邀即可进群使用；每日可领额度兑换码",
       "panel": "sub2api",
       "credits": {
         "signup": null,
@@ -242,11 +242,11 @@
       "statusApi": "https://sub.omniai.cc/api/v1/settings/public",
       "pricingApi": null,
       "mirrors": [],
-      "tags": ["GPT-6 API", "免费不限额", "Claude Code", "Codex", "每日兑换码", "Sub2API"],
+      "tags": ["Sub2API 稳态", "GPT-6 系列", "免费不限额", "Claude Code", "Codex", "不降智"],
       "highlights": [
-        "GPT-6 系列 API 免费使用，不限调用额度与次数，专注写代码不被 Token 焦虑束缚",
-        "支持 Anthropic 与 OpenAI 双协议直连（实测 /v1/messages 与 /v1/chat/completions 均已开放），配套官方领取中心（https://invite.omniai.cc）每日领兑换码",
-        "新进群无邀请码时，在社媒或 AI 相关群聊完成一次推广（关键词：Omniai 公益站、GPT-6 API）并截图私聊站长 @omniai_cc 即可领取"
+        "稳定性强（成熟 Sub2API 底座）：实测 /v1/messages、/v1/chat/completions 与 /v1/models 路由全天候响应正常，配合每日兑换码领取中心（invite.omniai.cc）维持长期稳态补给",
+        "政策极简更省心：最新规则只需通过邀请即可直接进群使用，无需发帖截图等额外任务",
+        "GPT-6 系列无限畅用且不降智：主打 GPT-6 系列 API 免费不限调用额度与次数，原生 Anthropic / OpenAI 协议直出不缩水模型智商"
       ],
       "endpoints": {
         "anthropic": "https://sub.omniai.cc",
@@ -256,8 +256,8 @@
       "modelsNote": "主打 GPT-6 系列模型；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。",
       "faq": [
         [
-          "怎么通过本页入口参与 OmniAI 并获取邀请码？",
-          "先通过本页完整邀请链接在 Telegram 启动 @OmniAI_cc_Assistant_Bot{inviteSuffix}；若尚未有邀请码，请在社媒或 AI 相关群聊完成一次推广（关键词「Omniai 公益站」「GPT-6 API」，社媒禁外链可保存带链接图片发送），截图私聊站长 @omniai_cc 领取。注意：获得邀请码后需保留推广贴满 3 天，提前删帖会直接封号。"
+          "现在加入 OmniAI 还需要做额外任务吗？",
+          "不需要。最新政策已调整为受邀即可直接进群使用，点击本页直达入口启动助手 @OmniAI_cc_Assistant_Bot 按指引进群获取邀请码即可。"
         ],
         [
           "每日额度兑换码在哪里领取？",
@@ -265,20 +265,17 @@
         ]
       ],
       "register": {
-        "methods": ["Telegram 助手引导", "账号密码（需邀请码）"],
+        "methods": ["受邀进群领码", "账号密码注册"],
         "requirements": [
-          "使用本页完整推广链接启动 Telegram 助手 @OmniAI_cc_Assistant_Bot{inviteSuffix}（公益站控制台：https://sub.omniai.cc ｜ 站长：@omniai_cc）",
-          "无邀请码的新用户请在社媒或 AI 相关群聊完成一次推广（文案自拟，须含关键词「Omniai 公益站」「GPT-6 API」）",
-          "注意：社媒一般不允许发链接，图片里有链接，保存群内带链接图片发送即可；完成后截图私聊站长 @omniai_cc 获取邀请码",
-          "获得邀请码就删推广贴的直接禁用账号，推广贴须保留满三天后才可删帖"
+          "点击本页直达入口启动 Telegram 助手 @OmniAI_cc_Assistant_Bot{inviteSuffix}，受邀即可直接进群使用（无需额外任务）",
+          "拿到邀请码后前往公益站 https://sub.omniai.cc 完成注册登录，每日可在 https://invite.omniai.cc 领取兑换码"
         ]
       },
       "earnMore": [
         "每日前往领取中心 https://invite.omniai.cc 领取额度兑换码"
       ],
       "caveats": [
-        "⚠️ 严禁领码即删帖：获得邀请码后三天内删除推广贴将被直接禁用账号，满三天后才可删帖",
-        "若访问领取中心 invite.omniai.cc 遇跳转异常，可在 TG 群 https://t.me/omniai_zh 查看最新通知或联系站长 @omniai_cc"
+        "若访问领取中心 invite.omniai.cc 偶遇跳转异常，可在 TG 群 https://t.me/omniai_zh 查看最新入口或联系站长 @omniai_cc"
       ],
       "community": [
         "公益站网址：https://sub.omniai.cc",

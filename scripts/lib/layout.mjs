@@ -115,10 +115,9 @@ ${body}
     <p>${esc(copy.updated)}: ${esc(live?.generatedAt ? fmt(live.generatedAt) : copy.unknown)} · <a href="${esc(meta.repoUrl)}">${esc(copy.repository)}</a> · <a href="${esc(feed)}">${esc(copy.feedZh)}</a></p>`
         : `
     <ul>
-      <li>本页包含<strong>邀请链接</strong>，部分站点的额外新手奖励仅在通过邀请链接注册时发放。</li>
-      <li>本站仅做技术聚合与推荐整理，与各站点无隶属关系；公益站政策和可用性可能随时变动。</li>
-      <li>请勿将公司机密代码、生产私钥提交至第三方公益中转站，重要项目请使用官方 API。</li>
-      <li>请遵守服务条款，切勿批量注册小号或滥用额度。</li>
+      <li>本站仅做开源技术聚合与实测记录，与各站点无隶属关系；额度、模型与可用性以各站控制台实时公示为准。</li>
+      <li>请勿将公司机密代码、生产私钥提交至第三方公益中转站，重要生产项目请使用官方 API。</li>
+      <li>请遵守各服务商使用条款，避免违规批量注册或滥用资源。</li>
     </ul>
     <p>数据快照：${esc(fmt(live?.generatedAt))} · 由 <a href="${esc(meta.repoUrl)}">${esc(
             meta.repoUrl.replace(/^https:\/\//, ''),

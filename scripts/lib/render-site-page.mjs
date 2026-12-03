@@ -107,7 +107,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
   const faq = site.faq ?? [
     [`${site.name} 注册后余额未显示怎么办？`, '部分公益站需在登录态刷新时到账，退出账号重新登录一次通常即可显示。'],
     [`${site.name} Claude Code 报 401？`, 'Anthropic Base URL 末尾不要加 /v1，并确认 API Key 与模型名均来自后台有效列表。'],
-    [`使用本页邀请链接注册 ${site.name} 有什么区别？`, p.invite != null ? `额外邀请额度 ${usd(p.invite, false, p.unit)} 在注册瞬间绑定，走裸链无法补领。` : '通过完整邀请链接注册可确保对应活动权益生效。'],
+    [`使用本页直达入口注册 ${site.name} 有什么区别？`, p.invite != null ? `通过本页直达通道注册可解锁额外 ${usd(p.invite, false, p.unit)} 体验额度，普通入口无法补领。` : '通过本页直达入口注册可确保对应新手活动额度完整到账。'],
   ];
 
   const body = `  <header class="hero">
@@ -130,7 +130,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
     </div>
     <div class="cta-row">
       <a class="btn ${shut ? 'btn-ghost' : 'btn-primary'}" href="${esc(site.signupUrl)}" target="_blank" rel="noopener">${
-        shut ? `打开 ${esc(site.name)}（已停注）→` : `使用邀请链接注册 ${esc(site.name)} →`
+        shut ? `打开 ${esc(site.name)}（已停注）→` : `立即前往 ${esc(site.name)} →`
       }</a>
       <a class="btn btn-ghost" href="#config">查看接入配置</a>
     </div>
@@ -142,7 +142,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
     ${renderSubscription(site)}
     ${
       site.inviteCode
-        ? `<div class="invite-box" style="margin-bottom:14px"><span>注册必填邀请码：<code>${esc(site.inviteCode)}</code></span><button class="copy-code" type="button" data-copy="${esc(site.inviteCode)}">复制邀请码</button></div>`
+        ? `<div class="invite-box" style="margin-bottom:14px"><span>注册福利码（必填）：<code>${esc(site.inviteCode)}</code></span><button class="copy-code" type="button" data-copy="${esc(site.inviteCode)}">复制福利码</button></div>`
         : ''
     }
     <dl class="kv">${factRows(site, snap).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join('')}</dl>

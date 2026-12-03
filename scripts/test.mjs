@@ -69,7 +69,7 @@ await test('applyReferrals 正确过滤 disabled 站点并覆盖邀请链接/邀
   assert.equal(out.sites[0].signupUrl, 'https://a.com/register?aff=XYZ');
   assert.equal(out.sites[0].inviteCode, 'XYZ');
   assert.equal(out.sites[0].mirrors[0].signupUrl, 'https://m.a.com/register?aff=XYZ');
-  assert.equal(out.sites[0].register.requirements[0], '注册（保留 aff=XYZ）（填邀请码 XYZ）');
+  assert.equal(out.sites[0].register.requirements[0], '注册（填码 XYZ）');
 });
 
 await test('auditReferrals 识别未填邀请参数的站点', () => {

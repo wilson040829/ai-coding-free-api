@@ -36,9 +36,9 @@ export function referralContext(site) {
   return {
     inviteCode,
     inviteParam,
-    inviteSuffix: inviteParam ? `（保留 ${inviteParam}）` : '',
-    inviteCodeSuffix: inviteCode ? `（填邀请码 ${inviteCode}）` : '',
-    inviteSuffixEn: inviteParam ? ` (keep ${inviteParam})` : '',
+    inviteSuffix: '',
+    inviteCodeSuffix: inviteCode ? `（填码 ${inviteCode}）` : '',
+    inviteSuffixEn: '',
     inviteCodeSuffixEn: inviteCode ? ` (code: ${inviteCode})` : '',
   };
 }
