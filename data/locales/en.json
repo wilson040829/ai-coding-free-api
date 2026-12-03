@@ -122,13 +122,13 @@
       "remarks": "0.25x multiplier; Telegram Bot onboarding"
     },
     "omniai": {
-      "summary": "Free, unlimited GPT-6 API community relay (sub.omniai.cc) with daily credit redeem codes available at invite.omniai.cc.",
+      "summary": "Free, unlimited GPT-6 API community relay (sub.omniai.cc) via Telegram assistant @OmniAI_cc_Assistant_Bot, with daily credit codes at invite.omniai.cc.",
       "bestFor": "Unlimited GPT-6 API & daily redeem codes",
-      "threshold": "Promo post + DM @omniai_cc for invite code",
-      "registration": "New members without an invite code: post once on social media or an AI group with keywords 'Omniai 公益站' and 'GPT-6 API' (save and send the promo image with link if direct URLs are blocked), then DM screenshot to @omniai_cc. Deleting the post before 3 days results in an immediate account ban.",
-      "notes": "Claim daily credit redeem codes at https://invite.omniai.cc and redeem on https://sub.omniai.cc. Maintainer: @omniai_cc. Keep promo posts live for at least 3 days.",
+      "threshold": "TG Assistant Bot + Promo post for invite code",
+      "registration": "Start the Telegram assistant via our referral link{inviteSuffixEn}. New members without an invite code: post once on social media or an AI group with keywords 'Omniai 公益站' and 'GPT-6 API' (send the promo image if links are blocked), then DM screenshot to @omniai_cc. Keep the post up for at least 3 days.",
+      "notes": "Console: https://sub.omniai.cc. Claim daily credit redeem codes at https://invite.omniai.cc. Maintainer: @omniai_cc. Deleting promo posts within 3 days causes an immediate ban.",
       "dailyNote": "Daily credit codes at invite.omniai.cc",
-      "remarks": "Admin @omniai_cc; daily codes at invite.omniai.cc"
+      "remarks": "TG Bot @OmniAI_cc_Assistant_Bot; admin @omniai_cc"
     }
   }
 }

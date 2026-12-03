@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T03:22:39.408Z",
+  "generatedAt": "2026-12-03T00:38:13.285Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-02T03:22:33.306Z",
-      "apiOk": false,
-      "pricingOk": false,
-      "latencyMs": 335,
-      "error": "invalid json",
+      "checkedAt": "2026-12-03T00:38:10.707Z",
+      "apiOk": true,
+      "pricingOk": true,
+      "latencyMs": 244,
+      "error": null,
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
       "registerOpen": null,
@@ -110,18 +110,18 @@
           "inputPerMTok": 12,
           "outputPerMTok": 60,
           "groups": [
-            "svip",
-            "test",
             "core",
             "default",
-            "probation"
+            "probation",
+            "svip",
+            "test"
           ],
           "protocols": [
             "openai"
           ]
         }
       ],
-      "modelsSource": "cached",
+      "modelsSource": "public-api",
       "defaults": {
         "claude": null,
         "openai": "gpt-6.2-sol"
@@ -129,14 +129,14 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1300,
+        "ms": 240,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
       "mirrors": [
         {
           "homeUrl": "https://ps.air-outer.com",
-          "online": false
+          "online": true
         }
       ],
       "probeBlocked": false,
@@ -144,24 +144,15 @@
       "dataStale": true,
       "staleFrom": "2026-11-26T09:21:40.916Z",
       "staleFields": [
-        "systemName",
-        "version",
-        "loginMethods",
-        "quotaPerUnit",
-        "inviteeBonusUsd",
-        "inviterBonusUsd",
-        "topupEnabled",
-        "announcements",
-        "models",
-        "defaults"
+        "inviterBonusUsd"
       ]
     },
     {
       "id": "docode",
-      "checkedAt": "2026-12-02T03:22:28.910Z",
+      "checkedAt": "2026-12-03T00:38:11.784Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1793,
+      "latencyMs": 1290,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -213,7 +204,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1107,
+        "ms": 579,
         "attempts": 1,
         "url": "https://docode.cc/register?aff=DOds"
       },
@@ -231,10 +222,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-02T03:22:27.904Z",
+      "checkedAt": "2026-12-03T00:38:11.135Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 968,
+      "latencyMs": 675,
       "error": null,
       "systemName": null,
       "version": null,
@@ -258,7 +249,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 965,
+        "ms": 752,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -271,10 +262,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-02T03:22:27.910Z",
+      "checkedAt": "2026-12-03T00:38:11.531Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 857,
+      "latencyMs": 680,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -300,9 +291,9 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 832,
+        "ms": 790,
         "attempts": 1,
-        "url": "https://sub.omniai.cc"
+        "url": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512"
       },
       "mirrors": [],
       "probeBlocked": false,

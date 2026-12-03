@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-4%20%E7%AB%99-blue" alt="严选可用">
   <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-4%2F4-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--02%2003.22%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--03%2000.38%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center"><a href="https://wilson040829.github.io/ai-coding-free-api/"><b>🌐 交互式精选导航站（推荐）</b></a> · <a href="https://wilson040829.github.io/ai-coding-free-api/compare/">📊 按次 vs 按量横评</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/status/">🩺 可用性监控</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/changelog/">🗓 变动日志</a></p>
@@ -28,7 +28,7 @@
 | **AgentRouter** | ⭐ 首推 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | GitHub 满 1 年 / LinuxDO | 原生满血不降智 + 双协议直连超流畅！首日直接领 $175，每天签到再续 $25，免加群即开即用，稳定性第一梯队。 | [立即注册 →](https://agentrouter.org/register?aff=rk8f) | 链接自带 |
 | **DoCode** | ⭐ 首推 | 🟢 在线 | **300 站内刀** | 免费抽奖 + 充值优惠券 | Anthropic + OpenAI | 邮箱秒注（免老 GitHub 号） | 不卡 GitHub 号龄、邮箱直接开号！填码秒领 300 站内刀，Claude &amp; GPT 满血不降智同架，配美区高速直连入口与一键导入。 | [立即注册 →](https://docode.cc/register?aff=DOds) | `DOds` |
 | **星驰管家** | ⭐ 首推 | 🟢 在线 | **$1000** | — | 机器人内一键获取 | Telegram 一键启动 | 邀请即领 $1000 超高额度 + 0.25 超低倍率！可用满血 GPT6a，Telegram 机器人一键开号、额度充足响应流畅不心疼。 | [立即注册 →](https://t.me/xingchi66bot?start=inv_6063051512) | 链接自带 |
-| **OmniAI** | 👍 备选 | 🟢 在线 | GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 | 每日可在领取中心领额度兑换码 | 控制台内查看 | 社媒/群聊推广截图私聊 @omniai_cc 领码 | GPT-6 系列 API 免费不限额度与次数，配合领取中心（invite.omniai.cc）每日领额度兑换码，适合高频免费调用体验。 | [立即注册 →](https://sub.omniai.cc) | — |
+| **OmniAI** | 👍 备选 | 🟢 在线 | GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 | 每日可在领取中心领额度兑换码 | 控制台内查看 | TG 助手入口 + 推广截图找 @omniai_cc 领码 | GPT-6 系列 API 免费不限额度与次数，支持 TG 助手（@OmniAI_cc_Assistant_Bot）引导及领取中心每日领兑换码，高频调用不心疼。 | [立即注册 →](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512) | 链接自带 |
 
 > 2 个美元口径可注册站合计首日约 **$1175** 免费额度（另含 DoCode 另发 300 站内刀，属站内计价单位未并入美元合计）。
 
@@ -111,7 +111,7 @@ wire_api = "chat"
 | `gemini-4-neon` | 4 | $8 | $40 | gemini / openai |
 | `gpt-6.2-sol` | 6 | $12 | $60 | openai |
 
-**实时探测**：延迟 335 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 244 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用域名：https://ps.air-outer.com/register?aff=rk8f
@@ -175,7 +175,7 @@ wire_api = "chat"
 
 > 该站定价页需登录后查看（/api/pricing 鉴权）。主站访问慢或被墙时可直接切换直连备用入口 api.docode.cc，账号与额度完全互通。
 
-**实时探测**：延迟 1793 ms · 开放注册 ✅ · 每日签到 ❌
+**实时探测**：延迟 1290 ms · 开放注册 ✅ · 每日签到 ❌
 
 **备用入口**
 - 直连美国高速入口：https://api.docode.cc/register?aff=DOds
@@ -215,7 +215,7 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 968 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 675 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -223,13 +223,13 @@ wire_api = "chat"
 
 ### 🟢 OmniAI · 👍 备选
 
-> **推荐理由**：GPT-6 系列 API 免费不限额度与次数，配合领取中心（invite.omniai.cc）每日领额度兑换码，适合高频免费调用体验。
-> **适合场景**：GPT-6 API 不限额体验 · 每日领兑换码 ｜ **门槛**：社媒/群聊推广截图私聊 @omniai_cc 领码
+> **推荐理由**：GPT-6 系列 API 免费不限额度与次数，支持 TG 助手（@OmniAI_cc_Assistant_Bot）引导及领取中心每日领兑换码，高频调用不心疼。
+> **适合场景**：GPT-6 API 不限额体验 · 每日领兑换码 ｜ **门槛**：TG 助手入口 + 推广截图找 @omniai_cc 领码
 
-<a href="https://sub.omniai.cc"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
+<a href="https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
 
 - GPT-6 系列 API 免费使用，不限调用额度与次数，专注写代码不被 Token 焦虑束缚
-- 官方领取中心（https://invite.omniai.cc）支持每日领取额度兑换码，持续补充可用额度
+- 支持通过 Telegram 助手（@OmniAI_cc_Assistant_Bot）直达入口（保留 start=ref_6063051512），配套官方领取中心（https://invite.omniai.cc）每日领额度兑换码
 - 新进群无邀请码时，在社媒或 AI 相关群聊完成一次推广（关键词：Omniai 公益站、GPT-6 API）并截图私聊站长 @omniai_cc 即可领取
 
 **额度**：GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 · 之后每天 **每日可在领取中心领额度兑换码**
@@ -237,17 +237,17 @@ wire_api = "chat"
 <details><summary><b>展开：注册要求 / 接入配置 / 避坑与实时数据</b></summary>
 
 **注册要求**
-- 公益站网址：https://sub.omniai.cc ｜ 站长 Telegram：@omniai_cc ｜ TG 群：https://t.me/omniai_zh
+- 使用本页完整推广链接启动 Telegram 助手 @OmniAI_cc_Assistant_Bot（保留 start=ref_6063051512）（公益站控制台：https://sub.omniai.cc ｜ 站长：@omniai_cc）
 - 无邀请码的新用户请在社媒或 AI 相关群聊完成一次推广（文案自拟，须含关键词「Omniai 公益站」「GPT-6 API」）
 - 注意：社媒一般不允许发链接，图片里有链接，保存群内带链接图片发送即可；完成后截图私聊站长 @omniai_cc 获取邀请码
 - 获得邀请码就删推广贴的直接禁用账号，推广贴须保留满三天后才可删帖
 
 **接入配置**
-> 注册登录后前往 sub.omniai.cc 控制台创建 API Key 并查看接入地址；每日兑换码可在 invite.omniai.cc 领取后到控制台兑换。
+> 通过 TG 助手完成引导并在 sub.omniai.cc 控制台创建 API Key、查看接入地址；每日兑换码可在 invite.omniai.cc 领取后到控制台兑换。
 
-1. 进站方 TG 群（https://t.me/omniai_zh）或在社媒 / AI 相关群聊发一次推广（文案自拟，包含关键词「Omniai 公益站」「GPT-6 API」；社媒禁外链时保存带链接图片发送），截图私聊站长 @omniai_cc 领邀请码
-2. 打开公益站网址 https://sub.omniai.cc 完成注册；每日可到领取中心 https://invite.omniai.cc 领取额度兑换码
-3. 登录控制台创建 API Key，按站内模型列表与接口说明配置客户端
+1. 在 Telegram 中点击本页邀请链接启动助手 @OmniAI_cc_Assistant_Bot（保留 start=ref_6063051512），并可进入 TG 群 https://t.me/omniai_zh
+2. 无邀请码的新用户可在社媒或 AI 相关群聊发一次推广（文案自拟，包含关键词「Omniai 公益站」「GPT-6 API」；社媒禁外链时保存带链接图片发送），截图私聊站长 @omniai_cc 领邀请码
+3. 打开公益站网址 https://sub.omniai.cc 完成注册并登录控制台创建 API Key；每日可前往 https://invite.omniai.cc 领取额度兑换码
 
 控制台入口：<https://sub.omniai.cc>
 
@@ -257,7 +257,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 系列模型；具体模型名称、调用端点与实时公告请登录 https://sub.omniai.cc 控制台查看。
 
-**实时探测**：延迟 857 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 680 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
