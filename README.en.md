@@ -8,7 +8,7 @@ Verified Uptime · Smooth Latency · Full-Strength Models — Curated Free API C
 
 Curated selection of verified, responsive, full-strength AI coding API relays with genuine bonuses and transparent rules.
 
-**Snapshot updated:** 2026-12-03 00:58 UTC
+**Snapshot updated:** 2026-12-03 01:00 UTC
 
 ## Top Verified Providers
 
@@ -66,7 +66,7 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - **Daily renewal:** Free prize draw + top-up coupons
 - **Status:** Reachable
 - **Public Model Snapshot:** GPT (ultrafast / Pro) · Claude · Grok
-- **Snapshot updated:** 2026-12-03 00:58 UTC
+- **Snapshot updated:** 2026-12-03 01:00 UTC
 - **Notes:** Site units != USD; GPT ultrafast & Claude
 
 [Claim Credits & Register](https://docode.cc/register?aff=DOds) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/docode/)
@@ -93,7 +93,7 @@ Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Notices hi
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Public Model Snapshot:** GPT6a
-- **Snapshot updated:** 2026-12-03 00:58 UTC
+- **Snapshot updated:** 2026-12-03 01:00 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Claim Credits & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -115,7 +115,7 @@ API credentials, Base URL, and model IDs are managed directly inside the Telegra
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Public Model Snapshot:** GPT-6 系列
-- **Snapshot updated:** 2026-12-03 00:58 UTC
+- **Snapshot updated:** 2026-12-03 01:00 UTC
 - **Notes:** TG Bot @OmniAI_cc_Assistant_Bot; admin @omniai_cc
 
 [Claim Credits & Register](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
