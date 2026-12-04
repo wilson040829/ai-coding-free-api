@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T07:31:03.863Z",
+  "generatedAt": "2026-12-04T07:58:13.550Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-03T07:30:57.861Z",
+      "checkedAt": "2026-12-04T07:58:07.258Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 285,
+      "latencyMs": 320,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
@@ -129,7 +129,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 950,
+        "ms": 1380,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
@@ -158,10 +158,10 @@
     },
     {
       "id": "docode",
-      "checkedAt": "2026-12-03T07:30:53.529Z",
+      "checkedAt": "2026-12-04T07:58:03.104Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1609,
+      "latencyMs": 2066,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -213,7 +213,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 976,
+        "ms": 1324,
         "attempts": 1,
         "url": "https://docode.cc/register?aff=DOds"
       },
@@ -231,10 +231,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-03T07:30:52.689Z",
+      "checkedAt": "2026-12-04T07:58:01.833Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 927,
+      "latencyMs": 1011,
       "error": null,
       "systemName": null,
       "version": null,
@@ -258,7 +258,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 934,
+        "ms": 1007,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -271,10 +271,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-03T07:30:52.407Z",
+      "checkedAt": "2026-12-04T07:58:01.865Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 594,
+      "latencyMs": 927,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -300,7 +300,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 922,
+        "ms": 1007,
         "attempts": 1,
         "url": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512"
       },
