@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-4%20%E7%AB%99-blue" alt="严选可用">
   <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-4%2F4-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--04%2020.54%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--05%2007.52%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center">
@@ -119,7 +119,7 @@ wire_api = "chat"
 | `gemini-4-neon` | 4 | $8 | $40 | gemini / openai |
 | `gpt-6.2-sol` | 6 | $12 | $60 | openai |
 
-**实时探测**：延迟 258 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 329 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用入口：https://ps.air-outer.com/register?aff=rk8f
@@ -183,7 +183,7 @@ wire_api = "chat"
 
 > 该站定价页需登录后查看（/api/pricing 返回 401）。站内最新公告列明可用 GPT【ultrafast】8倍速分组、GPT Pro/Plus、Claude 渠道及 Gemini 4 Argon（公告提示 Gemini 3/4 系近期多暂不可用）。
 
-**实时探测**：延迟 1573 ms · 开放注册 ✅ · 每日签到 ❌
+**实时探测**：延迟 2226 ms · 开放注册 ✅ · 每日签到 ❌
 
 **备用入口**
 - 直连美国高速入口：https://api.docode.cc/register?aff=DOds
@@ -223,7 +223,7 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 857 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1381 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -282,7 +282,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 系列模型；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
 
-**实时探测**：延迟 569 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 1257 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -290,7 +290,7 @@ wire_api = "chat"
 
 ## 🔔 自动更新与订阅
 
-GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 18 次快照，覆盖约 8.5 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
+GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 19 次快照，覆盖约 8.9 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
 
 最近变动：
 - `2026-12-02` 🆕 新收录 OmniAI：GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。
