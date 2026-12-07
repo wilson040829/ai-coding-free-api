@@ -213,7 +213,7 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
   const cov = coverage(history ?? { samples: [] });
 
   const topClaude = sites.find((s) => s.id === 'agentrouter') ?? sites[0];
-  const topNoAge = sites.find((s) => s.id === 'docode') ?? sites[1];
+  const topNoAge = sites.find((s) => s.id === 'omniai') ?? sites[1];
   const topHigh = sites.find((s) => s.id === 'xingchi') ?? sites[2];
 
   const head = [

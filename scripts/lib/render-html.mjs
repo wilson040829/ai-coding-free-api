@@ -254,7 +254,7 @@ function recentSection(groups, history, activeIds) {
 }
 
 const FAQ = [
-  ['怎么领取完整的新手体验额度？', '通过本页各站直达入口注册即可自动关联完整新手额度；需要手动填福利码的站点（如 DoCode 福利码 DOds）提交注册前请确认表单已正确填入。'],
+  ['怎么领取完整的新手体验额度？', '通过本页各站直达入口注册即可自动关联完整新手体验额度；如个别站点另有邀请码要求，提交注册前请确认表单已正确填入。'],
   ['注册完余额没立即显示怎么办？', '部分站点额度会在登录态刷新时结算，退出账号重新登录一次即可显示；Telegram 机器人站点可在 Bot 菜单内查看。'],
   ['Claude Code 报 401 / Unauthorized？', '请核对三项：1) Anthropic Base URL 末尾不能带 /v1；2) API Key 是否复制完整；3) 所填模型名确实在该站当前可用清单里。'],
   ['不想影响原有的 Claude Pro/Max 官方订阅登录？', '环境变量优先级高于本地订阅登录。切回官方账号时执行 unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN ANTHROPIC_MODEL 后重开终端即可。'],

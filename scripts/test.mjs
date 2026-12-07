@@ -226,7 +226,7 @@ await test('diffSnapshots 与 history 统计正确', () => {
 console.log('\n5. 仓库完整性、去原作者硬编码、双语与页面渲染校验');
 await test('仓库内无原项目作者硬编码残余，且配置与译文完整一致', async () => {
   const { meta, sites } = await loadCatalog(ROOT);
-  assert.equal(sites.length, 5);
+  assert.equal(sites.length, 4);
   assert.equal(meta.community, null);
   assert.match(meta.repoUrl, /wilson040829\/ai-coding-free-api/);
 

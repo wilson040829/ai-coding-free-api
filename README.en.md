@@ -4,27 +4,26 @@
 
 Verified Uptime · Authentic Multi-Model Coverage · Full-Strength Quality — Curated Free API Gateways for Claude Code, Codex & Cursor
 
-[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 DoCode**](https://docode.cc/register?aff=DOds) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512) · [**👉 BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)
+[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [**👉 BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)
 
 [Live Website](https://wilson040829.github.io/ai-coding-free-api/en/) · [GitHub Repo](https://github.com/wilson040829/ai-coding-free-api)
 
-Curated selection of 5 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
+Curated selection of 4 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
 
-**Snapshot updated:** 2026-12-07 01:50 UTC
+**Snapshot updated:** 2026-12-07 03:34 UTC
 
 ## Verified Providers
 
 | Provider | Open &amp; Register | First-day credits | Available Models | Stability &amp; Model Highlights |
 | --- | --- | --- | --- | --- |
 | [**AgentRouter**](https://agentrouter.org/register?aff=rk8f)<br><sub>GitHub &gt;= 1 yr or LinuxDO</sub> | [**Open &amp; Register →**](https://agentrouter.org/register?aff=rk8f) | **$175**<br><sub>$25/day · Daily check-in</sub> | `deepseek-v4.1-flash` · `gemini-4-carbon` · `gemini-4-neon` · `gpt-6.2-sol` | Dual-route reliability (main + mainland mirror) with live DeepSeek-V4.1-Flash, GPT-6.2-Sol, and Gemini-4-Carbon/Neon; full-strength native output, $175 first day + $25/day. |
-| [**DoCode**](https://docode.cc/register?aff=DOds)<br><sub>Email signup (no GitHub age limit)</sub> | [**Open &amp; Register →**](https://docode.cc/register?aff=DOds)<br><sub>Code: `DOds`</sub> | **300 site units (not USD)**<br><sub>Free prize draw + top-up coupons</sub> | **GPT (ultrafast / Pro) · Claude · Grok** | Dual-domain failover with fast US direct mirror; hosts GPT (8x ultrafast / Pro), Claude, Grok &amp; fable-5 with full-strength native routing and zero GitHub age barrier. |
 | [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram account (1-click Bot)</sub> | [**Open &amp; Register →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>See dashboard</sub> | **GPT6a** | High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength GPT6a. |
-| [**OmniAI**](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512)<br><sub>Invite link to join group directly</sub> | [**Open &amp; Register →**](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; invite-to-join directly for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc. |
+| [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>Direct web registration (no tasks)</sub> | [**Open &amp; Register →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc. |
 | [**BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)<br><sub>One-click Telegram Bot start (overseas site)</sub> | [**Open &amp; Register →**](https://t.me/bansosgratis_bot?start=ref_6063051512) | **600M tokens**<br><sub>500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)</sub> | **claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017** | Fast overseas gateway (bansos.gratis / BG Bot) with zero-degradation full-strength inference — highlights claude-fable-5.2 (fable5.2) plus 600M initial tokens and 500M weekly renewal. |
 
 **Combined first-day USD credits across 2 open providers: $1175.**
 
-First-day total = signup + channel bonus + first check-in. Site units (DoCode) are shown separately.
+First-day total = signup + channel bonus + first check-in. Site-specific units and token quotas are shown separately.
 
 ## Quick Start
 
@@ -58,34 +57,6 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 
 - Anthropic Base URL: `https://agentrouter.org`
 - OpenAI Base URL: `https://agentrouter.org/v1`
-## DoCode
-
-> **Stability & Model Highlights:** Dual-domain failover with fast US direct mirror; hosts GPT (8x ultrafast / Pro), Claude, Grok & fable-5 with full-strength native routing and zero GitHub age barrier.
-
-- **Best For:** Zero-barrier onboarding & US direct low latency | **Threshold:** Email signup (no GitHub age limit)
-- **First-day credits:** 300 site units (not USD)
-- **Signup:** 50 site units (not USD)
-- **Channel bonus:** 250 site units (not USD)
-- **Daily renewal:** Free prize draw + top-up coupons
-- **Status:** Reachable
-- **Available Models:** GPT (ultrafast / Pro) · Claude · Grok
-- **Snapshot updated:** 2026-12-07 01:50 UTC
-- **Notes:** Site units != USD; GPT ultrafast & Claude
-
-[Open & Register](https://docode.cc/register?aff=DOds) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/docode/)
-
-### Onboarding Requirements
-
-Sign up via email + verification + Turnstile (code: DOds). Verify the bonus/invite code field is filled before submitting.
-
-**Bonus code (verify before submitting): `DOds`**
-
-### Key Caveats
-
-Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Notices highlight new 8x-speed GPT ultrafast group and Claude channels; Gemini 3/4 is currently unstable.
-
-- Anthropic Base URL: `https://docode.cc`
-- OpenAI Base URL: `https://docode.cc/v1`
 ## 星驰管家
 
 > **Stability & Model Highlights:** High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength GPT6a.
@@ -96,7 +67,7 @@ Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Notices hi
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** GPT6a
-- **Snapshot updated:** 2026-12-07 01:50 UTC
+- **Snapshot updated:** 2026-12-07 03:34 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -111,25 +82,25 @@ API credentials, Base URL, and model IDs are managed directly inside the Telegra
 
 ## OmniAI
 
-> **Stability & Model Highlights:** Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; invite-to-join directly for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc.
+> **Stability & Model Highlights:** Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc.
 
-- **Best For:** Unlimited GPT-6 API & invite-only group access | **Threshold:** Invite link to join group directly
+- **Best For:** Unlimited GPT-6 API & direct no-task registration | **Threshold:** Direct web registration (no tasks)
 - **First-day credits:** See dashboard
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Available Models:** GPT-6 系列
-- **Snapshot updated:** 2026-12-07 01:50 UTC
-- **Notes:** No promo tasks required; daily codes at invite.omniai.cc
+- **Snapshot updated:** 2026-12-07 03:34 UTC
+- **Notes:** No promo tasks required; direct registration & daily codes at invite.omniai.cc
 
-[Open & Register](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
+[Open & Register](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
 
 ### Onboarding Requirements
 
-Open the Telegram assistant link to join the group directly (no social promotion required), then register on https://sub.omniai.cc.
+Open the direct registration link on https://sub.omniai.cc to sign up (no social promotion required).
 
 ### Key Caveats
 
-Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omniai.cc. Maintainer: @omniai_cc.
+Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omniai.cc. Telegram group: https://t.me/omniai_zh (@omniai_cc).
 
 - Anthropic Base URL: `https://sub.omniai.cc`
 - OpenAI Base URL: `https://sub.omniai.cc/v1`
@@ -143,7 +114,7 @@ Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omnia
 - **Daily renewal:** 500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)
 - **Status:** Reachable
 - **Available Models:** claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017
-- **Snapshot updated:** 2026-12-07 01:50 UTC
+- **Snapshot updated:** 2026-12-07 03:34 UTC
 - **Notes:** Fast overseas site, full-strength non-degraded fable5.2 (claude-fable-5.2), 20 RPM, weekly 500M renewal
 
 [Open & Register](https://t.me/bansosgratis_bot?start=ref_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/bansosgratis/)

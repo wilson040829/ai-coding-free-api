@@ -22,7 +22,7 @@
     "submitText": "Know a reliable, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 5 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
+    "intro": "Curated selection of 4 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -51,7 +51,7 @@
     "officialPricing": "Official pricing",
     "verified": "Checked",
     "total": "Combined first-day USD credits across {count} open providers: {amount}.",
-    "totalsNote": "First-day total = signup + channel bonus + first check-in. Site units (DoCode) are shown separately.",
+    "totalsNote": "First-day total = signup + channel bonus + first check-in. Site-specific units and token quotas are shown separately.",
     "dataNote": "Reachability, latency, and public models are auto-verified every 6 hours by GitHub Actions.",
     "details": "Details",
     "visit": "Open & Register",
@@ -122,13 +122,13 @@
       "remarks": "0.25x multiplier; Telegram Bot onboarding"
     },
     "omniai": {
-      "summary": "Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; invite-to-join directly for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc.",
-      "bestFor": "Unlimited GPT-6 API & invite-only group access",
-      "threshold": "Invite link to join group directly",
-      "registration": "Open the Telegram assistant link{inviteSuffixEn} to join the group directly (no social promotion required), then register on https://sub.omniai.cc.",
-      "notes": "Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omniai.cc. Maintainer: @omniai_cc.",
+      "summary": "Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc.",
+      "bestFor": "Unlimited GPT-6 API & direct no-task registration",
+      "threshold": "Direct web registration (no tasks)",
+      "registration": "Open the direct registration link{inviteSuffixEn} on https://sub.omniai.cc to sign up (no social promotion required).",
+      "notes": "Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omniai.cc. Telegram group: https://t.me/omniai_zh (@omniai_cc).",
       "dailyNote": "Daily credit codes at invite.omniai.cc",
-      "remarks": "No promo tasks required; daily codes at invite.omniai.cc"
+      "remarks": "No promo tasks required; direct registration & daily codes at invite.omniai.cc"
     },
     "bansosgratis": {
       "summary": "Fast overseas gateway (bansos.gratis / BG Bot) with zero-degradation full-strength inference — highlights claude-fable-5.2 (fable5.2) plus 600M initial tokens and 500M weekly renewal.",

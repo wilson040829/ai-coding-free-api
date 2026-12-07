@@ -1,5 +1,5 @@
 {
-  "_readme": "集中管理每个站点的启用状态与你的专属邀请链接。当前启用 AgentRouter / DoCode / 星驰管家 / OmniAI 共 4 个站点。",
+  "_readme": "集中管理每个站点的启用状态与你的专属邀请链接。当前启用 AgentRouter / 星驰管家 / OmniAI / BG Club 共 4 个站点。",
   "sites": {
     "agentrouter": {
       "enabled": true,
@@ -10,7 +10,7 @@
       ]
     },
     "docode": {
-      "enabled": true,
+      "enabled": false,
       "signupUrl": "https://docode.cc/register?aff=DOds",
       "inviteCode": "DOds",
       "mirrors": [
@@ -67,7 +67,7 @@
     },
     "omniai": {
       "enabled": true,
-      "signupUrl": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512",
+      "signupUrl": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS",
       "inviteCode": "",
       "mirrors": []
     },

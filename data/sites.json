@@ -14,7 +14,6 @@
       "DeepSeek-V4.1 API",
       "GPT-6 API",
       "AgentRouter",
-      "DoCode",
       "星驰管家",
       "OmniAI",
       "BG Club",
@@ -223,13 +222,13 @@
       "name": "OmniAI",
       "tier": "top",
       "recommended": false,
-      "bestFor": "GPT-6 系列无限畅用 · 免任务直接入群",
-      "threshold": "受邀进群即可使用",
-      "tableSummary": "Sub2API 稳态直连 · 受邀入群无限 GPT-6",
+      "bestFor": "GPT-6 系列无限畅用 · 免任务直接注册",
+      "threshold": "直达入口直接注册（免任务）",
+      "tableSummary": "Sub2API 稳态直连 · 免任务直注无限 GPT-6",
       "noGroup": false,
-      "recommendReason": "基于成熟 Sub2API 架构稳态运行，无需繁琐任务，受邀进群即可直接用！主打 GPT-6 系列免费不限额度，原生双协议透传不降智，配套每日兑换码补给。",
-      "subtitle": "Sub2API 稳态网关 · 受邀直接进群使用，GPT-6 系列无限畅用不降智",
-      "remarks": "受邀即可进群使用；每日可领额度兑换码",
+      "recommendReason": "基于成熟 Sub2API 架构稳态运行，无需繁琐任务，通过直达入口即可直接注册使用！主打 GPT-6 系列免费不限额度，原生双协议透传不降智，配套每日兑换码补给。",
+      "subtitle": "Sub2API 稳态网关 · 免任务直达注册使用，GPT-6 系列无限畅用不降智",
+      "remarks": "免任务直接注册使用；每日可领额度兑换码",
       "panel": "sub2api",
       "credits": {
         "signup": null,
@@ -240,7 +239,7 @@
         "unit": "tokens",
         "note": "GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。"
       },
-      "signupUrl": "https://t.me/OmniAI_cc_Assistant_Bot",
+      "signupUrl": "https://sub.omniai.cc/register",
       "homeUrl": "https://sub.omniai.cc",
       "docsUrl": null,
       "statusApi": "https://sub.omniai.cc/api/v1/settings/public",
@@ -249,7 +248,7 @@
       "tags": ["Sub2API 稳态", "GPT-6 系列", "免费不限额", "Claude Code", "Codex", "不降智"],
       "highlights": [
         "稳定性强（成熟 Sub2API 底座）：实测 /v1/messages、/v1/chat/completions 与 /v1/models 路由全天候响应正常，配合每日兑换码领取中心（invite.omniai.cc）维持长期稳态补给",
-        "政策极简更省心：最新规则只需通过邀请即可直接进群使用，无需发帖截图等额外任务",
+        "政策极简更省心：通过直达注册入口即可直接注册开通，无需发帖截图等额外任务",
         "GPT-6 系列无限畅用且不降智：主打 GPT-6 系列 API 免费不限调用额度与次数，原生 Anthropic / OpenAI 协议直出不缩水模型智商"
       ],
       "endpoints": {
@@ -261,7 +260,7 @@
       "faq": [
         [
           "现在加入 OmniAI 还需要做额外任务吗？",
-          "不需要。最新政策已调整为受邀即可直接进群使用，点击本页直达入口启动助手 @OmniAI_cc_Assistant_Bot 按指引进群获取邀请码即可。"
+          "不需要。现在直接通过本页直达入口前往 https://sub.omniai.cc 注册即可使用，无需做额外推广任务。"
         ],
         [
           "每日额度兑换码在哪里领取？",
@@ -269,10 +268,10 @@
         ]
       ],
       "register": {
-        "methods": ["受邀进群领码", "账号密码注册"],
+        "methods": ["直达链接注册", "账号密码注册"],
         "requirements": [
-          "点击本页直达入口启动 Telegram 助手 @OmniAI_cc_Assistant_Bot{inviteSuffix}，受邀即可直接进群使用（无需额外任务）",
-          "拿到邀请码后前往公益站 https://sub.omniai.cc 完成注册登录，每日可在 https://invite.omniai.cc 领取兑换码"
+          "点击本页直达注册入口前往 https://sub.omniai.cc 直接完成账号注册（无需额外任务）",
+          "注册登录后即可使用，每日可在 https://invite.omniai.cc 或站内签到入口领取兑换码补给额度"
         ]
       },
       "earnMore": [
@@ -284,7 +283,7 @@
       "community": [
         "公益站网址：https://sub.omniai.cc",
         "每日额度兑换码领取中心：https://invite.omniai.cc",
-        "站长：@omniai_cc ｜ TG 群：https://t.me/omniai_zh"
+        "TG 助手 / 群：@OmniAI_cc_Assistant_Bot ｜ https://t.me/omniai_zh ｜ 站长：@omniai_cc"
       ]
     },
     {

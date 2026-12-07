@@ -114,7 +114,7 @@ export function renderComparePage({ meta, sites: allSites, live, css }) {
     <ul class="hl">
       <li><strong>长上下文重度编程：</strong>优先按次计费站点，单次成本封顶，不怕大上下文爆预算。</li>
       <li><strong>日常改 Bug / 小需求：</strong>优先按 Token 计费 + 有每日签到的站点（如 AgentRouter / AnyRouter）。</li>
-      <li><strong>没有老 GitHub 号：</strong>优先选 DoCode / Claude Agent / Matrix，邮箱即可快速起号。</li>
+      <li><strong>没有老 GitHub 号：</strong>优先选 OmniAI / 星驰管家 / BG Club，无需老账号门槛即可快速上手。</li>
     </ul>
   </section>
 
