@@ -317,7 +317,7 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
     <div class="quick-links" aria-label="站点直达入口">${sites
       .map((s) => {
         const p = creditPlan(s, byId.get(s.id));
-        const badge = p.firstDay != null ? firstDayLabel(p) : 'GPT-6 无限额度';
+        const badge = p.firstDay != null ? firstDayLabel(p) : (s.credits?.badge ?? '登录后查看');
         return `<a class="quick-link" href="${esc(s.signupUrl)}" target="_blank" rel="noopener">👉 ${esc(s.name)} <small>${esc(badge)}</small></a>`;
       })
       .join('')}</div>

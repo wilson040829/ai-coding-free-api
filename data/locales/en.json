@@ -22,7 +22,7 @@
     "submitText": "Know a reliable, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 4 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
+    "intro": "Curated selection of 5 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -138,6 +138,14 @@
       "notes": "Overseas full-strength relay supporting claude-fable-5.2 (fable5.2), gpt-6.2-astra, glm-5.4, kimi-k3.1-pro, qwen4-max, and deepseek-v4.1-flash-1017 at 20 RPM.",
       "dailyNote": "500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)",
       "remarks": "Fast overseas site, full-strength non-degraded fable5.2 (claude-fable-5.2), 20 RPM, weekly 500M renewal"
+    },
+    "happycode": {
+      "summary": "Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic & OpenAI pass-through.",
+      "bestFor": "Separated console/API routing & email-only signup",
+      "threshold": "Email verification signup (no GitHub age limit)",
+      "registration": "Register directly via the link{inviteSuffixEn} using email verification on https://happycodeai.com.",
+      "notes": "Keep domains distinct: manage keys at https://happycodeai.com, and configure API clients to https://happycodeapi.com (or /v1 for OpenAI). Check dashboard after login for current quota and models.",
+      "remarks": "Console happycodeai.com; API gateway happycodeapi.com; check dashboard after login"
     }
   }
 }

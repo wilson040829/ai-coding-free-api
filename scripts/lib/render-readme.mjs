@@ -50,7 +50,7 @@ function overviewTable(sites, liveById) {
         ? route.state === 'closed'
           ? `~~${tableText(firstDayLabel(plan))}~~`
           : `**${tableText(firstDayLabel(plan))}**`
-        : 'GPT-6 无限额度';
+        : (s.credits?.badge ?? '登录后查看');
     const daily = perDay(plan) ?? (l.checkinEnabled ? '支持签到' : l.checkinEnabled === false ? '无签到' : '—');
     const creditCell = `${first}<br><sub>${tableText(daily)}</sub>`;
 
@@ -236,7 +236,7 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     sites
       .map((s) => {
         const p = creditPlan(s, byId.get(s.id));
-        const tag = p.firstDay != null ? firstDayLabel(p) : 'GPT-6 无限额度';
+        const tag = p.firstDay != null ? firstDayLabel(p) : (s.credits?.badge ?? '登录后查看');
         const codeHint = s.inviteCode ? ` · 码 ${s.inviteCode}` : '';
         return `  <a href="${s.signupUrl}"><b>👉 ${s.name} 直达（${tag}${codeHint}）</b></a>`;
       })

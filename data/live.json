@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T03:35:25.702Z",
+  "generatedAt": "2026-12-07T03:37:55.995Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-07T03:35:19.347Z",
-      "apiOk": false,
-      "pricingOk": false,
-      "latencyMs": 332,
-      "error": "invalid json",
+      "checkedAt": "2026-12-07T03:37:53.465Z",
+      "apiOk": true,
+      "pricingOk": true,
+      "latencyMs": 1532,
+      "error": null,
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
       "registerOpen": null,
@@ -59,11 +59,11 @@
           "inputPerMTok": 8,
           "outputPerMTok": 32,
           "groups": [
+            "core",
+            "default",
             "probation",
             "svip",
-            "test",
-            "core",
-            "default"
+            "test"
           ],
           "protocols": [
             "openai",
@@ -95,9 +95,9 @@
           "inputPerMTok": 4,
           "outputPerMTok": 20,
           "groups": [
-            "test",
             "core",
-            "svip"
+            "svip",
+            "test"
           ],
           "protocols": [
             "gemini",
@@ -112,11 +112,11 @@
           "inputPerMTok": 12,
           "outputPerMTok": 60,
           "groups": [
-            "svip",
             "test",
             "core",
             "default",
-            "probation"
+            "probation",
+            "svip"
           ],
           "protocols": [
             "openai"
@@ -131,7 +131,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1237,
+        "ms": 2673,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
@@ -160,10 +160,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-07T03:35:13.685Z",
+      "checkedAt": "2026-12-07T03:37:53.311Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 665,
+      "latencyMs": 1529,
       "error": null,
       "systemName": null,
       "version": null,
@@ -187,7 +187,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 663,
+        "ms": 2304,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -200,10 +200,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-07T03:35:14.051Z",
+      "checkedAt": "2026-12-07T03:37:53.892Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 718,
+      "latencyMs": 989,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -229,7 +229,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 605,
+        "ms": 2114,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS"
       },
@@ -242,10 +242,10 @@
     },
     {
       "id": "bansosgratis",
-      "checkedAt": "2026-12-07T03:35:14.464Z",
+      "checkedAt": "2026-12-07T03:37:53.295Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1440,
+      "latencyMs": 1502,
       "error": null,
       "systemName": null,
       "version": null,
@@ -269,9 +269,52 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 729,
+        "ms": 2655,
         "attempts": 1,
         "url": "https://t.me/bansosgratis_bot?start=ref_6063051512"
+      },
+      "mirrors": [],
+      "probeBlocked": false,
+      "online": true,
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": []
+    },
+    {
+      "id": "happycode",
+      "checkedAt": "2026-12-07T03:37:55.077Z",
+      "apiOk": true,
+      "pricingOk": false,
+      "latencyMs": 2254,
+      "error": null,
+      "systemName": "Happy Code",
+      "version": "0.0.151",
+      "registerOpen": true,
+      "passwordRegister": true,
+      "checkinEnabled": null,
+      "loginMethods": [
+        "OIDC（NodeLoc）",
+        "账号密码"
+      ],
+      "githubMinAccountAgeDays": null,
+      "quotaPerUnit": null,
+      "inviteeBonusUsd": null,
+      "inviterBonusUsd": null,
+      "topupEnabled": false,
+      "services": [],
+      "announcements": [],
+      "models": [],
+      "modelsSource": "login-required",
+      "defaults": {
+        "claude": null,
+        "openai": null
+      },
+      "signup": {
+        "status": 200,
+        "ok": true,
+        "ms": 2402,
+        "attempts": 1,
+        "url": "https://happycodeai.com/register?aff=HK4PXXM9VJN9"
       },
       "mirrors": [],
       "probeBlocked": false,

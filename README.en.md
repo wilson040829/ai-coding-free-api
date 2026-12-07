@@ -4,13 +4,13 @@
 
 Verified Uptime · Authentic Multi-Model Coverage · Full-Strength Quality — Curated Free API Gateways for Claude Code, Codex & Cursor
 
-[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [**👉 BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)
+[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [**👉 BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512) · [**👉 Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)
 
 [Live Website](https://wilson040829.github.io/ai-coding-free-api/en/) · [GitHub Repo](https://github.com/wilson040829/ai-coding-free-api)
 
-Curated selection of 4 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
+Curated selection of 5 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
 
-**Snapshot updated:** 2026-12-07 03:35 UTC
+**Snapshot updated:** 2026-12-07 03:37 UTC
 
 ## Verified Providers
 
@@ -20,6 +20,7 @@ Curated selection of 4 reliable, responsive, full-strength AI coding API relays 
 | [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram account (1-click Bot)</sub> | [**Open &amp; Register →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>See dashboard</sub> | **GPT6a** | High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength GPT6a. |
 | [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>Direct web registration (no tasks)</sub> | [**Open &amp; Register →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc. |
 | [**BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)<br><sub>One-click Telegram Bot start (overseas site)</sub> | [**Open &amp; Register →**](https://t.me/bansosgratis_bot?start=ref_6063051512) | **600M tokens**<br><sub>500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)</sub> | **claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017** | Fast overseas gateway (bansos.gratis / BG Bot) with zero-degradation full-strength inference — highlights claude-fable-5.2 (fable5.2) plus 600M initial tokens and 500M weekly renewal. |
+| [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>Email verification signup (no GitHub age limit)</sub> | [**Open &amp; Register →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | **See dashboard**<br><sub>See dashboard</sub> | **登录后于控制台查看可用模型** | Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic &amp; OpenAI pass-through. |
 
 **Combined first-day USD credits across 2 open providers: $1175.**
 
@@ -67,7 +68,7 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** GPT6a
-- **Snapshot updated:** 2026-12-07 03:35 UTC
+- **Snapshot updated:** 2026-12-07 03:37 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -89,7 +90,7 @@ API credentials, Base URL, and model IDs are managed directly inside the Telegra
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Available Models:** GPT-6 系列
-- **Snapshot updated:** 2026-12-07 03:35 UTC
+- **Snapshot updated:** 2026-12-07 03:37 UTC
 - **Notes:** No promo tasks required; direct registration & daily codes at invite.omniai.cc
 
 [Open & Register](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
@@ -114,7 +115,7 @@ Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omnia
 - **Daily renewal:** 500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)
 - **Status:** Reachable
 - **Available Models:** claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017
-- **Snapshot updated:** 2026-12-07 03:35 UTC
+- **Snapshot updated:** 2026-12-07 03:37 UTC
 - **Notes:** Fast overseas site, full-strength non-degraded fable5.2 (claude-fable-5.2), 20 RPM, weekly 500M renewal
 
 [Open & Register](https://t.me/bansosgratis_bot?start=ref_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/bansosgratis/)
@@ -129,6 +130,30 @@ Overseas full-strength relay supporting claude-fable-5.2 (fable5.2), gpt-6.2-ast
 
 - Anthropic Base URL: `https://bansos.gratis`
 - OpenAI Base URL: `https://bansos.gratis/v1`
+## Happy Code
+
+> **Stability & Model Highlights:** Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic & OpenAI pass-through.
+
+- **Best For:** Separated console/API routing & email-only signup | **Threshold:** Email verification signup (no GitHub age limit)
+- **First-day credits:** See dashboard
+- **Daily renewal:** See dashboard
+- **Status:** Reachable
+- **Available Models:** 登录后于控制台查看可用模型
+- **Snapshot updated:** 2026-12-07 03:37 UTC
+- **Notes:** Console happycodeai.com; API gateway happycodeapi.com; check dashboard after login
+
+[Open & Register](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/happycode/)
+
+### Onboarding Requirements
+
+Register directly via the link using email verification on https://happycodeai.com.
+
+### Key Caveats
+
+Keep domains distinct: manage keys at https://happycodeai.com, and configure API clients to https://happycodeapi.com (or /v1 for OpenAI). Check dashboard after login for current quota and models.
+
+- Anthropic Base URL: `https://happycodeapi.com`
+- OpenAI Base URL: `https://happycodeapi.com/v1`
 
 ## Disclosure & Safety
 

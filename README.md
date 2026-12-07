@@ -5,29 +5,31 @@
 <p align="center"><b>稳定高可用 · 真实多模型 · 原生满血不降智 —— Claude Code / Codex / Cursor 严选免费 API 聚合指南</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-4%20%E7%AB%99-blue" alt="严选可用">
-  <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-4%2F4-brightgreen" alt="实测在线">
+  <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-5%20%E7%AB%99-blue" alt="严选可用">
+  <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-5%2F5-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--07%2003.35%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--07%2003.37%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center">
   <a href="https://agentrouter.org/register?aff=rk8f"><b>👉 AgentRouter 直达（$175）</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_6063051512"><b>👉 星驰管家 直达（$1000）</b></a> ·
   <a href="https://sub.omniai.cc/register?aff=V9AGL7BASCUS"><b>👉 OmniAI 直达（GPT-6 无限额度）</b></a> ·
-  <a href="https://t.me/bansosgratis_bot?start=ref_6063051512"><b>👉 BG Club 直达（600M tokens）</b></a>
+  <a href="https://t.me/bansosgratis_bot?start=ref_6063051512"><b>👉 BG Club 直达（600M tokens）</b></a> ·
+  <a href="https://happycodeai.com/register?aff=HK4PXXM9VJN9"><b>👉 Happy Code 直达（邮箱直注即用）</b></a>
 </p>
 
 <p align="center"><a href="https://wilson040829.github.io/ai-coding-free-api/"><b>🌐 交互式精选导航站（推荐）</b></a> · <a href="https://wilson040829.github.io/ai-coding-free-api/compare/">📊 按次 vs 按量横评</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/status/">🩺 可用性监控</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/changelog/">🗓 变动日志</a></p>
 
-## 🎯 4 家严选 · 稳定性、模型多样性与不降智实测
+## 🎯 5 家严选 · 稳定性、模型多样性与不降智实测
 
-拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的 4 条优质路线：
+拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的 5 条优质路线：
 
 - **长期主力开发 · 多模型稳定不断供 → [AgentRouter](https://agentrouter.org/register?aff=rk8f)**：老牌公益主力站，主站 + 大陆备用域双线稳态运行；公开在架 DeepSeek-V4.1 / GPT-6.2 / Gemini-4，原生直连满血不降智，首日 $175 + 每日签到 $25 长期续航。
 - **高频长对话 · 0.25 倍率大额稳跑 → [星驰管家](https://t.me/xingchi66bot?start=inv_6063051512)**：独立高配额号池支撑，连续长程编码不易限流断供；起步 $1000 配合 0.25 超低倍率，满血可用 GPT6a，不降智、耐消耗。
 - **GPT-6 系列无限畅用 · 免任务直接注册 → [OmniAI](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)**：基于成熟 Sub2API 架构稳态运行，无需繁琐任务，通过直达入口即可直接注册使用！主打 GPT-6 系列免费不限额度，原生双协议透传不降智，配套每日兑换码补给。
 - **追求海外高速直连、原生满血不降智与 fable5.2 等前沿旗舰模型体验 → [BG Club](https://t.me/bansosgratis_bot?start=ref_6063051512)**：纯正外国公益站，响应速度快、实测满血不降智！TG 机器人启动即领 600M tokens 额度（每周续 500M tokens，速率限制 20 RPM；在 BG Club 社群正常交流每日可额外获最高 100M tokens），直接可用 claude-fable-5.2（fable5.2）、gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017 六款主力模型。
+- **稳定双域名分离架构 · 邮箱即注免老 GitHub 号 → [Happy Code](https://happycodeai.com/register?aff=HK4PXXM9VJN9)**：采用控制台（happycodeai.com）与独立 API 网关（happycodeapi.com）双域名分离的 Sub2API 架构，通道纯净稳定；开放普通邮箱验证直接注册（免老 GitHub 号门槛），支持 Anthropic 与 OpenAI 双协议原生输出不降智。
 
 ## 🚀 精选站点总览
 
@@ -37,6 +39,7 @@
 | 🟢 [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram 一键启动</sub> | [**立即直达 →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>—</sub> | 机器人内一键获取 | **GPT6a** | 高配额池不限流 · 0.25 倍率满血 GPT6a |
 | 🟢 [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>直达入口直接注册（免任务）</sub> | [**立即直达 →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | GPT-6 无限额度<br><sub>每日可在领取中心领额度兑换码</sub> | Anthropic<br>OpenAI | **GPT-6 系列** | Sub2API 稳态直连 · 免任务直注无限 GPT-6 |
 | 🟢 [**BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)<br><sub>TG 机器人一键领取（外国站）</sub> | [**立即直达 →**](https://t.me/bansosgratis_bot?start=ref_6063051512) | **600M tokens**<br><sub>每周续 500M tokens · BG Club 交流每日最高另领 100M tokens</sub> | Anthropic<br>OpenAI | **claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017** | 外国站速度快 · 满血不降智 · 主力 fable5.2 |
+| 🟢 [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>邮箱验证注册（免老 GitHub 号）</sub> | [**立即直达 →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | 邮箱直注即用<br><sub>—</sub> | Anthropic<br>OpenAI | **登录后于控制台查看可用模型** | 控制台/网关分离 · Sub2API 原生不降智 |
 
 > 2 个美元口径可注册站合计首日约 **$1175** 免费额度（另含 BG Club 另发 600M tokens，属站内计价单位未并入美元合计）。
 
@@ -119,7 +122,7 @@ wire_api = "chat"
 | `gemini-4-neon` | 2 | $4 | $20 | gemini / openai |
 | `gpt-6.2-sol` | 6 | $12 | $60 | openai |
 
-**实时探测**：延迟 332 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 1532 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用入口：https://ps.air-outer.com/register?aff=rk8f
@@ -159,7 +162,7 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 665 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1529 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -218,7 +221,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 系列模型；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
 
-**实时探测**：延迟 718 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 989 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -280,7 +283,67 @@ wire_api = "chat"
 
 > 实测原生满血直连不降智，重点支持 claude-fable-5.2（fable5.2），同时提供 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017，模型丰富且速度稳定，速率限制 20 RPM。
 
-**实时探测**：延迟 1440 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1502 ms · 开放注册 — · 每日签到 —
+
+</details>
+
+---
+
+### 🟢 Happy Code · ⭐ 首推
+
+> **推荐理由**：采用控制台（happycodeai.com）与独立 API 网关（happycodeapi.com）双域名分离的 Sub2API 架构，通道纯净稳定；开放普通邮箱验证直接注册（免老 GitHub 号门槛），支持 Anthropic 与 OpenAI 双协议原生输出不降智。
+> **适合场景**：稳定双域名分离架构 · 邮箱即注免老 GitHub 号 ｜ **门槛**：邮箱验证注册（免老 GitHub 号）
+
+<a href="https://happycodeai.com/register?aff=HK4PXXM9VJN9"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Happy%20Code-brightgreen?style=for-the-badge" alt="注册 Happy Code"></a>
+
+- 稳定性强（控制台与接口域名分离）：前台控制台（happycodeai.com）与独立 API 网关（happycodeapi.com）各自承载流量，降低后台负载对实际推理请求的影响
+- 上手门槛低：支持邮箱验证直接注册开通，不卡老 GitHub 或 LinuxDO 账号
+- 原生双协议不降智：实测 happycodeapi.com 的 Anthropic（/v1/messages）与 OpenAI（/v1/models）网关均正常在架，完整保留原生模型推理与工具调用能力
+
+**额度**：注册登录后在 https://happycodeai.com 控制台查看当前额度与可用套餐（支持邮箱验证注册）。
+
+<details><summary><b>展开：注册要求 / 接入配置 / 避坑与实时数据</b></summary>
+
+**注册要求**
+- 点击本页直达入口前往 https://happycodeai.com 使用常用邮箱完成验证注册
+- 登录后在控制台生成 API Key，客户端配置独立 API 网关 https://happycodeapi.com（OpenAI 协议需加 /v1）
+
+**接入配置**
+```bash
+# Claude Code (macOS / Linux)
+export ANTHROPIC_BASE_URL=https://happycodeapi.com
+export ANTHROPIC_AUTH_TOKEN=你的API_Key
+export ANTHROPIC_MODEL=<登录后在后台查看可用模型>
+claude
+```
+
+```powershell
+# Claude Code (Windows PowerShell)
+$env:ANTHROPIC_BASE_URL = "https://happycodeapi.com"
+$env:ANTHROPIC_AUTH_TOKEN = "你的API_Key"
+$env:ANTHROPIC_MODEL = "<登录后在后台查看可用模型>"
+claude
+```
+
+```toml
+# Codex CLI (~/.codex/config.toml)
+model = "<登录后在后台查看可用模型>"
+model_provider = "happycode"
+
+[model_providers.happycode]
+name = "Happy Code"
+base_url = "https://happycodeapi.com/v1"
+env_key = "HAPPYCODE_API_KEY"
+wire_api = "chat"
+```
+
+**⚠️ 注意事项**
+- 注意区分双域名：登录与管理后台为 https://happycodeai.com，API 请求 Base URL 需填写 https://happycodeapi.com
+- 站点未开放未登录状态下的公开模型与定价清单，具体可用模型及额度规则请以控制台内公示为准
+
+> 支持 Anthropic 与 OpenAI 双协议接入，客户端 Base URL 请填写独立网关 https://happycodeapi.com；具体可用模型 ID 与配额请登录后在 https://happycodeai.com 控制台确认。
+
+**实时探测**：延迟 2254 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -306,6 +369,6 @@ GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格�
 
 <p align="center"><b>如果对你有帮助，欢迎点个 ⭐ Star 收藏关注！</b></p>
 
-<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 稳定可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · DeepSeek-V4.1 API · GPT-6 API · AgentRouter · 星驰管家 · OmniAI · BG Club · BansosGratis · fable5.2 · claude-fable-5.2 · free claude api · free ai coding api</sub>
+<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 稳定可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · DeepSeek-V4.1 API · GPT-6 API · AgentRouter · Happy Code · 星驰管家 · OmniAI · BG Club · BansosGratis · fable5.2 · claude-fable-5.2 · free claude api · free ai coding api</sub>
 
 <!-- 本文件由 scripts/build.mjs 自动生成，请勿手改 -->
