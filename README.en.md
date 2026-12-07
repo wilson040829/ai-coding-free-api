@@ -10,7 +10,7 @@ Verified Uptime · Authentic Multi-Model Coverage · Full-Strength Quality — C
 
 Curated selection of 5 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
 
-**Snapshot updated:** 2026-12-07 01:49 UTC
+**Snapshot updated:** 2026-12-07 01:50 UTC
 
 ## Verified Providers
 
@@ -69,7 +69,7 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - **Daily renewal:** Free prize draw + top-up coupons
 - **Status:** Reachable
 - **Available Models:** GPT (ultrafast / Pro) · Claude · Grok
-- **Snapshot updated:** 2026-12-07 01:49 UTC
+- **Snapshot updated:** 2026-12-07 01:50 UTC
 - **Notes:** Site units != USD; GPT ultrafast & Claude
 
 [Open & Register](https://docode.cc/register?aff=DOds) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/docode/)
@@ -96,7 +96,7 @@ Uses internal 'site units' (CNY 1 ≈ 25–50 units), NOT US dollars. Notices hi
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** GPT6a
-- **Snapshot updated:** 2026-12-07 01:48 UTC
+- **Snapshot updated:** 2026-12-07 01:50 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -118,7 +118,7 @@ API credentials, Base URL, and model IDs are managed directly inside the Telegra
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Available Models:** GPT-6 系列
-- **Snapshot updated:** 2026-12-07 01:48 UTC
+- **Snapshot updated:** 2026-12-07 01:50 UTC
 - **Notes:** No promo tasks required; daily codes at invite.omniai.cc
 
 [Open & Register](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
@@ -143,7 +143,7 @@ Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omnia
 - **Daily renewal:** 500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)
 - **Status:** Reachable
 - **Available Models:** claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017
-- **Snapshot updated:** 2026-12-07 01:49 UTC
+- **Snapshot updated:** 2026-12-07 01:50 UTC
 - **Notes:** Fast overseas site, full-strength non-degraded fable5.2 (claude-fable-5.2), 20 RPM, weekly 500M renewal
 
 [Open & Register](https://t.me/bansosgratis_bot?start=ref_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/bansosgratis/)
