@@ -48,6 +48,7 @@ function amount(value, plan, ui, approx = false) {
   const prefix = approx ? '≈' : '';
   if (plan.unit === 'usd') return `${prefix}$${value}`;
   if (plan.unit === 'cny') return `${prefix}¥${value}`;
+  if (plan.unit === 'mtok') return `${prefix}${value}M tokens`;
   const unit = plan.unit === 'point' ? ui.points : plan.unit === 'site-usd' ? ui.siteUnits : plan.unit;
   return `${prefix}${value} ${unit}`;
 }

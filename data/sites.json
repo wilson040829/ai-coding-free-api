@@ -17,6 +17,10 @@
       "DoCode",
       "星驰管家",
       "OmniAI",
+      "BG Club",
+      "BansosGratis",
+      "fable5.2",
+      "claude-fable-5.2",
       "free claude api",
       "free ai coding api"
     ],
@@ -282,6 +286,78 @@
         "每日额度兑换码领取中心：https://invite.omniai.cc",
         "站长：@omniai_cc ｜ TG 群：https://t.me/omniai_zh"
       ]
+    },
+    {
+      "id": "bansosgratis",
+      "name": "BG Club",
+      "subtitle": "海外高速满血直连站 · 600M tokens 起步、每周续 500M，主力可用 claude-fable-5.2 等旗舰模型",
+      "tier": "top",
+      "recommended": true,
+      "panel": "relay",
+      "homeUrl": "https://bansos.gratis",
+      "signupUrl": "https://t.me/bansosgratis_bot?start=ref_6063051512",
+      "statusApi": "https://bansos.gratis/v1/models",
+      "inviteCode": null,
+      "threshold": "TG 机器人一键领取（外国站）",
+      "bestFor": "追求海外高速直连、原生满血不降智与 fable5.2 等前沿旗舰模型体验",
+      "tableSummary": "外国站速度快 · 满血不降智 · 主力 fable5.2",
+      "recommendReason": "纯正外国公益站，响应速度快、实测满血不降智！TG 机器人启动即领 600M tokens 额度（每周续 500M tokens，速率限制 20 RPM；在 BG Club 社群正常交流每日可额外获最高 100M tokens），直接可用 claude-fable-5.2（fable5.2）、gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017 六款主力模型。",
+      "tags": [
+        "外国站",
+        "速度快",
+        "不降智",
+        "fable5.2",
+        "claude-fable-5.2",
+        "gpt-6.2-astra",
+        "BansosGratis",
+        "BG Club"
+      ],
+      "modelsSummary": "claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017",
+      "modelsNote": "实测原生满血直连不降智，重点支持 claude-fable-5.2（fable5.2），同时提供 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017，模型丰富且速度稳定，速率限制 20 RPM。",
+      "defaultClaudeModel": "claude-fable-5.2",
+      "defaultOpenaiModel": "gpt-6.2-astra",
+      "endpoints": {
+        "anthropic": "https://bansos.gratis",
+        "openai": "https://bansos.gratis/v1"
+      },
+      "credits": {
+        "signup": 600,
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": "每周续 500M tokens · BG Club 交流每日最高另领 100M tokens",
+        "unit": "mtok"
+      },
+      "highlights": [
+        "纯正外国高速站：海外直连链路响应快、延迟表现稳，长上下文编程交互流畅",
+        "原生满血不降智：重点支持 claude-fable-5.2（fable5.2），并同时配备 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017",
+        "大额稳定配额：初始即配 600M tokens，后续每周自动续补 500M tokens（20 RPM）",
+        "社群互动加额：在 BG Club 群内正常聊天或分享即可每次获 1M tokens，每日最高另领 100M tokens"
+      ],
+      "register": {
+        "requirements": [
+          "通过上方直达入口打开 Telegram @bansosgratis_bot 并点击 Start 启动",
+          "按机器人指引完成启动并加入 BG Club 社群（如需），即可在后台查看 600M tokens 额度并获取 API Key",
+          "Web 门户：https://bansos.gratis ｜ Telegram Bot：https://t.me/bansosgratis_bot?start=ref_6063051512"
+        ],
+        "steps": [
+          "点击直达入口启动 Telegram @bansosgratis_bot",
+          "在机器人菜单查看 600M tokens 初始额度与最新节点/Key 信息",
+          "在 Claude Code / Codex CLI 填入 https://bansos.gratis（OpenAI 协议填 https://bansos.gratis/v1）与 API Key，模型选用 claude-fable-5.2 即可"
+        ]
+      },
+      "earnMore": [
+        "每周自动续期：账户每周续补 500M tokens（按周期自动刷新续额）",
+        "社群交流奖励：在 BG Club 群内正常发言或分享内容每次获 1M tokens，每日上限 100M tokens（刷屏、超短文本或仅发表情不计入）"
+      ],
+      "caveats": [
+        "当前接口速率限制为 20 RPM，并发较高的批量脚本请注意控制请求节奏",
+        "BG Club 社群发言仅计入正常交流与分享，勿发刷屏内容、过短文本或纯表情"
+      ],
+      "community": [
+        "Web 门户：https://bansos.gratis",
+        "Telegram Bot：https://t.me/bansosgratis_bot"
+      ],
+      "remarks": "纯正外国高速站，实测满血不降智、重点推荐 fable5.2（claude-fable-5.2）；速率限制 20 RPM，每周续 500M tokens"
     }
   ]
 }

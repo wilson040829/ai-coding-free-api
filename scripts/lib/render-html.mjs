@@ -310,7 +310,7 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
       <span class="pill">数据更新 <b>${esc(live?.generatedAt ? fmt(live.generatedAt) : '待首次刷新')}</b></span>
     </div>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#sites">查看 4 站实测与配置 →</a>
+      <a class="btn btn-primary" href="#sites">查看 ${sites.length} 站实测与配置 →</a>
       <a class="btn btn-ghost" href="compare/">按次 vs 按量横评 →</a>
       <a class="btn btn-ghost" href="${esc(meta.repoUrl)}" target="_blank" rel="noopener">GitHub 仓库 ⭐</a>
     </div>

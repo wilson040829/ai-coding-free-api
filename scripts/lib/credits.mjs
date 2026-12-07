@@ -8,6 +8,7 @@ const UNITS = {
   cny: { prefix: '¥', suffix: '' },
   point: { prefix: '', suffix: ' 积分' },
   tokens: { prefix: '', suffix: ' tokens' },
+  mtok: { prefix: '', suffix: 'M tokens' },
   'site-usd': { prefix: '', suffix: ' 站内刀' },
 };
 

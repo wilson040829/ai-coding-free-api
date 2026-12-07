@@ -248,7 +248,7 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     ...communityReadme(meta),
     `## 🎯 ${sites.length} 家严选 · 稳定性、模型多样性与不降智实测`,
     '',
-    '拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的四条优质路线：',
+    `拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的 ${sites.length} 条优质路线：`,
     '',
     ...sites.map((s) => `- **${s.bestFor ?? s.name} → [${s.name}](${s.signupUrl})**：${s.recommendReason}`),
     '',

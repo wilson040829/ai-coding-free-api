@@ -45,7 +45,7 @@ function compareRows(sites, byId) {
     const est = estimateTurns(s, snap);
     const billing = sub
       ? `${sub.name} 月订阅`
-      : est?.billing ?? (p.unit === 'point' ? '站内积分' : p.resets ? '每日额度池' : '需登录后查看');
+      : est?.billing ?? (p.unit === 'point' ? '站内积分' : p.unit === 'mtok' ? '按 Token 计费' : p.resets ? '每日额度池' : '需登录后查看');
     const per = est ? `$${Math.round(est.per * 1000) / 1000} / 次` : '—';
     const turns = sub
       ? `${esc(sub.window)}：<br>${sub.estimates.map((e) => `${esc(e.model)} ${esc(e.amount)}`).join('<br>')}`
@@ -53,7 +53,9 @@ function compareRows(sites, byId) {
         ? `<b>${est.turns}</b> 次${p.resets ? ' / 天' : ''}`
         : p.unit === 'point'
           ? '积分未公开换算'
-          : '需登录后查看';
+          : p.unit === 'mtok'
+            ? '按模型消耗 Tokens'
+            : '需登录后查看';
     const shut = !acceptsNew(snap);
     return `<tr${shut ? ' class="shut"' : ''}><td><a href="../sites/${esc(s.id)}/">${esc(s.name)}</a>${
       shut ? ' <span class="tag warn">停注</span>' : ''

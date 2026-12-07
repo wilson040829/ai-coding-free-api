@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T20:35:47.915Z",
+  "generatedAt": "2026-12-07T01:49:03.592Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-06T20:35:42.052Z",
-      "apiOk": false,
-      "pricingOk": false,
-      "latencyMs": 258,
-      "error": "invalid json",
+      "checkedAt": "2026-12-07T01:49:00.070Z",
+      "apiOk": true,
+      "pricingOk": true,
+      "latencyMs": 1671,
+      "error": null,
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
       "registerOpen": null,
@@ -24,11 +24,6 @@
       "topupEnabled": false,
       "services": [],
       "announcements": [
-        {
-          "id": 20,
-          "date": "2026-11-06",
-          "text": "## gpt-6-astra 限量供应通知 gpt-6-astra 已调整为限量供应，**每天北京时间上午 10:00 投放一次，用完即止**。 预计每天仍有 **18 小时以上**可用，具体以实际可用情况为准。"
-        },
         {
           "id": 19,
           "date": "2026-10-24",
@@ -48,6 +43,11 @@
           "id": 16,
           "date": "2026-08-28",
           "text": "为保障服务长期运行，Claude 和 GPT 模型已调整为限量供应，每日分批次发放，用完即止。最新的投放时间为🕙北京时间10:00和19:00（对应UTC时间02:00和11:00），请大家注意时间变更，避免跑空。🕙 额度用完后会报错“402 Budget pool quota has been exhausted.”，等待下一批或切换至 DeepSeek即可继续使用。"
+        },
+        {
+          "id": 15,
+          "date": "2026-07-28",
+          "text": "📢 备用域名正式上线 为进一步提升服务可用性，本站现已推出备用域名：🔗 https://ps.air-outer.com 访问不了原域名的中国大陆用户可使用此域名，备用域名支持 API 接口调用 与 官网访问，与原域名功能完全一致。 原域名 https://agentrouter.org 可继续使用。"
         }
       ],
       "models": [
@@ -59,11 +59,11 @@
           "inputPerMTok": 8,
           "outputPerMTok": 32,
           "groups": [
+            "test",
+            "core",
             "default",
             "probation",
-            "svip",
-            "test",
-            "core"
+            "svip"
           ],
           "protocols": [
             "openai",
@@ -72,12 +72,13 @@
         },
         {
           "name": "gemini-4-carbon",
-          "ratio": 7,
+          "ratio": 2,
           "completionRatio": 5,
           "fixedPrice": null,
-          "inputPerMTok": 14,
-          "outputPerMTok": 70,
+          "inputPerMTok": 4,
+          "outputPerMTok": 20,
           "groups": [
+            "core",
             "svip",
             "test"
           ],
@@ -88,14 +89,15 @@
         },
         {
           "name": "gemini-4-neon",
-          "ratio": 4,
+          "ratio": 2,
           "completionRatio": 5,
           "fixedPrice": null,
-          "inputPerMTok": 8,
-          "outputPerMTok": 40,
+          "inputPerMTok": 4,
+          "outputPerMTok": 20,
           "groups": [
             "svip",
-            "test"
+            "test",
+            "core"
           ],
           "protocols": [
             "gemini",
@@ -121,7 +123,7 @@
           ]
         }
       ],
-      "modelsSource": "cached",
+      "modelsSource": "public-api",
       "defaults": {
         "claude": "deepseek-v4.1-flash",
         "openai": "gpt-6.2-sol"
@@ -129,14 +131,14 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1017,
+        "ms": 1588,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
       "mirrors": [
         {
           "homeUrl": "https://ps.air-outer.com",
-          "online": false
+          "online": true
         }
       ],
       "probeBlocked": false,
@@ -144,24 +146,15 @@
       "dataStale": true,
       "staleFrom": "2026-11-26T09:21:40.916Z",
       "staleFields": [
-        "systemName",
-        "version",
-        "loginMethods",
-        "quotaPerUnit",
-        "inviteeBonusUsd",
-        "inviterBonusUsd",
-        "topupEnabled",
-        "announcements",
-        "models",
-        "defaults"
+        "inviterBonusUsd"
       ]
     },
     {
       "id": "docode",
-      "checkedAt": "2026-12-06T20:35:37.811Z",
+      "checkedAt": "2026-12-07T01:49:01.096Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1644,
+      "latencyMs": 2505,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -213,7 +206,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 994,
+        "ms": 1813,
         "attempts": 1,
         "url": "https://docode.cc/register?aff=DOds"
       },
@@ -231,10 +224,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-06T20:35:36.958Z",
+      "checkedAt": "2026-12-07T01:48:59.672Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 946,
+      "latencyMs": 1225,
       "error": null,
       "systemName": null,
       "version": null,
@@ -258,7 +251,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 941,
+        "ms": 1187,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -271,10 +264,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-06T20:35:36.723Z",
+      "checkedAt": "2026-12-07T01:48:59.994Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 659,
+      "latencyMs": 950,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -300,9 +293,49 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 940,
+        "ms": 2291,
         "attempts": 1,
         "url": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512"
+      },
+      "mirrors": [],
+      "probeBlocked": false,
+      "online": true,
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": []
+    },
+    {
+      "id": "bansosgratis",
+      "checkedAt": "2026-12-07T01:49:00.180Z",
+      "apiOk": true,
+      "pricingOk": false,
+      "latencyMs": 1725,
+      "error": null,
+      "systemName": null,
+      "version": null,
+      "registerOpen": null,
+      "passwordRegister": null,
+      "checkinEnabled": null,
+      "loginMethods": [],
+      "githubMinAccountAgeDays": null,
+      "quotaPerUnit": null,
+      "inviteeBonusUsd": null,
+      "inviterBonusUsd": null,
+      "topupEnabled": null,
+      "services": [],
+      "announcements": [],
+      "models": [],
+      "modelsSource": "login-required",
+      "defaults": {
+        "claude": null,
+        "openai": null
+      },
+      "signup": {
+        "status": 200,
+        "ok": true,
+        "ms": 1304,
+        "attempts": 1,
+        "url": "https://t.me/bansosgratis_bot?start=ref_6063051512"
       },
       "mirrors": [],
       "probeBlocked": false,

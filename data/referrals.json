@@ -70,6 +70,12 @@
       "signupUrl": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_6063051512",
       "inviteCode": "",
       "mirrors": []
+    },
+    "bansosgratis": {
+      "enabled": true,
+      "signupUrl": "https://t.me/bansosgratis_bot?start=ref_6063051512",
+      "inviteCode": "",
+      "mirrors": []
     }
   }
 }
