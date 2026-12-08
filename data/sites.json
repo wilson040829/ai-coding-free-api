@@ -15,12 +15,15 @@
       "GPT-6 API",
       "AgentRouter",
       "Happy Code",
+      "OpenMinds",
       "星驰管家",
       "OmniAI",
       "BG Club",
       "BansosGratis",
       "fable5.2",
       "claude-fable-5.2",
+      "gpt-6-astra",
+      "gpt-6.1-sol",
       "free claude api",
       "free ai coding api"
     ],
@@ -416,6 +419,71 @@
       "community": [
         "控制台官网：https://happycodeai.com",
         "API 独立网关：https://happycodeapi.com"
+      ]
+    },
+    {
+      "id": "openminds",
+      "name": "OpenMinds",
+      "tier": "top",
+      "recommended": true,
+      "bestFor": "GPT-6 全系列每日免费领额度 · 常用邮箱直接注册",
+      "threshold": "常用邮箱 + Turnstile 注册",
+      "tableSummary": "每日 0 点恢复 + 双时段永久码 · GPT-6 全系列不降智",
+      "noGroup": false,
+      "recommendReason": "基于 Sub2API 架构稳态运行，自带节点通道监控与官方 TG 频道（t.me/openminds_one）实时状态播报；支持主流常用邮箱直接注册（免老 GitHub 号），主打 GPT-6 全系列（实测在架 gpt-6-astra、gpt-6.1-sol）原生直出不降智，每天 0 点恢复免费额度，另有 16:00 与 20:00 永久额度福利码。",
+      "subtitle": "Sub2API 稳态站 · 每日 0 点刷新免费额度 + 16:00/20:00 永久福利码，GPT-6 全系列不降智",
+      "remarks": "每日 0 点（北京时间）恢复免费额度；16:00 / 20:00 频道发永久福利码",
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": "每日 0 点刷新免费额度 · 16:00/20:00 频道发 $50~$200 永久福利码",
+        "approx": false,
+        "unit": "usd",
+        "badge": "每日免费领额度",
+        "note": "每日可在站内「每日领取」（https://openminds.one/claim/）免费领取额度，次日北京时间 0 点恢复；每日 16:00、20:00 官方频道发放永久有效福利码。"
+      },
+      "signupUrl": "https://openminds.one/register",
+      "homeUrl": "https://openminds.one",
+      "docsUrl": null,
+      "statusApi": "https://openminds.one/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": ["Sub2API 稳态", "每日免费额度", "GPT-6 全系列", "gpt-6-astra", "gpt-6.1-sol", "邮箱注册", "不降智"],
+      "highlights": [
+        "稳定性强（内置监控 + 频道实时播报）：采用 Sub2API v0.2.26 架构并开启通道实时监控，官方 TG 频道（t.me/openminds_one）透明同步上游波动与恢复状态",
+        "真实 GPT-6 全系列主力（原生不降智）：已公开确认在架可用 gpt-6-astra、gpt-6.1-sol 等 GPT-6 系列模型，完整透传原生推理能力不降智，适配 Codex CLI / Claude Code / Gemini CLI",
+        "持续续航双补给：每天北京时间 0 点恢复每日免费额度（openminds.one/claim/），且每日 16:00、20:00 在官方频道发放每份 $50~$200 的永久有效福利码（不占每日领取额度）",
+        "注册门槛低：开放 @gmail.com / @qq.com / @163.com / @outlook.com 等 16 种常用主流邮箱验证注册，免老 GitHub 号"
+      ],
+      "endpoints": {
+        "anthropic": "https://openminds.one",
+        "openai": "https://openminds.one/v1"
+      },
+      "modelsSummary": "gpt-6-astra · gpt-6.1-sol（GPT 全系列）",
+      "modelsNote": "主打 GPT-6 全系列，官方公告与运行确认在架模型包括 gpt-6-astra、gpt-6.1-sol，原生适配 Codex CLI、Claude Code 与 Gemini CLI 编程使用。",
+      "defaultClaudeModel": "gpt-6.1-sol",
+      "defaultOpenaiModel": "gpt-6-astra",
+      "register": {
+        "methods": ["邮箱验证 + Turnstile"],
+        "requirements": [
+          "点击本页直达入口前往 https://openminds.one 使用白名单主流邮箱（Gmail / QQ / 163 / Outlook 等 16 种常用邮箱）完成验证与 Turnstile 校验注册",
+          "登录后点击左侧「每日领取」（https://openminds.one/claim/）领当日额度；每日 16:00 / 20:00 可在官方 TG 频道领取永久福利码并于「兑换」页兑换"
+        ]
+      },
+      "earnMore": [
+        "每天北京时间 0 点前往站内「每日领取」（https://openminds.one/claim/）领取每日免费额度，用得越多可用额度越高",
+        "每天 16:00、20:00 官方 TG 频道（https://t.me/openminds_one）发放福利兑换码（每份随机 $50~$200），兑换后的额度永久有效且不占每日领取"
+      ],
+      "caveats": [
+        "仅供个人使用 Codex CLI、Claude Code、Gemini CLI 编程开发，禁止倒卖、共享 Key、批量自动化刷量，违者封号",
+        "仅支持 16 种白名单常用邮箱（Gmail、QQ、163、126、Yeah、Foxmail、Outlook、Hotmail、Live、iCloud、Me、Yahoo、Proton、Sina、Aliyun）注册，不支持一次性临时邮箱"
+      ],
+      "community": [
+        "公益站网址：https://openminds.one",
+        "每日额度领取页：https://openminds.one/claim/",
+        "官方 TG 频道：https://t.me/openminds_one ｜ 站长邮箱：admin@openminds.one"
       ]
     }
   ]
