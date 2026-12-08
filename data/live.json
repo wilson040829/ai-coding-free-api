@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T00:45:40.846Z",
+  "generatedAt": "2026-12-08T02:05:37.514Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-08T00:45:34.962Z",
+      "checkedAt": "2026-12-08T02:05:31.259Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 227,
+      "latencyMs": 316,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
@@ -131,7 +131,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 926,
+        "ms": 1140,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
@@ -160,10 +160,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-08T00:45:29.727Z",
+      "checkedAt": "2026-12-08T02:05:25.540Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 681,
+      "latencyMs": 530,
       "error": null,
       "systemName": null,
       "version": null,
@@ -187,7 +187,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 678,
+        "ms": 509,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -200,10 +200,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-08T00:45:29.404Z",
+      "checkedAt": "2026-12-08T02:05:25.640Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 344,
+      "latencyMs": 479,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -229,7 +229,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 332,
+        "ms": 470,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS"
       },
@@ -242,10 +242,10 @@
     },
     {
       "id": "bansosgratis",
-      "checkedAt": "2026-12-08T00:45:30.153Z",
+      "checkedAt": "2026-12-08T02:05:25.973Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1102,
+      "latencyMs": 960,
       "error": null,
       "systemName": null,
       "version": null,
@@ -269,7 +269,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 747,
+        "ms": 584,
         "attempts": 1,
         "url": "https://t.me/bansosgratis_bot?start=ref_6063051512"
       },
@@ -282,10 +282,10 @@
     },
     {
       "id": "happycode",
-      "checkedAt": "2026-12-08T00:45:29.487Z",
+      "checkedAt": "2026-12-08T02:05:25.984Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 388,
+      "latencyMs": 703,
       "error": null,
       "systemName": "Happy Code",
       "version": "0.0.151",
@@ -312,7 +312,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 408,
+        "ms": 639,
         "attempts": 1,
         "url": "https://happycodeai.com/register?aff=HK4PXXM9VJN9"
       },
@@ -325,10 +325,10 @@
     },
     {
       "id": "openminds",
-      "checkedAt": "2026-12-08T00:45:29.452Z",
+      "checkedAt": "2026-12-08T02:05:25.870Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 384,
+      "latencyMs": 704,
       "error": null,
       "systemName": "OpenMinds 公益站",
       "version": "0.2.26",
@@ -354,7 +354,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 382,
+        "ms": 552,
         "attempts": 1,
         "url": "https://openminds.one/register?aff=35U385GAKGWL"
       },
