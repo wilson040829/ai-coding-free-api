@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T00:44:34.854Z",
+  "generatedAt": "2026-12-08T00:45:40.846Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-08T00:44:33.278Z",
-      "apiOk": true,
-      "pricingOk": true,
-      "latencyMs": 1328,
-      "error": null,
+      "checkedAt": "2026-12-08T00:45:34.962Z",
+      "apiOk": false,
+      "pricingOk": false,
+      "latencyMs": 227,
+      "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
       "registerOpen": null,
@@ -123,7 +123,7 @@
           ]
         }
       ],
-      "modelsSource": "public-api",
+      "modelsSource": "cached",
       "defaults": {
         "claude": "deepseek-v4.1-flash",
         "openai": "gpt-6.2-sol"
@@ -131,14 +131,14 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1311,
+        "ms": 926,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
       "mirrors": [
         {
           "homeUrl": "https://ps.air-outer.com",
-          "online": true
+          "online": false
         }
       ],
       "probeBlocked": false,
@@ -146,15 +146,24 @@
       "dataStale": true,
       "staleFrom": "2026-11-26T09:21:40.916Z",
       "staleFields": [
-        "inviterBonusUsd"
+        "systemName",
+        "version",
+        "loginMethods",
+        "quotaPerUnit",
+        "inviteeBonusUsd",
+        "inviterBonusUsd",
+        "topupEnabled",
+        "announcements",
+        "models",
+        "defaults"
       ]
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-08T00:44:33.147Z",
+      "checkedAt": "2026-12-08T00:45:29.727Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1195,
+      "latencyMs": 681,
       "error": null,
       "systemName": null,
       "version": null,
@@ -178,7 +187,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1184,
+        "ms": 678,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -191,10 +200,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-08T00:44:33.158Z",
+      "checkedAt": "2026-12-08T00:45:29.404Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 858,
+      "latencyMs": 344,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -220,7 +229,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 867,
+        "ms": 332,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS"
       },
@@ -233,10 +242,10 @@
     },
     {
       "id": "bansosgratis",
-      "checkedAt": "2026-12-08T00:44:33.234Z",
+      "checkedAt": "2026-12-08T00:45:30.153Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1277,
+      "latencyMs": 1102,
       "error": null,
       "systemName": null,
       "version": null,
@@ -260,7 +269,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1910,
+        "ms": 747,
         "attempts": 1,
         "url": "https://t.me/bansosgratis_bot?start=ref_6063051512"
       },
@@ -273,10 +282,10 @@
     },
     {
       "id": "happycode",
-      "checkedAt": "2026-12-08T00:44:33.302Z",
+      "checkedAt": "2026-12-08T00:45:29.487Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 933,
+      "latencyMs": 388,
       "error": null,
       "systemName": "Happy Code",
       "version": "0.0.151",
@@ -303,7 +312,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 933,
+        "ms": 408,
         "attempts": 1,
         "url": "https://happycodeai.com/register?aff=HK4PXXM9VJN9"
       },
@@ -316,10 +325,10 @@
     },
     {
       "id": "openminds",
-      "checkedAt": "2026-12-08T00:44:33.153Z",
+      "checkedAt": "2026-12-08T00:45:29.452Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 900,
+      "latencyMs": 384,
       "error": null,
       "systemName": "OpenMinds 公益站",
       "version": "0.2.26",
@@ -345,7 +354,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 833,
+        "ms": 382,
         "attempts": 1,
         "url": "https://openminds.one/register?aff=35U385GAKGWL"
       },
