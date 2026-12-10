@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-7%20%E7%AB%99-blue" alt="严选可用">
   <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-7%2F7-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--10%2005.57%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--10%2005.58%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center">
@@ -128,7 +128,7 @@ wire_api = "chat"
 | `gemini-4-neon` | 2 | $4 | $20 | gemini / openai |
 | `gpt-6.2-sol` | 6 | $12 | $60 | openai |
 
-**实时探测**：延迟 215 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 320 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用入口：https://ps.air-outer.com/register?aff=rk8f
@@ -168,7 +168,7 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 1371 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 780 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -227,7 +227,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 系列模型；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
 
-**实时探测**：延迟 741 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 671 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -289,7 +289,7 @@ wire_api = "chat"
 
 > 实测原生满血直连不降智，重点支持 claude-fable-5.2（fable5.2），同时提供 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017，模型丰富且速度稳定，速率限制 20 RPM。
 
-**实时探测**：延迟 987 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1691 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -349,7 +349,7 @@ wire_api = "chat"
 
 > 支持 Anthropic 与 OpenAI 双协议接入，客户端 Base URL 请填写独立网关 https://happycodeapi.com；具体可用模型 ID 与配额请登录后在 https://happycodeai.com 控制台确认。
 
-**实时探测**：延迟 914 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 808 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -410,7 +410,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 全系列，官方公告与运行确认在架模型包括 gpt-6-astra、gpt-6.1-sol，原生适配 Codex CLI、Claude Code 与 Gemini CLI 编程使用。
 
-**实时探测**：延迟 797 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 870 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -470,7 +470,7 @@ wire_api = "chat"
 
 > 站点未开启免登录模型广场（model_plaza_enabled=false），具体可用模型清单与订阅/配额规则请注册登录后在 https://agi.zyxzy.top 控制台确认。
 
-**实时探测**：延迟 1636 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 1022 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -478,9 +478,10 @@ wire_api = "chat"
 
 ## 🔔 自动更新与订阅
 
-GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 31 次快照，覆盖约 13.7 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
+GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 32 次快照，覆盖约 13.9 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
 
 最近变动：
+- `2026-12-10` 🆕 新收录 agi (zyxzy)：注册登录后在 https://agi.zyxzy.top 控制台查看当前额度与订阅配置（支持邮箱直接注册，无后缀与验证码限制）。
 - `2026-12-08` 🆕 新收录 OpenMinds：每日可在站内「每日领取」（https://openminds.one/claim/）免费领取额度，次日北京时间 0 点恢复；每日 16:00、20:00 官方频道发放永久有效福利码。
 - `2026-12-07` 🆕 新收录 Happy Code：注册登录后在 https://happycodeai.com 控制台查看当前额度与可用套餐（支持邮箱验证注册）。
 - `2026-12-07` 🆕 新收录 BG Club：注册送 600M tokens
