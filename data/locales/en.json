@@ -22,7 +22,7 @@
     "submitText": "Know a reliable, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 6 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
+    "intro": "Curated selection of 7 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -155,6 +155,14 @@
       "notes": "Live models include gpt-6-astra and gpt-6.1-sol for Codex CLI, Claude Code, and Gemini CLI. Personal coding use only; temporary emails are blocked.",
       "dailyNote": "Daily claim resets 00:00 UTC+8; 16:00 & 20:00 permanent codes ($50-$200)",
       "remarks": "Resets daily at 00:00 UTC+8; 16:00/20:00 permanent codes on t.me/openminds_one"
+    },
+    "agizyx": {
+      "summary": "Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — unrestricted email signup with no captcha, full-strength Anthropic /v1/messages, OpenAI /v1/chat/completions & /v1/responses routing.",
+      "bestFor": "Captcha-free email signup & full protocol routing",
+      "threshold": "Any email verification (no captcha)",
+      "registration": "Register via the direct link{inviteSuffixEn} on https://agi.zyxzy.top using email verification (no email domain restriction or captcha).",
+      "notes": "Public model plaza is disabled prior to login; check the dashboard at https://agi.zyxzy.top for live models and quota details. Backup QQ group: 1131920144.",
+      "remarks": "Sub2API v0.2.28; check dashboard after login for live models"
     }
   }
 }

@@ -16,6 +16,7 @@
       "AgentRouter",
       "Happy Code",
       "OpenMinds",
+      "agi.zyxzy.top",
       "星驰管家",
       "OmniAI",
       "BG Club",
@@ -484,6 +485,64 @@
         "公益站网址：https://openminds.one",
         "每日额度领取页：https://openminds.one/claim/",
         "官方 TG 频道：https://t.me/openminds_one ｜ 站长邮箱：admin@openminds.one"
+      ]
+    },
+    {
+      "id": "agizyx",
+      "name": "agi (zyxzy)",
+      "tier": "top",
+      "recommended": false,
+      "bestFor": "零验证码邮箱直注 · 三协议全路由实时监控不降智",
+      "threshold": "任意邮箱验证直接注册（无验证码）",
+      "tableSummary": "Sub2API v0.2.28 + 60s 通道监控 · 三路由原生不降智",
+      "noGroup": false,
+      "recommendReason": "基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；支持任意邮箱验证直接注册（无验证码与后缀限制），实测 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 Codex /v1/responses 全路由在架直出不降智，配套 QQ 防失联群（1131920144）。",
+      "subtitle": "Sub2API v0.2.28 稳态网关 · 无验证码任意邮箱直注，Claude / Chat / Responses 全路由不降智",
+      "remarks": "支持任意邮箱验证直接注册；登录后于控制台查看可用模型与当前额度",
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": null,
+        "approx": false,
+        "unit": "usd",
+        "badge": "无验证码邮箱直注",
+        "note": "注册登录后在 https://agi.zyxzy.top 控制台查看当前额度与订阅配置（支持邮箱直接注册，无后缀与验证码限制）。"
+      },
+      "signupUrl": "https://agi.zyxzy.top/register",
+      "homeUrl": "https://agi.zyxzy.top",
+      "docsUrl": null,
+      "statusApi": "https://agi.zyxzy.top/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": ["Sub2API v0.2.28", "无验证码直注", "三路由全支持", "Anthropic", "OpenAI", "Responses", "不降智"],
+      "highlights": [
+        "稳定性强（新版 Sub2API v0.2.28 + 60s 实时通道监控）：开启 v1 通道实时监测与自动调度，保障高峰期请求稳定转发",
+        "全编程协议直连不降智：实测 /v1/messages（Anthropic）、/v1/chat/completions（OpenAI Chat）与 /v1/responses（Codex Responses）三大接口均正常在架，完整保留原生推理能力",
+        "注册极简零阻碍：开放邮箱验证直接注册，既不设主流邮箱后缀白名单限制，也无 Turnstile 或滑块验证码，免老 GitHub 号即可开通"
+      ],
+      "endpoints": {
+        "anthropic": "https://agi.zyxzy.top",
+        "openai": "https://agi.zyxzy.top/v1"
+      },
+      "modelsSummary": "登录后于控制台查看可用模型",
+      "modelsNote": "站点未开启免登录模型广场（model_plaza_enabled=false），具体可用模型清单与订阅/配额规则请注册登录后在 https://agi.zyxzy.top 控制台确认。",
+      "register": {
+        "methods": ["任意邮箱验证注册"],
+        "requirements": [
+          "点击本页直达入口前往 https://agi.zyxzy.top 使用邮箱接收验证码直接完成注册（无验证码拦截、无邮箱后缀限制）",
+          "登录后可在控制台生成 API Key 并查看当前可用模型及订阅方案，防失联 QQ 群：1131920144"
+        ]
+      },
+      "earnMore": [],
+      "caveats": [
+        "站点未开放免登录公开模型列表与余额公告，具体可用模型 ID、计费方式及额度详情请以登录后控制台为准",
+        "如遇通道波动或入口更新，可加入站点公告栏注明的防失联 QQ 群：1131920144"
+      ],
+      "community": [
+        "网关首页：https://agi.zyxzy.top",
+        "QQ 群（防失联）：1131920144"
       ]
     }
   ]
