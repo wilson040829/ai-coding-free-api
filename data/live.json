@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T06:04:45.903Z",
+  "generatedAt": "2026-12-10T22:52:50.968Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-10T06:04:39.628Z",
+      "checkedAt": "2026-12-10T22:52:44.870Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 331,
+      "latencyMs": 314,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
@@ -131,7 +131,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1162,
+        "ms": 1178,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
@@ -160,10 +160,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-10T06:04:33.865Z",
+      "checkedAt": "2026-12-10T22:52:39.151Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 555,
+      "latencyMs": 506,
       "error": null,
       "systemName": null,
       "version": null,
@@ -187,7 +187,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 539,
+        "ms": 492,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -200,10 +200,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-10T06:04:33.896Z",
+      "checkedAt": "2026-12-10T22:52:39.223Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 460,
+      "latencyMs": 422,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -229,7 +229,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 447,
+        "ms": 416,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS"
       },
@@ -242,13 +242,13 @@
     },
     {
       "id": "happycode",
-      "checkedAt": "2026-12-10T06:04:34.086Z",
+      "checkedAt": "2026-12-10T22:52:39.417Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 579,
+      "latencyMs": 571,
       "error": null,
       "systemName": "Happy Code",
-      "version": "0.0.152",
+      "version": "0.0.154",
       "registerOpen": true,
       "passwordRegister": true,
       "checkinEnabled": null,
@@ -272,7 +272,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 554,
+        "ms": 519,
         "attempts": 1,
         "url": "https://happycodeai.com/register?aff=HK4PXXM9VJN9"
       },
@@ -285,10 +285,10 @@
     },
     {
       "id": "openminds",
-      "checkedAt": "2026-12-10T06:04:34.033Z",
+      "checkedAt": "2026-12-10T22:52:39.055Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 588,
+      "latencyMs": 398,
       "error": null,
       "systemName": "OpenMinds 公益站",
       "version": "0.2.26",
@@ -314,7 +314,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 643,
+        "ms": 382,
         "attempts": 1,
         "url": "https://openminds.one/register?aff=35U385GAKGWL"
       },
@@ -327,11 +327,11 @@
     },
     {
       "id": "agizyx",
-      "checkedAt": "2026-12-10T06:04:34.164Z",
-      "apiOk": true,
+      "checkedAt": "2026-12-10T22:52:43.886Z",
+      "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 845,
-      "error": null,
+      "latencyMs": 96,
+      "error": "invalid json",
       "systemName": "agi",
       "version": "0.2.28",
       "registerOpen": true,
@@ -356,16 +356,23 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 894,
+        "ms": 581,
         "attempts": 1,
         "url": "https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"
       },
       "mirrors": [],
       "probeBlocked": false,
       "online": true,
-      "dataStale": false,
-      "staleFrom": null,
-      "staleFields": []
+      "dataStale": true,
+      "staleFrom": "2026-12-10T06:04:34.164Z",
+      "staleFields": [
+        "systemName",
+        "version",
+        "registerOpen",
+        "passwordRegister",
+        "loginMethods",
+        "topupEnabled"
+      ]
     }
   ]
 }
