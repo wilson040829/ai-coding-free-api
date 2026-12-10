@@ -10,7 +10,7 @@ Verified Uptime · Authentic Multi-Model Coverage · Full-Strength Quality — C
 
 Curated selection of 6 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
 
-**Snapshot updated:** 2026-12-10 06:02 UTC
+**Snapshot updated:** 2026-12-10 06:04 UTC
 
 ## Verified Providers
 
@@ -69,7 +69,7 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** GPT6a
-- **Snapshot updated:** 2026-12-10 06:02 UTC
+- **Snapshot updated:** 2026-12-10 06:04 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -91,7 +91,7 @@ API credentials, Base URL, and model IDs are managed directly inside the Telegra
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Available Models:** GPT-6 系列
-- **Snapshot updated:** 2026-12-10 06:02 UTC
+- **Snapshot updated:** 2026-12-10 06:04 UTC
 - **Notes:** No promo tasks required; direct registration & daily codes at invite.omniai.cc
 
 [Open & Register](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
@@ -115,7 +115,7 @@ Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omnia
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** 登录后于控制台查看可用模型
-- **Snapshot updated:** 2026-12-10 06:02 UTC
+- **Snapshot updated:** 2026-12-10 06:04 UTC
 - **Notes:** Console happycodeai.com; API gateway happycodeapi.com; check dashboard after login
 
 [Open & Register](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/happycode/)
@@ -139,7 +139,7 @@ Keep domains distinct: manage keys at https://happycodeai.com, and configure API
 - **Daily renewal:** Daily claim resets 00:00 UTC+8; 16:00 & 20:00 permanent codes ($50-$200)
 - **Status:** Reachable
 - **Available Models:** gpt-6-astra · gpt-6.1-sol（GPT 全系列）
-- **Snapshot updated:** 2026-12-10 06:02 UTC
+- **Snapshot updated:** 2026-12-10 06:04 UTC
 - **Notes:** Resets daily at 00:00 UTC+8; 16:00/20:00 permanent codes on t.me/openminds_one
 
 [Open & Register](https://openminds.one/register?aff=35U385GAKGWL) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/openminds/)
@@ -163,7 +163,7 @@ Live models include gpt-6-astra and gpt-6.1-sol for Codex CLI, Claude Code, and 
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** Claude 系列 · GPT 系列 · 主流国模
-- **Snapshot updated:** 2026-12-10 06:02 UTC
+- **Snapshot updated:** 2026-12-10 06:04 UTC
 - **Notes:** Claude, GPT & Chinese models; 1-invite unlock (captcha-free alt email works)
 
 [Open & Register](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/agizyx/)
