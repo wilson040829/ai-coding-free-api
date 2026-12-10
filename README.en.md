@@ -4,13 +4,13 @@
 
 Verified Uptime · Authentic Multi-Model Coverage · Full-Strength Quality — Curated Free API Gateways for Claude Code, Codex & Cursor
 
-[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [**👉 BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512) · [**👉 Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [**👉 OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL) · [**👉 agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)
+[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [**👉 Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [**👉 OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL) · [**👉 agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)
 
 [Live Website](https://wilson040829.github.io/ai-coding-free-api/en/) · [GitHub Repo](https://github.com/wilson040829/ai-coding-free-api)
 
-Curated selection of 7 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
+Curated selection of 6 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
 
-**Snapshot updated:** 2026-12-10 05:58 UTC
+**Snapshot updated:** 2026-12-10 06:02 UTC
 
 ## Verified Providers
 
@@ -19,10 +19,9 @@ Curated selection of 7 reliable, responsive, full-strength AI coding API relays 
 | [**AgentRouter**](https://agentrouter.org/register?aff=rk8f)<br><sub>GitHub &gt;= 1 yr or LinuxDO</sub> | [**Open &amp; Register →**](https://agentrouter.org/register?aff=rk8f) | **$175**<br><sub>$25/day · Daily check-in</sub> | `deepseek-v4.1-flash` · `gemini-4-carbon` · `gemini-4-neon` · `gpt-6.2-sol` | Dual-route reliability (main + mainland mirror) with live DeepSeek-V4.1-Flash, GPT-6.2-Sol, and Gemini-4-Carbon/Neon; full-strength native output, $175 first day + $25/day. |
 | [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram account (1-click Bot)</sub> | [**Open &amp; Register →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>See dashboard</sub> | **GPT6a** | High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength GPT6a. |
 | [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>Direct web registration (no tasks)</sub> | [**Open &amp; Register →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc. |
-| [**BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)<br><sub>One-click Telegram Bot start (overseas site)</sub> | [**Open &amp; Register →**](https://t.me/bansosgratis_bot?start=ref_6063051512) | **600M tokens**<br><sub>500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)</sub> | **claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017** | Fast overseas gateway (bansos.gratis / BG Bot) with zero-degradation full-strength inference — highlights claude-fable-5.2 (fable5.2) plus 600M initial tokens and 500M weekly renewal. |
 | [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>Email verification signup (no GitHub age limit)</sub> | [**Open &amp; Register →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | **See dashboard**<br><sub>See dashboard</sub> | **登录后于控制台查看可用模型** | Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic &amp; OpenAI pass-through. |
 | [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://openminds.one/register?aff=35U385GAKGWL) | **See dashboard**<br><sub>Daily claim resets 00:00 UTC+8; 16:00 &amp; 20:00 permanent codes ($50-$200)</sub> | **gpt-6-astra · gpt-6.1-sol（GPT 全系列）** | Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring &amp; transparent TG status alerts — full-strength GPT-6 series (gpt-6-astra, gpt-6.1-sol), daily 00:00 UTC+8 claimable credits plus 16:00/20:00 permanent promo codes. |
-| [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>Any email verification (no captcha)</sub> | [**Open &amp; Register →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | **See dashboard**<br><sub>See dashboard</sub> | **登录后于控制台查看可用模型** | Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — unrestricted email signup with no captcha, full-strength Anthropic /v1/messages, OpenAI /v1/chat/completions &amp; /v1/responses routing. |
+| [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>Any email · 1 invite to unlock (alt email works)</sub> | [**Open &amp; Register →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | **See dashboard**<br><sub>See dashboard</sub> | **Claude 系列 · GPT 系列 · 主流国模** | Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT &amp; top Chinese models across /v1/messages, /v1/chat/completions &amp; /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy). |
 
 **Combined first-day USD credits across 2 open providers: $1175.**
 
@@ -70,7 +69,7 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** GPT6a
-- **Snapshot updated:** 2026-12-10 05:58 UTC
+- **Snapshot updated:** 2026-12-10 06:02 UTC
 - **Notes:** 0.25x multiplier; Telegram Bot onboarding
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -92,7 +91,7 @@ API credentials, Base URL, and model IDs are managed directly inside the Telegra
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Available Models:** GPT-6 系列
-- **Snapshot updated:** 2026-12-10 05:58 UTC
+- **Snapshot updated:** 2026-12-10 06:02 UTC
 - **Notes:** No promo tasks required; direct registration & daily codes at invite.omniai.cc
 
 [Open & Register](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
@@ -107,31 +106,6 @@ Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omnia
 
 - Anthropic Base URL: `https://sub.omniai.cc`
 - OpenAI Base URL: `https://sub.omniai.cc/v1`
-## BG Club
-
-> **Stability & Model Highlights:** Fast overseas gateway (bansos.gratis / BG Bot) with zero-degradation full-strength inference — highlights claude-fable-5.2 (fable5.2) plus 600M initial tokens and 500M weekly renewal.
-
-- **Best For:** Fast international routing, full-strength non-degraded claude-fable-5.2 (fable5.2) & multi-model coding | **Threshold:** One-click Telegram Bot start (overseas site)
-- **First-day credits:** 600M tokens
-- **Signup:** 600M tokens
-- **Daily renewal:** 500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)
-- **Status:** Reachable
-- **Available Models:** claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017
-- **Snapshot updated:** 2026-12-10 05:58 UTC
-- **Notes:** Fast overseas site, full-strength non-degraded fable5.2 (claude-fable-5.2), 20 RPM, weekly 500M renewal
-
-[Open & Register](https://t.me/bansosgratis_bot?start=ref_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/bansosgratis/)
-
-### Onboarding Requirements
-
-Open the Telegram bot link and tap Start to activate your 600M tokens balance and API key (portal: https://bansos.gratis).
-
-### Key Caveats
-
-Overseas full-strength relay supporting claude-fable-5.2 (fable5.2), gpt-6.2-astra, glm-5.4, kimi-k3.1-pro, qwen4-max, and deepseek-v4.1-flash-1017 at 20 RPM.
-
-- Anthropic Base URL: `https://bansos.gratis`
-- OpenAI Base URL: `https://bansos.gratis/v1`
 ## Happy Code
 
 > **Stability & Model Highlights:** Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic & OpenAI pass-through.
@@ -141,7 +115,7 @@ Overseas full-strength relay supporting claude-fable-5.2 (fable5.2), gpt-6.2-ast
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** 登录后于控制台查看可用模型
-- **Snapshot updated:** 2026-12-10 05:58 UTC
+- **Snapshot updated:** 2026-12-10 06:02 UTC
 - **Notes:** Console happycodeai.com; API gateway happycodeapi.com; check dashboard after login
 
 [Open & Register](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/happycode/)
@@ -165,7 +139,7 @@ Keep domains distinct: manage keys at https://happycodeai.com, and configure API
 - **Daily renewal:** Daily claim resets 00:00 UTC+8; 16:00 & 20:00 permanent codes ($50-$200)
 - **Status:** Reachable
 - **Available Models:** gpt-6-astra · gpt-6.1-sol（GPT 全系列）
-- **Snapshot updated:** 2026-12-10 05:58 UTC
+- **Snapshot updated:** 2026-12-10 06:02 UTC
 - **Notes:** Resets daily at 00:00 UTC+8; 16:00/20:00 permanent codes on t.me/openminds_one
 
 [Open & Register](https://openminds.one/register?aff=35U385GAKGWL) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/openminds/)
@@ -182,25 +156,25 @@ Live models include gpt-6-astra and gpt-6.1-sol for Codex CLI, Claude Code, and 
 - OpenAI Base URL: `https://openminds.one/v1`
 ## agi (zyxzy)
 
-> **Stability & Model Highlights:** Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — unrestricted email signup with no captcha, full-strength Anthropic /v1/messages, OpenAI /v1/chat/completions & /v1/responses routing.
+> **Stability & Model Highlights:** Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT & top Chinese models across /v1/messages, /v1/chat/completions & /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy).
 
-- **Best For:** Captcha-free email signup & full protocol routing | **Threshold:** Any email verification (no captcha)
+- **Best For:** Claude + GPT + Chinese models · 1-invite unlock | **Threshold:** Any email · 1 invite to unlock (alt email works)
 - **First-day credits:** See dashboard
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
-- **Available Models:** 登录后于控制台查看可用模型
-- **Snapshot updated:** 2026-12-10 05:58 UTC
-- **Notes:** Sub2API v0.2.28; check dashboard after login for live models
+- **Available Models:** Claude 系列 · GPT 系列 · 主流国模
+- **Snapshot updated:** 2026-12-10 06:02 UTC
+- **Notes:** Claude, GPT & Chinese models; 1-invite unlock (captcha-free alt email works)
 
 [Open & Register](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/agizyx/)
 
 ### Onboarding Requirements
 
-Register via the direct link on https://agi.zyxzy.top using email verification (no email domain restriction or captcha).
+Register via the direct link on https://agi.zyxzy.top with any email (no domain limit or captcha), then satisfy the 1-invite requirement (a secondary email account works easily) to unlock access.
 
 ### Key Caveats
 
-Public model plaza is disabled prior to login; check the dashboard at https://agi.zyxzy.top for live models and quota details. Backup QQ group: 1131920144.
+Supports Claude, GPT, and Chinese models; check the dashboard at https://agi.zyxzy.top after unlocking for exact model IDs and quota details. Backup QQ group: 1131920144.
 
 - Anthropic Base URL: `https://agi.zyxzy.top`
 - OpenAI Base URL: `https://agi.zyxzy.top/v1`

@@ -19,12 +19,11 @@
       "agi.zyxzy.top",
       "星驰管家",
       "OmniAI",
-      "BG Club",
-      "BansosGratis",
-      "fable5.2",
-      "claude-fable-5.2",
       "gpt-6-astra",
       "gpt-6.1-sol",
+      "Claude API",
+      "GPT API",
+      "国产大模型",
       "free claude api",
       "free ai coding api"
     ],
@@ -293,78 +292,6 @@
       ]
     },
     {
-      "id": "bansosgratis",
-      "name": "BG Club",
-      "subtitle": "海外高速满血直连站 · 600M tokens 起步、每周续 500M，主力可用 claude-fable-5.2 等旗舰模型",
-      "tier": "top",
-      "recommended": true,
-      "panel": "relay",
-      "homeUrl": "https://bansos.gratis",
-      "signupUrl": "https://t.me/bansosgratis_bot?start=ref_6063051512",
-      "statusApi": "https://bansos.gratis/v1/models",
-      "inviteCode": null,
-      "threshold": "TG 机器人一键领取（外国站）",
-      "bestFor": "追求海外高速直连、原生满血不降智与 fable5.2 等前沿旗舰模型体验",
-      "tableSummary": "外国站速度快 · 满血不降智 · 主力 fable5.2",
-      "recommendReason": "纯正外国公益站，响应速度快、实测满血不降智！TG 机器人启动即领 600M tokens 额度（每周续 500M tokens，速率限制 20 RPM；在 BG Club 社群正常交流每日可额外获最高 100M tokens），直接可用 claude-fable-5.2（fable5.2）、gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017 六款主力模型。",
-      "tags": [
-        "外国站",
-        "速度快",
-        "不降智",
-        "fable5.2",
-        "claude-fable-5.2",
-        "gpt-6.2-astra",
-        "BansosGratis",
-        "BG Club"
-      ],
-      "modelsSummary": "claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017",
-      "modelsNote": "实测原生满血直连不降智，重点支持 claude-fable-5.2（fable5.2），同时提供 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017，模型丰富且速度稳定，速率限制 20 RPM。",
-      "defaultClaudeModel": "claude-fable-5.2",
-      "defaultOpenaiModel": "gpt-6.2-astra",
-      "endpoints": {
-        "anthropic": "https://bansos.gratis",
-        "openai": "https://bansos.gratis/v1"
-      },
-      "credits": {
-        "signup": 600,
-        "invite": null,
-        "dailyCheckin": null,
-        "dailyNote": "每周续 500M tokens · BG Club 交流每日最高另领 100M tokens",
-        "unit": "mtok"
-      },
-      "highlights": [
-        "纯正外国高速站：海外直连链路响应快、延迟表现稳，长上下文编程交互流畅",
-        "原生满血不降智：重点支持 claude-fable-5.2（fable5.2），并同时配备 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017",
-        "大额稳定配额：初始即配 600M tokens，后续每周自动续补 500M tokens（20 RPM）",
-        "社群互动加额：在 BG Club 群内正常聊天或分享即可每次获 1M tokens，每日最高另领 100M tokens"
-      ],
-      "register": {
-        "requirements": [
-          "通过上方直达入口打开 Telegram @bansosgratis_bot 并点击 Start 启动",
-          "按机器人指引完成启动并加入 BG Club 社群（如需），即可在后台查看 600M tokens 额度并获取 API Key",
-          "Web 门户：https://bansos.gratis ｜ Telegram Bot：https://t.me/bansosgratis_bot?start=ref_6063051512"
-        ],
-        "steps": [
-          "点击直达入口启动 Telegram @bansosgratis_bot",
-          "在机器人菜单查看 600M tokens 初始额度与最新节点/Key 信息",
-          "在 Claude Code / Codex CLI 填入 https://bansos.gratis（OpenAI 协议填 https://bansos.gratis/v1）与 API Key，模型选用 claude-fable-5.2 即可"
-        ]
-      },
-      "earnMore": [
-        "每周自动续期：账户每周续补 500M tokens（按周期自动刷新续额）",
-        "社群交流奖励：在 BG Club 群内正常发言或分享内容每次获 1M tokens，每日上限 100M tokens（刷屏、超短文本或仅发表情不计入）"
-      ],
-      "caveats": [
-        "当前接口速率限制为 20 RPM，并发较高的批量脚本请注意控制请求节奏",
-        "BG Club 社群发言仅计入正常交流与分享，勿发刷屏内容、过短文本或纯表情"
-      ],
-      "community": [
-        "Web 门户：https://bansos.gratis",
-        "Telegram Bot：https://t.me/bansosgratis_bot"
-      ],
-      "remarks": "纯正外国高速站，实测满血不降智、重点推荐 fable5.2（claude-fable-5.2）；速率限制 20 RPM，每周续 500M tokens"
-    },
-    {
       "id": "happycode",
       "name": "Happy Code",
       "tier": "top",
@@ -491,14 +418,14 @@
       "id": "agizyx",
       "name": "agi (zyxzy)",
       "tier": "top",
-      "recommended": false,
-      "bestFor": "零验证码邮箱直注 · 三协议全路由实时监控不降智",
-      "threshold": "任意邮箱验证直接注册（无验证码）",
-      "tableSummary": "Sub2API v0.2.28 + 60s 通道监控 · 三路由原生不降智",
+      "recommended": true,
+      "bestFor": "Claude + GPT + 国模全覆盖 · 邀 1 人即可激活（可小号通过）",
+      "threshold": "任意邮箱直注 · 邀 1 人解锁（可用小号自邀）",
+      "tableSummary": "覆盖 Claude / GPT / 国模不降智 · 邀 1 人可小号激活",
       "noGroup": false,
-      "recommendReason": "基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；支持任意邮箱验证直接注册（无验证码与后缀限制），实测 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 Codex /v1/responses 全路由在架直出不降智，配套 QQ 防失联群（1131920144）。",
-      "subtitle": "Sub2API v0.2.28 稳态网关 · 无验证码任意邮箱直注，Claude / Chat / Responses 全路由不降智",
-      "remarks": "支持任意邮箱验证直接注册；登录后于控制台查看可用模型与当前额度",
+      "recommendReason": "基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；核心主打同时提供 Claude、GPT 与主流国模（国产大模型），全路由（/v1/messages、/v1/chat/completions、/v1/responses）原生直出不降智！站内激活门槛为邀请 1 人即可使用，由于支持任意邮箱免验证码直注，也可直接注册一个小号轻松通过门槛。",
+      "subtitle": "Sub2API v0.2.28 · Claude / GPT / 国模全覆盖不降智，邀 1 人即可激活（可注册小号达标）",
+      "remarks": "覆盖 Claude / GPT / 国模；门槛需邀 1 人激活，无验证码支持注册小号通过",
       "panel": "sub2api",
       "credits": {
         "signup": null,
@@ -507,8 +434,8 @@
         "dailyNote": null,
         "approx": false,
         "unit": "usd",
-        "badge": "无验证码邮箱直注",
-        "note": "注册登录后在 https://agi.zyxzy.top 控制台查看当前额度与订阅配置（支持邮箱直接注册，无后缀与验证码限制）。"
+        "badge": "邀 1 人激活（可小号）",
+        "note": "覆盖 Claude、GPT 与国模；平台门槛为邀请 1 人即可解锁使用（任意邮箱免验证码直注，注册小号即可轻松通过门槛），详情登录后于控制台查看。"
       },
       "signupUrl": "https://agi.zyxzy.top/register",
       "homeUrl": "https://agi.zyxzy.top",
@@ -516,29 +443,29 @@
       "statusApi": "https://agi.zyxzy.top/api/v1/settings/public",
       "pricingApi": null,
       "mirrors": [],
-      "tags": ["Sub2API v0.2.28", "无验证码直注", "三路由全支持", "Anthropic", "OpenAI", "Responses", "不降智"],
+      "tags": ["Sub2API v0.2.28", "Claude", "GPT", "国模", "邀1人可用", "可小号过门槛", "不降智"],
       "highlights": [
-        "稳定性强（新版 Sub2API v0.2.28 + 60s 实时通道监控）：开启 v1 通道实时监测与自动调度，保障高峰期请求稳定转发",
-        "全编程协议直连不降智：实测 /v1/messages（Anthropic）、/v1/chat/completions（OpenAI Chat）与 /v1/responses（Codex Responses）三大接口均正常在架，完整保留原生推理能力",
-        "注册极简零阻碍：开放邮箱验证直接注册，既不设主流邮箱后缀白名单限制，也无 Turnstile 或滑块验证码，免老 GitHub 号即可开通"
+        "三大阵营模型齐全不降智：重点覆盖 Claude、GPT 以及国产主流大模型（国模），实测 /v1/messages、/v1/chat/completions 与 /v1/responses 三协议全在架直出不降智",
+        "门槛极易通过（可注册小号激活）：站内规则为邀请 1 人即可激活使用；因开放任意邮箱验证直注且无验证码、不限制邮箱后缀，用备用邮箱注册一个小号走邀请即可快速达标",
+        "稳定性强（新版 Sub2API v0.2.28 + 60s 实时监控）：内置 v1 通道实时监测与自动调度，保障开发高峰期请求稳定转发"
       ],
       "endpoints": {
         "anthropic": "https://agi.zyxzy.top",
         "openai": "https://agi.zyxzy.top/v1"
       },
-      "modelsSummary": "登录后于控制台查看可用模型",
-      "modelsNote": "站点未开启免登录模型广场（model_plaza_enabled=false），具体可用模型清单与订阅/配额规则请注册登录后在 https://agi.zyxzy.top 控制台确认。",
+      "modelsSummary": "Claude 系列 · GPT 系列 · 主流国模",
+      "modelsNote": "支持 Claude、GPT 与主流国产大模型（国模），同时覆盖 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 Codex /v1/responses 协议；具体可用模型 ID 与配额请登录后于 https://agi.zyxzy.top 控制台确认。",
       "register": {
-        "methods": ["任意邮箱验证注册"],
+        "methods": ["任意邮箱验证注册", "邀 1 人激活（支持小号）"],
         "requirements": [
-          "点击本页直达入口前往 https://agi.zyxzy.top 使用邮箱接收验证码直接完成注册（无验证码拦截、无邮箱后缀限制）",
-          "登录后可在控制台生成 API Key 并查看当前可用模型及订阅方案，防失联 QQ 群：1131920144"
+          "点击本页直达入口前往 https://agi.zyxzy.top 用常用邮箱接收验证码完成主号注册（无验证码拦截、无邮箱后缀限制）",
+          "门槛为邀请 1 人即可开启使用：由于无验证码且不卡邮箱后缀，可用备用邮箱再注册一个小号通过该门槛，防失联 QQ 群：1131920144"
         ]
       },
       "earnMore": [],
       "caveats": [
-        "站点未开放免登录公开模型列表与余额公告，具体可用模型 ID、计费方式及额度详情请以登录后控制台为准",
-        "如遇通道波动或入口更新，可加入站点公告栏注明的防失联 QQ 群：1131920144"
+        "使用前需满足「邀请 1 人」激活门槛，建议用个人备用邮箱正常注册 1 个小号过门槛，切勿高频批量恶意刷号",
+        "具体 Claude / GPT / 国模的模型列表与额度细则需在登录过门槛后于控制台查看；防失联 QQ 群：1131920144"
       ],
       "community": [
         "网关首页：https://agi.zyxzy.top",

@@ -17,7 +17,6 @@ AI Coding Free API 精选导航 的自动变动记录：站点上下线、额度
 ## 2026-12-07
 
 - 🆕 新收录 Happy Code：注册登录后在 https://happycodeai.com 控制台查看当前额度与可用套餐（支持邮箱验证注册）。 <sub>03:40 UTC</sub>
-- 🆕 新收录 BG Club：注册送 600M tokens <sub>01:50 UTC</sub>
 
 ## 2026-12-02
 

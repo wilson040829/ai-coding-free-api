@@ -22,7 +22,7 @@
     "submitText": "Know a reliable, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 7 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
+    "intro": "Curated selection of 6 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -130,15 +130,6 @@
       "dailyNote": "Daily credit codes at invite.omniai.cc",
       "remarks": "No promo tasks required; direct registration & daily codes at invite.omniai.cc"
     },
-    "bansosgratis": {
-      "summary": "Fast overseas gateway (bansos.gratis / BG Bot) with zero-degradation full-strength inference — highlights claude-fable-5.2 (fable5.2) plus 600M initial tokens and 500M weekly renewal.",
-      "bestFor": "Fast international routing, full-strength non-degraded claude-fable-5.2 (fable5.2) & multi-model coding",
-      "threshold": "One-click Telegram Bot start (overseas site)",
-      "registration": "Open the Telegram bot link{inviteSuffixEn} and tap Start to activate your 600M tokens balance and API key (portal: https://bansos.gratis).",
-      "notes": "Overseas full-strength relay supporting claude-fable-5.2 (fable5.2), gpt-6.2-astra, glm-5.4, kimi-k3.1-pro, qwen4-max, and deepseek-v4.1-flash-1017 at 20 RPM.",
-      "dailyNote": "500M tokens/week renewal · up to 100M/day via BG Club chat (1M/msg, no spam)",
-      "remarks": "Fast overseas site, full-strength non-degraded fable5.2 (claude-fable-5.2), 20 RPM, weekly 500M renewal"
-    },
     "happycode": {
       "summary": "Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic & OpenAI pass-through.",
       "bestFor": "Separated console/API routing & email-only signup",
@@ -157,12 +148,12 @@
       "remarks": "Resets daily at 00:00 UTC+8; 16:00/20:00 permanent codes on t.me/openminds_one"
     },
     "agizyx": {
-      "summary": "Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — unrestricted email signup with no captcha, full-strength Anthropic /v1/messages, OpenAI /v1/chat/completions & /v1/responses routing.",
-      "bestFor": "Captcha-free email signup & full protocol routing",
-      "threshold": "Any email verification (no captcha)",
-      "registration": "Register via the direct link{inviteSuffixEn} on https://agi.zyxzy.top using email verification (no email domain restriction or captcha).",
-      "notes": "Public model plaza is disabled prior to login; check the dashboard at https://agi.zyxzy.top for live models and quota details. Backup QQ group: 1131920144.",
-      "remarks": "Sub2API v0.2.28; check dashboard after login for live models"
+      "summary": "Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT & top Chinese models across /v1/messages, /v1/chat/completions & /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy).",
+      "bestFor": "Claude + GPT + Chinese models · 1-invite unlock",
+      "threshold": "Any email · 1 invite to unlock (alt email works)",
+      "registration": "Register via the direct link{inviteSuffixEn} on https://agi.zyxzy.top with any email (no domain limit or captcha), then satisfy the 1-invite requirement (a secondary email account works easily) to unlock access.",
+      "notes": "Supports Claude, GPT, and Chinese models; check the dashboard at https://agi.zyxzy.top after unlocking for exact model IDs and quota details. Backup QQ group: 1131920144.",
+      "remarks": "Claude, GPT & Chinese models; 1-invite unlock (captcha-free alt email works)"
     }
   }
 }

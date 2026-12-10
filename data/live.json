@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T05:58:31.376Z",
+  "generatedAt": "2026-12-10T06:02:16.965Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-10T05:58:25.191Z",
+      "checkedAt": "2026-12-10T06:02:11.405Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 320,
+      "latencyMs": 186,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261202-0ce81443",
@@ -131,7 +131,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1426,
+        "ms": 725,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
@@ -160,10 +160,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-10T05:58:19.489Z",
+      "checkedAt": "2026-12-10T06:02:07.015Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 780,
+      "latencyMs": 1181,
       "error": null,
       "systemName": null,
       "version": null,
@@ -187,7 +187,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 775,
+        "ms": 1434,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -200,10 +200,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-10T05:58:19.493Z",
+      "checkedAt": "2026-12-10T06:02:06.571Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 671,
+      "latencyMs": 478,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -229,7 +229,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 695,
+        "ms": 490,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS"
       },
@@ -241,51 +241,11 @@
       "staleFields": []
     },
     {
-      "id": "bansosgratis",
-      "checkedAt": "2026-12-10T05:58:20.403Z",
-      "apiOk": true,
-      "pricingOk": false,
-      "latencyMs": 1691,
-      "error": null,
-      "systemName": null,
-      "version": null,
-      "registerOpen": null,
-      "passwordRegister": null,
-      "checkinEnabled": null,
-      "loginMethods": [],
-      "githubMinAccountAgeDays": null,
-      "quotaPerUnit": null,
-      "inviteeBonusUsd": null,
-      "inviterBonusUsd": null,
-      "topupEnabled": null,
-      "services": [],
-      "announcements": [],
-      "models": [],
-      "modelsSource": "login-required",
-      "defaults": {
-        "claude": null,
-        "openai": null
-      },
-      "signup": {
-        "status": 200,
-        "ok": true,
-        "ms": 807,
-        "attempts": 1,
-        "url": "https://t.me/bansosgratis_bot?start=ref_6063051512"
-      },
-      "mirrors": [],
-      "probeBlocked": false,
-      "online": true,
-      "dataStale": false,
-      "staleFrom": null,
-      "staleFields": []
-    },
-    {
       "id": "happycode",
-      "checkedAt": "2026-12-10T05:58:19.706Z",
+      "checkedAt": "2026-12-10T06:02:06.501Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 808,
+      "latencyMs": 502,
       "error": null,
       "systemName": "Happy Code",
       "version": "0.0.152",
@@ -312,7 +272,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 820,
+        "ms": 496,
         "attempts": 1,
         "url": "https://happycodeai.com/register?aff=HK4PXXM9VJN9"
       },
@@ -325,10 +285,10 @@
     },
     {
       "id": "openminds",
-      "checkedAt": "2026-12-10T05:58:19.713Z",
+      "checkedAt": "2026-12-10T06:02:06.463Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 870,
+      "latencyMs": 513,
       "error": null,
       "systemName": "OpenMinds 公益站",
       "version": "0.2.26",
@@ -354,7 +314,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 913,
+        "ms": 560,
         "attempts": 1,
         "url": "https://openminds.one/register?aff=35U385GAKGWL"
       },
@@ -367,10 +327,10 @@
     },
     {
       "id": "agizyx",
-      "checkedAt": "2026-12-10T05:58:19.738Z",
+      "checkedAt": "2026-12-10T06:02:06.836Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1022,
+      "latencyMs": 995,
       "error": null,
       "systemName": "agi",
       "version": "0.2.28",
@@ -396,7 +356,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1053,
+        "ms": 986,
         "attempts": 1,
         "url": "https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"
       },

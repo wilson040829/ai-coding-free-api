@@ -5,35 +5,33 @@
 <p align="center"><b>稳定高可用 · 真实多模型 · 原生满血不降智 —— Claude Code / Codex / Cursor 严选免费 API 聚合指南</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-7%20%E7%AB%99-blue" alt="严选可用">
-  <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-7%2F7-brightgreen" alt="实测在线">
+  <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-6%20%E7%AB%99-blue" alt="严选可用">
+  <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-6%2F6-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--10%2005.58%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--10%2006.02%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center">
   <a href="https://agentrouter.org/register?aff=rk8f"><b>👉 AgentRouter 直达（$175）</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_6063051512"><b>👉 星驰管家 直达（$1000）</b></a> ·
   <a href="https://sub.omniai.cc/register?aff=V9AGL7BASCUS"><b>👉 OmniAI 直达（GPT-6 无限额度）</b></a> ·
-  <a href="https://t.me/bansosgratis_bot?start=ref_6063051512"><b>👉 BG Club 直达（600M tokens）</b></a> ·
   <a href="https://happycodeai.com/register?aff=HK4PXXM9VJN9"><b>👉 Happy Code 直达（邮箱直注即用）</b></a> ·
   <a href="https://openminds.one/register?aff=35U385GAKGWL"><b>👉 OpenMinds 直达（每日免费领额度）</b></a> ·
-  <a href="https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"><b>👉 agi (zyxzy) 直达（无验证码邮箱直注）</b></a>
+  <a href="https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"><b>👉 agi (zyxzy) 直达（邀 1 人激活（可小号））</b></a>
 </p>
 
 <p align="center"><a href="https://wilson040829.github.io/ai-coding-free-api/"><b>🌐 交互式精选导航站（推荐）</b></a> · <a href="https://wilson040829.github.io/ai-coding-free-api/compare/">📊 按次 vs 按量横评</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/status/">🩺 可用性监控</a> · <a href="https://wilson040829.github.io/ai-coding-free-api/changelog/">🗓 变动日志</a></p>
 
-## 🎯 7 家严选 · 稳定性、模型多样性与不降智实测
+## 🎯 6 家严选 · 稳定性、模型多样性与不降智实测
 
-拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的 7 条优质路线：
+拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的 6 条优质路线：
 
 - **长期主力开发 · 多模型稳定不断供 → [AgentRouter](https://agentrouter.org/register?aff=rk8f)**：老牌公益主力站，主站 + 大陆备用域双线稳态运行；公开在架 DeepSeek-V4.1 / GPT-6.2 / Gemini-4，原生直连满血不降智，首日 $175 + 每日签到 $25 长期续航。
 - **高频长对话 · 0.25 倍率大额稳跑 → [星驰管家](https://t.me/xingchi66bot?start=inv_6063051512)**：独立高配额号池支撑，连续长程编码不易限流断供；起步 $1000 配合 0.25 超低倍率，满血可用 GPT6a，不降智、耐消耗。
 - **GPT-6 系列无限畅用 · 免任务直接注册 → [OmniAI](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)**：基于成熟 Sub2API 架构稳态运行，无需繁琐任务，通过直达入口即可直接注册使用！主打 GPT-6 系列免费不限额度，原生双协议透传不降智，配套每日兑换码补给。
-- **追求海外高速直连、原生满血不降智与 fable5.2 等前沿旗舰模型体验 → [BG Club](https://t.me/bansosgratis_bot?start=ref_6063051512)**：纯正外国公益站，响应速度快、实测满血不降智！TG 机器人启动即领 600M tokens 额度（每周续 500M tokens，速率限制 20 RPM；在 BG Club 社群正常交流每日可额外获最高 100M tokens），直接可用 claude-fable-5.2（fable5.2）、gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017 六款主力模型。
 - **稳定双域名分离架构 · 邮箱即注免老 GitHub 号 → [Happy Code](https://happycodeai.com/register?aff=HK4PXXM9VJN9)**：采用控制台（happycodeai.com）与独立 API 网关（happycodeapi.com）双域名分离的 Sub2API 架构，通道纯净稳定；开放普通邮箱验证直接注册（免老 GitHub 号门槛），支持 Anthropic 与 OpenAI 双协议原生输出不降智。
 - **GPT-6 全系列每日免费领额度 · 常用邮箱直接注册 → [OpenMinds](https://openminds.one/register?aff=35U385GAKGWL)**：基于 Sub2API 架构稳态运行，自带节点通道监控与官方 TG 频道（t.me/openminds_one）实时状态播报；支持主流常用邮箱直接注册（免老 GitHub 号），主打 GPT-6 全系列（实测在架 gpt-6-astra、gpt-6.1-sol）原生直出不降智，每天 0 点恢复免费额度，另有 16:00 与 20:00 永久额度福利码。
-- **零验证码邮箱直注 · 三协议全路由实时监控不降智 → [agi (zyxzy)](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)**：基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；支持任意邮箱验证直接注册（无验证码与后缀限制），实测 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 Codex /v1/responses 全路由在架直出不降智，配套 QQ 防失联群（1131920144）。
+- **Claude + GPT + 国模全覆盖 · 邀 1 人即可激活（可小号通过） → [agi (zyxzy)](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)**：基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；核心主打同时提供 Claude、GPT 与主流国模（国产大模型），全路由（/v1/messages、/v1/chat/completions、/v1/responses）原生直出不降智！站内激活门槛为邀请 1 人即可使用，由于支持任意邮箱免验证码直注，也可直接注册一个小号轻松通过门槛。
 
 ## 🚀 精选站点总览
 
@@ -42,12 +40,11 @@
 | 🟢 [**AgentRouter**](https://agentrouter.org/register?aff=rk8f)<br><sub>GitHub 满 1 年 / LinuxDO</sub> | [**立即直达 →**](https://agentrouter.org/register?aff=rk8f) | **$175**<br><sub>$25/天</sub> | Anthropic<br>OpenAI | `deepseek-v4.1-flash` · `gemini-4-carbon`<br>`gemini-4-neon` · `gpt-6.2-sol` | 双线容灾极稳 · 公开多模型直连不降智 |
 | 🟢 [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram 一键启动</sub> | [**立即直达 →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>—</sub> | 机器人内一键获取 | **GPT6a** | 高配额池不限流 · 0.25 倍率满血 GPT6a |
 | 🟢 [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>直达入口直接注册（免任务）</sub> | [**立即直达 →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | GPT-6 无限额度<br><sub>每日可在领取中心领额度兑换码</sub> | Anthropic<br>OpenAI | **GPT-6 系列** | Sub2API 稳态直连 · 免任务直注无限 GPT-6 |
-| 🟢 [**BG Club**](https://t.me/bansosgratis_bot?start=ref_6063051512)<br><sub>TG 机器人一键领取（外国站）</sub> | [**立即直达 →**](https://t.me/bansosgratis_bot?start=ref_6063051512) | **600M tokens**<br><sub>每周续 500M tokens · BG Club 交流每日最高另领 100M tokens</sub> | Anthropic<br>OpenAI | **claude-fable-5.2 · gpt-6.2-astra · glm-5.4 · kimi-k3.1-pro · qwen4-max · deepseek-v4.1-flash-1017** | 外国站速度快 · 满血不降智 · 主力 fable5.2 |
 | 🟢 [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>邮箱验证注册（免老 GitHub 号）</sub> | [**立即直达 →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | 邮箱直注即用<br><sub>—</sub> | Anthropic<br>OpenAI | **登录后于控制台查看可用模型** | 控制台/网关分离 · Sub2API 原生不降智 |
 | 🟢 [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>常用邮箱 + Turnstile 注册</sub> | [**立即直达 →**](https://openminds.one/register?aff=35U385GAKGWL) | 每日免费领额度<br><sub>每日 0 点刷新免费额度 · 16:00/20:00 频道发 $50~$200 永久福利码</sub> | Anthropic<br>OpenAI | **gpt-6-astra · gpt-6.1-sol（GPT 全系列）** | 每日 0 点恢复 + 双时段永久码 · GPT-6 全系列不降智 |
-| 🟢 [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>任意邮箱验证直接注册（无验证码）</sub> | [**立即直达 →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | 无验证码邮箱直注<br><sub>—</sub> | Anthropic<br>OpenAI | **登录后于控制台查看可用模型** | Sub2API v0.2.28 + 60s 通道监控 · 三路由原生不降智 |
+| 🟢 [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>任意邮箱直注 · 邀 1 人解锁（可用小号自邀）</sub> | [**立即直达 →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | 邀 1 人激活（可小号）<br><sub>—</sub> | Anthropic<br>OpenAI | **Claude 系列 · GPT 系列 · 主流国模** | 覆盖 Claude / GPT / 国模不降智 · 邀 1 人可小号激活 |
 
-> 2 个美元口径可注册站合计首日约 **$1175** 免费额度（另含 BG Club 另发 600M tokens，属站内计价单位未并入美元合计）。
+> 2 个美元口径可注册站合计首日约 **$1175** 免费额度。
 
 ## ⚡ 一键配置脚本（Claude Code / Codex）
 
@@ -128,7 +125,7 @@ wire_api = "chat"
 | `gemini-4-neon` | 2 | $4 | $20 | gemini / openai |
 | `gpt-6.2-sol` | 6 | $12 | $60 | openai |
 
-**实时探测**：延迟 320 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 186 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用入口：https://ps.air-outer.com/register?aff=rk8f
@@ -168,7 +165,7 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 780 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1181 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -227,69 +224,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 系列模型；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
 
-**实时探测**：延迟 671 ms · 开放注册 ✅ · 每日签到 —
-
-</details>
-
----
-
-### 🟢 BG Club · ⭐ 首推
-
-> **推荐理由**：纯正外国公益站，响应速度快、实测满血不降智！TG 机器人启动即领 600M tokens 额度（每周续 500M tokens，速率限制 20 RPM；在 BG Club 社群正常交流每日可额外获最高 100M tokens），直接可用 claude-fable-5.2（fable5.2）、gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017 六款主力模型。
-> **适合场景**：追求海外高速直连、原生满血不降智与 fable5.2 等前沿旗舰模型体验 ｜ **门槛**：TG 机器人一键领取（外国站）
-
-<a href="https://t.me/bansosgratis_bot?start=ref_6063051512"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-BG%20Club-brightgreen?style=for-the-badge" alt="注册 BG Club"></a>
-
-- 纯正外国高速站：海外直连链路响应快、延迟表现稳，长上下文编程交互流畅
-- 原生满血不降智：重点支持 claude-fable-5.2（fable5.2），并同时配备 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017
-- 大额稳定配额：初始即配 600M tokens，后续每周自动续补 500M tokens（20 RPM）
-- 社群互动加额：在 BG Club 群内正常聊天或分享即可每次获 1M tokens，每日最高另领 100M tokens
-
-**额度**：首日 **600M tokens**（注册 600M tokens） · 之后每天 **每周续 500M tokens · BG Club 交流每日最高另领 100M tokens**
-
-<details><summary><b>展开：注册要求 / 接入配置 / 避坑与实时数据</b></summary>
-
-**注册要求**
-- 通过上方直达入口打开 Telegram @bansosgratis_bot 并点击 Start 启动
-- 按机器人指引完成启动并加入 BG Club 社群（如需），即可在后台查看 600M tokens 额度并获取 API Key
-- Web 门户：https://bansos.gratis ｜ Telegram Bot：https://t.me/bansosgratis_bot?start=ref_6063051512
-
-**接入配置**
-```bash
-# Claude Code (macOS / Linux)
-export ANTHROPIC_BASE_URL=https://bansos.gratis
-export ANTHROPIC_AUTH_TOKEN=你的API_Key
-export ANTHROPIC_MODEL=<登录后在后台查看可用模型>
-claude
-```
-
-```powershell
-# Claude Code (Windows PowerShell)
-$env:ANTHROPIC_BASE_URL = "https://bansos.gratis"
-$env:ANTHROPIC_AUTH_TOKEN = "你的API_Key"
-$env:ANTHROPIC_MODEL = "<登录后在后台查看可用模型>"
-claude
-```
-
-```toml
-# Codex CLI (~/.codex/config.toml)
-model = "<登录后在后台查看可用模型>"
-model_provider = "bansosgratis"
-
-[model_providers.bansosgratis]
-name = "BG Club"
-base_url = "https://bansos.gratis/v1"
-env_key = "BANSOSGRATIS_API_KEY"
-wire_api = "chat"
-```
-
-**⚠️ 注意事项**
-- 当前接口速率限制为 20 RPM，并发较高的批量脚本请注意控制请求节奏
-- BG Club 社群发言仅计入正常交流与分享，勿发刷屏内容、过短文本或纯表情
-
-> 实测原生满血直连不降智，重点支持 claude-fable-5.2（fable5.2），同时提供 gpt-6.2-astra、glm-5.4、kimi-k3.1-pro、qwen4-max、deepseek-v4.1-flash-1017，模型丰富且速度稳定，速率限制 20 RPM。
-
-**实时探测**：延迟 1691 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 478 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -349,7 +284,7 @@ wire_api = "chat"
 
 > 支持 Anthropic 与 OpenAI 双协议接入，客户端 Base URL 请填写独立网关 https://happycodeapi.com；具体可用模型 ID 与配额请登录后在 https://happycodeai.com 控制台确认。
 
-**实时探测**：延迟 808 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 502 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -410,7 +345,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 全系列，官方公告与运行确认在架模型包括 gpt-6-astra、gpt-6.1-sol，原生适配 Codex CLI、Claude Code 与 Gemini CLI 编程使用。
 
-**实时探测**：延迟 870 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 513 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -418,22 +353,22 @@ wire_api = "chat"
 
 ### 🟢 agi (zyxzy) · ⭐ 首推
 
-> **推荐理由**：基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；支持任意邮箱验证直接注册（无验证码与后缀限制），实测 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 Codex /v1/responses 全路由在架直出不降智，配套 QQ 防失联群（1131920144）。
-> **适合场景**：零验证码邮箱直注 · 三协议全路由实时监控不降智 ｜ **门槛**：任意邮箱验证直接注册（无验证码）
+> **推荐理由**：基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；核心主打同时提供 Claude、GPT 与主流国模（国产大模型），全路由（/v1/messages、/v1/chat/completions、/v1/responses）原生直出不降智！站内激活门槛为邀请 1 人即可使用，由于支持任意邮箱免验证码直注，也可直接注册一个小号轻松通过门槛。
+> **适合场景**：Claude + GPT + 国模全覆盖 · 邀 1 人即可激活（可小号通过） ｜ **门槛**：任意邮箱直注 · 邀 1 人解锁（可用小号自邀）
 
 <a href="https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-agi%20(zyxzy)-brightgreen?style=for-the-badge" alt="注册 agi (zyxzy)"></a>
 
-- 稳定性强（新版 Sub2API v0.2.28 + 60s 实时通道监控）：开启 v1 通道实时监测与自动调度，保障高峰期请求稳定转发
-- 全编程协议直连不降智：实测 /v1/messages（Anthropic）、/v1/chat/completions（OpenAI Chat）与 /v1/responses（Codex Responses）三大接口均正常在架，完整保留原生推理能力
-- 注册极简零阻碍：开放邮箱验证直接注册，既不设主流邮箱后缀白名单限制，也无 Turnstile 或滑块验证码，免老 GitHub 号即可开通
+- 三大阵营模型齐全不降智：重点覆盖 Claude、GPT 以及国产主流大模型（国模），实测 /v1/messages、/v1/chat/completions 与 /v1/responses 三协议全在架直出不降智
+- 门槛极易通过（可注册小号激活）：站内规则为邀请 1 人即可激活使用；因开放任意邮箱验证直注且无验证码、不限制邮箱后缀，用备用邮箱注册一个小号走邀请即可快速达标
+- 稳定性强（新版 Sub2API v0.2.28 + 60s 实时监控）：内置 v1 通道实时监测与自动调度，保障开发高峰期请求稳定转发
 
-**额度**：注册登录后在 https://agi.zyxzy.top 控制台查看当前额度与订阅配置（支持邮箱直接注册，无后缀与验证码限制）。
+**额度**：覆盖 Claude、GPT 与国模；平台门槛为邀请 1 人即可解锁使用（任意邮箱免验证码直注，注册小号即可轻松通过门槛），详情登录后于控制台查看。
 
 <details><summary><b>展开：注册要求 / 接入配置 / 避坑与实时数据</b></summary>
 
 **注册要求**
-- 点击本页直达入口前往 https://agi.zyxzy.top 使用邮箱接收验证码直接完成注册（无验证码拦截、无邮箱后缀限制）
-- 登录后可在控制台生成 API Key 并查看当前可用模型及订阅方案，防失联 QQ 群：1131920144
+- 点击本页直达入口前往 https://agi.zyxzy.top 用常用邮箱接收验证码完成主号注册（无验证码拦截、无邮箱后缀限制）
+- 门槛为邀请 1 人即可开启使用：由于无验证码且不卡邮箱后缀，可用备用邮箱再注册一个小号通过该门槛，防失联 QQ 群：1131920144
 
 **接入配置**
 ```bash
@@ -465,12 +400,12 @@ wire_api = "chat"
 ```
 
 **⚠️ 注意事项**
-- 站点未开放免登录公开模型列表与余额公告，具体可用模型 ID、计费方式及额度详情请以登录后控制台为准
-- 如遇通道波动或入口更新，可加入站点公告栏注明的防失联 QQ 群：1131920144
+- 使用前需满足「邀请 1 人」激活门槛，建议用个人备用邮箱正常注册 1 个小号过门槛，切勿高频批量恶意刷号
+- 具体 Claude / GPT / 国模的模型列表与额度细则需在登录过门槛后于控制台查看；防失联 QQ 群：1131920144
 
-> 站点未开启免登录模型广场（model_plaza_enabled=false），具体可用模型清单与订阅/配额规则请注册登录后在 https://agi.zyxzy.top 控制台确认。
+> 支持 Claude、GPT 与主流国产大模型（国模），同时覆盖 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 Codex /v1/responses 协议；具体可用模型 ID 与配额请登录后于 https://agi.zyxzy.top 控制台确认。
 
-**实时探测**：延迟 1022 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 995 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -484,7 +419,6 @@ GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格�
 - `2026-12-10` 🆕 新收录 agi (zyxzy)：注册登录后在 https://agi.zyxzy.top 控制台查看当前额度与订阅配置（支持邮箱直接注册，无后缀与验证码限制）。
 - `2026-12-08` 🆕 新收录 OpenMinds：每日可在站内「每日领取」（https://openminds.one/claim/）免费领取额度，次日北京时间 0 点恢复；每日 16:00、20:00 官方频道发放永久有效福利码。
 - `2026-12-07` 🆕 新收录 Happy Code：注册登录后在 https://happycodeai.com 控制台查看当前额度与可用套餐（支持邮箱验证注册）。
-- `2026-12-07` 🆕 新收录 BG Club：注册送 600M tokens
 - `2026-12-02` 🆕 新收录 OmniAI：GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。
 
 ## 🤝 提交新站点 & 维护方式
@@ -499,6 +433,6 @@ GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格�
 
 <p align="center"><b>如果对你有帮助，欢迎点个 ⭐ Star 收藏关注！</b></p>
 
-<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 稳定可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · DeepSeek-V4.1 API · GPT-6 API · AgentRouter · Happy Code · OpenMinds · agi.zyxzy.top · 星驰管家 · OmniAI · BG Club · BansosGratis · fable5.2 · claude-fable-5.2 · gpt-6-astra · gpt-6.1-sol · free claude api · free ai coding api</sub>
+<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 稳定可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · DeepSeek-V4.1 API · GPT-6 API · AgentRouter · Happy Code · OpenMinds · agi.zyxzy.top · 星驰管家 · OmniAI · gpt-6-astra · gpt-6.1-sol · Claude API · GPT API · 国产大模型 · free claude api · free ai coding api</sub>
 
 <!-- 本文件由 scripts/build.mjs 自动生成，请勿手改 -->
