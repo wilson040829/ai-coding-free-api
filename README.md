@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-7%20%E7%AB%99-blue" alt="严选可用">
   <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-7%2F7-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--11%2002.33%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--11%2015.13%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center">
@@ -129,7 +129,7 @@ wire_api = "chat"
 | `gpt-6.2-astra` | 4 | $8 | $40 | openai |
 | `gpt-6.2-sol` | 2 | $4 | $20 | openai |
 
-**实时探测**：延迟 306 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 245 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用入口：https://ps.air-outer.com/register?aff=rk8f
@@ -172,7 +172,7 @@ wire_api = "chat"
 
 > 重点提供 qwen4-max、kimi-k3.1-pro、glm-5.4、DeepSeek 等顶级国产旗舰模型，且积分扣除倍率极低；通过直达入口完成首次有效对话/任务即可获得 3,000 积分（约合 $500 额度，1 个月有效）。
 
-**实时探测**：延迟 1501 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1530 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -209,7 +209,7 @@ wire_api = "chat"
 
 > 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 989 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1111 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -268,7 +268,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 系列模型；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
 
-**实时探测**：延迟 832 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 807 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -328,7 +328,7 @@ wire_api = "chat"
 
 > 支持 Anthropic 与 OpenAI 双协议接入，客户端 Base URL 请填写独立网关 https://happycodeapi.com；具体可用模型 ID 与配额请登录后在 https://happycodeai.com 控制台确认。
 
-**实时探测**：延迟 1045 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 951 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -389,7 +389,7 @@ wire_api = "chat"
 
 > 主打 GPT-6 全系列，官方公告与运行确认在架模型包括 gpt-6-astra、gpt-6.1-sol，原生适配 Codex CLI、Claude Code 与 Gemini CLI 编程使用。
 
-**实时探测**：延迟 961 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 946 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -449,7 +449,7 @@ wire_api = "chat"
 
 > 支持 Claude、GPT 与主流国产大模型（国模），同时覆盖 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 Codex /v1/responses 协议；具体可用模型 ID 与配额请登录后于 https://agi.zyxzy.top 控制台确认。
 
-**实时探测**：延迟 74 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 21 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -457,7 +457,7 @@ wire_api = "chat"
 
 ## 🔔 自动更新与订阅
 
-GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 36 次快照，覆盖约 14.7 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
+GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 37 次快照，覆盖约 15.2 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
 
 最近变动：
 - `2026-12-11` 🆕 新收录 TeleAgent（电信星辰）：注册送 3000 积分
