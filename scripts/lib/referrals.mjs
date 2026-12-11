@@ -23,6 +23,8 @@ export function extractInviteParam(signupUrl) {
       const m = /(?:inviteCode|aff|ref|code)=([^&]+)/i.exec(redirect);
       if (m) return `inviteCode=${m[1]}`;
     }
+    const pathMatch = /^\/(?:s|invite)\/([A-Za-z0-9_-]+)$/i.exec(u.pathname);
+    if (pathMatch) return `s=${pathMatch[1]}`;
     return u.search ? u.search.replace(/^\?/, '') : '';
   } catch {
     return '';

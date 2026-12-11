@@ -22,7 +22,7 @@
     "submitText": "Know a reliable, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 6 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
+    "intro": "Curated selection of 7 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -102,6 +102,15 @@
       "registration": "Register via the direct access link{inviteSuffixEn} using GitHub (1+ year old) or LinuxDO. Re-login once if credits do not appear immediately.",
       "notes": "Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-flash supports Anthropic protocol for Claude Code. Prompts allow ZH/EN/FR/DE/RU only.",
       "remarks": "1+ yr GitHub or LinuxDO; live models: DeepSeek-V4.1 / GPT-6.2 / Gemini-4"
+    },
+    "teleagent": {
+      "summary": "China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 starting credits after first valid task, plus optional open-source OpenAI-compatible local proxy links.",
+      "bestFor": "Direct China Telecom stability, ultra-low multiplier & top Chinese models",
+      "threshold": "Account signup (3,000 credits on first valid chat/task)",
+      "registration": "Register via the direct link{inviteSuffixEn} and complete your first valid chat/task to receive 3,000 credits (valid for 1 month). Use the official Harness or expose a local OpenAI endpoint via community proxies (github.com/liao96312/teleagent-proxy or github.com/lizhun781021/teleagent-openai-proxy).",
+      "notes": "Features top Chinese models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek) at an ultra-low credit burn rate. Community reverse proxies are third-party tools—evaluate platform ToS carefully if you bypass the official Harness.",
+      "dailyNote": "Ultra-low multiplier · 3,000 credits (1-month validity) after first valid task",
+      "remarks": "China Telecom official; ultra-low burn rate; optional OSS local proxy available"
     },
     "docode": {
       "summary": "Dual-domain failover with fast US direct mirror; hosts GPT (8x ultrafast / Pro), Claude, Grok & fable-5 with full-strength native routing and zero GitHub age barrier.",

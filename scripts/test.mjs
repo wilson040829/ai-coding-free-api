@@ -43,6 +43,7 @@ console.log('1. referrals：集中邀请配置、过滤与插值');
 await test('extractInviteParam 支持常见邀请参数与 redirect 嵌套', () => {
   assert.equal(extractInviteParam('https://agentrouter.org/register?aff=mycode'), 'aff=mycode');
   assert.equal(extractInviteParam('https://t.me/xingchi66bot?start=inv_999'), 'start=inv_999');
+  assert.equal(extractInviteParam('https://agent.teleai.com.cn/s/ZQFLRTNKD5'), 's=ZQFLRTNKD5');
   assert.equal(
     extractInviteParam('https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMY_CODE'),
     'inviteCode=MY_CODE',
@@ -226,7 +227,7 @@ await test('diffSnapshots 与 history 统计正确', () => {
 console.log('\n5. 仓库完整性、去原作者硬编码、双语与页面渲染校验');
 await test('仓库内无原项目作者硬编码残余，且配置与译文完整一致', async () => {
   const { meta, sites } = await loadCatalog(ROOT);
-  assert.equal(sites.length, 6);
+  assert.equal(sites.length, 7);
   assert.equal(meta.community, null);
   assert.match(meta.repoUrl, /wilson040829\/ai-coding-free-api/);
 

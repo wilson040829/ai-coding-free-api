@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T22:52:50.968Z",
+  "generatedAt": "2026-12-11T02:24:17.223Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-10T22:52:44.870Z",
-      "apiOk": false,
-      "pricingOk": false,
-      "latencyMs": 314,
-      "error": "invalid json",
+      "checkedAt": "2026-12-11T02:24:12.372Z",
+      "apiOk": true,
+      "pricingOk": true,
+      "latencyMs": 1086,
+      "error": null,
       "systemName": "Agent Router",
-      "version": "init-20261202-0ce81443",
+      "version": "init-20261208-96f61ed1",
       "registerOpen": null,
       "passwordRegister": null,
       "checkinEnabled": null,
@@ -24,6 +24,11 @@
       "topupEnabled": false,
       "services": [],
       "announcements": [
+        {
+          "id": 20,
+          "date": "2026-12-08",
+          "text": "支持客户端已新增 Antigravity，为确保使用体验稳定、避免各类报错及行为不符合预期，请大家统一在 Antigravity（agy） 中使用 Gemini 模型 进行相关操作。"
+        },
         {
           "id": 17,
           "date": "2026-12-07",
@@ -43,33 +48,9 @@
           "id": 16,
           "date": "2026-08-28",
           "text": "为保障服务长期运行，Claude 和 GPT 模型已调整为限量供应，每日分批次发放，用完即止。最新的投放时间为🕙北京时间10:00和19:00（对应UTC时间02:00和11:00），请大家注意时间变更，避免跑空。🕙 额度用完后会报错“402 Budget pool quota has been exhausted.”，等待下一批或切换至 DeepSeek即可继续使用。"
-        },
-        {
-          "id": 15,
-          "date": "2026-07-28",
-          "text": "📢 备用域名正式上线 为进一步提升服务可用性，本站现已推出备用域名：🔗 https://ps.air-outer.com 访问不了原域名的中国大陆用户可使用此域名，备用域名支持 API 接口调用 与 官网访问，与原域名功能完全一致。 原域名 https://agentrouter.org 可继续使用。"
         }
       ],
       "models": [
-        {
-          "name": "deepseek-v4.1-flash",
-          "ratio": 4,
-          "completionRatio": 4,
-          "fixedPrice": null,
-          "inputPerMTok": 8,
-          "outputPerMTok": 32,
-          "groups": [
-            "test",
-            "core",
-            "default",
-            "probation",
-            "svip"
-          ],
-          "protocols": [
-            "openai",
-            "anthropic"
-          ]
-        },
         {
           "name": "gemini-4-carbon",
           "ratio": 2,
@@ -78,9 +59,11 @@
           "inputPerMTok": 4,
           "outputPerMTok": 20,
           "groups": [
-            "test",
             "core",
-            "svip"
+            "core1",
+            "neon",
+            "svip",
+            "test"
           ],
           "protocols": [
             "gemini",
@@ -96,6 +79,8 @@
           "outputPerMTok": 20,
           "groups": [
             "core",
+            "core1",
+            "neon",
             "svip",
             "test"
           ],
@@ -105,40 +90,76 @@
           ]
         },
         {
-          "name": "gpt-6.2-sol",
-          "ratio": 6,
+          "name": "gemini-4-neon1",
+          "ratio": 0.5,
+          "completionRatio": 1,
+          "fixedPrice": null,
+          "inputPerMTok": 1,
+          "outputPerMTok": 1,
+          "groups": [
+            "neon",
+            "test"
+          ],
+          "protocols": [
+            "gemini",
+            "openai"
+          ]
+        },
+        {
+          "name": "gpt-6.2-astra",
+          "ratio": 4,
           "completionRatio": 5,
           "fixedPrice": null,
-          "inputPerMTok": 12,
-          "outputPerMTok": 60,
+          "inputPerMTok": 8,
+          "outputPerMTok": 40,
           "groups": [
             "core",
+            "core1",
             "default",
-            "probation",
+            "neon",
             "svip",
             "test"
           ],
           "protocols": [
             "openai"
           ]
+        },
+        {
+          "name": "gpt-6.2-sol",
+          "ratio": 2,
+          "completionRatio": 5,
+          "fixedPrice": null,
+          "inputPerMTok": 4,
+          "outputPerMTok": 20,
+          "groups": [
+            "neon",
+            "probation",
+            "test",
+            "core",
+            "core1",
+            "default"
+          ],
+          "protocols": [
+            "openai"
+          ]
         }
       ],
-      "modelsSource": "cached",
+      "modelsSource": "public-api",
       "defaults": {
-        "claude": "deepseek-v4.1-flash",
-        "openai": "gpt-6.2-sol"
+        "claude": null,
+        "openai": "gpt-6.2-astra"
       },
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1178,
+        "ms": 1063,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
       "mirrors": [
         {
           "homeUrl": "https://ps.air-outer.com",
-          "online": false
+          "online": true
         }
       ],
       "probeBlocked": false,
@@ -146,24 +167,15 @@
       "dataStale": true,
       "staleFrom": "2026-11-26T09:21:40.916Z",
       "staleFields": [
-        "systemName",
-        "version",
-        "loginMethods",
-        "quotaPerUnit",
-        "inviteeBonusUsd",
-        "inviterBonusUsd",
-        "topupEnabled",
-        "announcements",
-        "models",
-        "defaults"
+        "inviterBonusUsd"
       ]
     },
     {
-      "id": "xingchi",
-      "checkedAt": "2026-12-10T22:52:39.151Z",
+      "id": "teleagent",
+      "checkedAt": "2026-12-11T02:24:11.600Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 506,
+      "latencyMs": 291,
       "error": null,
       "systemName": null,
       "version": null,
@@ -187,7 +199,47 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 492,
+        "ms": 511,
+        "attempts": 1,
+        "url": "https://agent.teleai.com.cn/s/ZQFLRTNKD5"
+      },
+      "mirrors": [],
+      "probeBlocked": false,
+      "online": true,
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": []
+    },
+    {
+      "id": "xingchi",
+      "checkedAt": "2026-12-11T02:24:12.173Z",
+      "apiOk": true,
+      "pricingOk": false,
+      "latencyMs": 863,
+      "error": null,
+      "systemName": null,
+      "version": null,
+      "registerOpen": null,
+      "passwordRegister": null,
+      "checkinEnabled": null,
+      "loginMethods": [],
+      "githubMinAccountAgeDays": null,
+      "quotaPerUnit": null,
+      "inviteeBonusUsd": null,
+      "inviterBonusUsd": null,
+      "topupEnabled": null,
+      "services": [],
+      "announcements": [],
+      "models": [],
+      "modelsSource": "login-required",
+      "defaults": {
+        "claude": null,
+        "openai": null
+      },
+      "signup": {
+        "status": 200,
+        "ok": true,
+        "ms": 862,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -200,10 +252,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-10T22:52:39.223Z",
+      "checkedAt": "2026-12-11T02:24:12.147Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 422,
+      "latencyMs": 526,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -229,7 +281,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 416,
+        "ms": 550,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS"
       },
@@ -242,10 +294,10 @@
     },
     {
       "id": "happycode",
-      "checkedAt": "2026-12-10T22:52:39.417Z",
+      "checkedAt": "2026-12-11T02:24:12.387Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 571,
+      "latencyMs": 620,
       "error": null,
       "systemName": "Happy Code",
       "version": "0.0.154",
@@ -272,7 +324,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 519,
+        "ms": 668,
         "attempts": 1,
         "url": "https://happycodeai.com/register?aff=HK4PXXM9VJN9"
       },
@@ -285,10 +337,10 @@
     },
     {
       "id": "openminds",
-      "checkedAt": "2026-12-10T22:52:39.055Z",
+      "checkedAt": "2026-12-11T02:24:12.261Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 398,
+      "latencyMs": 670,
       "error": null,
       "systemName": "OpenMinds 公益站",
       "version": "0.2.26",
@@ -314,7 +366,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 382,
+        "ms": 617,
         "attempts": 1,
         "url": "https://openminds.one/register?aff=35U385GAKGWL"
       },
@@ -327,10 +379,10 @@
     },
     {
       "id": "agizyx",
-      "checkedAt": "2026-12-10T22:52:43.886Z",
+      "checkedAt": "2026-12-11T02:24:17.222Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 96,
+      "latencyMs": 248,
       "error": "invalid json",
       "systemName": "agi",
       "version": "0.2.28",
@@ -356,7 +408,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 581,
+        "ms": 856,
         "attempts": 1,
         "url": "https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"
       },
