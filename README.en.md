@@ -17,14 +17,14 @@ Curated selection of 7 reliable, responsive, full-strength AI coding API relays 
 | Provider | Open &amp; Register | First-day credits | Available Models | Stability &amp; Model Highlights |
 | --- | --- | --- | --- | --- |
 | [**AgentRouter**](https://agentrouter.org/register?aff=rk8f)<br><sub>GitHub &gt;= 1 yr or LinuxDO</sub> | [**Open &amp; Register →**](https://agentrouter.org/register?aff=rk8f) | **$175**<br><sub>$25/day · Daily check-in</sub> | `gemini-4-carbon` · `gemini-4-neon` · `gemini-4-neon1` · `gpt-6.2-astra` | Dual-route reliability (main + mainland mirror) with live DeepSeek-V4.1-Flash, GPT-6.2-Sol, and Gemini-4-Carbon/Neon; full-strength native output, $175 first day + $25/day. |
-| [**TeleAgent（电信星辰）**](https://agent.teleai.com.cn/s/ZQFLRTNKD5)<br><sub>Account signup (3,000 credits on first valid chat/task)</sub> | [**Open &amp; Register →**](https://agent.teleai.com.cn/s/ZQFLRTNKD5) | **3000 points**<br><sub>Ultra-low multiplier · 3,000 credits (1-month validity) after first valid task</sub> | **qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模** | China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 starting credits after first valid task, plus optional open-source OpenAI-compatible local proxy links. |
+| [**TeleAgent（电信星辰）**](https://agent.teleai.com.cn/s/ZQFLRTNKD5)<br><sub>Account signup (≈$500 / 3,000 credits on first valid task)</sub> | [**Open &amp; Register →**](https://agent.teleai.com.cn/s/ZQFLRTNKD5) | **≈$500**<br><sub>3,000 credits (≈$500 · 1-month validity) · ultra-low multiplier</sub> | **qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模** | China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 credits (≈$500 equivalent value) after first valid task, plus optional open-source OpenAI-compatible local proxy links. |
 | [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram account (1-click Bot)</sub> | [**Open &amp; Register →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>See dashboard</sub> | **GPT6a** | High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength GPT6a. |
 | [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>Direct web registration (no tasks)</sub> | [**Open &amp; Register →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc. |
 | [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>Email verification signup (no GitHub age limit)</sub> | [**Open &amp; Register →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | **See dashboard**<br><sub>See dashboard</sub> | **登录后于控制台查看可用模型** | Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic &amp; OpenAI pass-through. |
 | [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://openminds.one/register?aff=35U385GAKGWL) | **See dashboard**<br><sub>Daily claim resets 00:00 UTC+8; 16:00 &amp; 20:00 permanent codes ($50-$200)</sub> | **gpt-6-astra · gpt-6.1-sol（GPT 全系列）** | Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring &amp; transparent TG status alerts — full-strength GPT-6 series (gpt-6-astra, gpt-6.1-sol), daily 00:00 UTC+8 claimable credits plus 16:00/20:00 permanent promo codes. |
 | [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>Any email · 1 invite to unlock (alt email works)</sub> | [**Open &amp; Register →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | **See dashboard**<br><sub>See dashboard</sub> | **Claude 系列 · GPT 系列 · 主流国模** | Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT &amp; top Chinese models across /v1/messages, /v1/chat/completions &amp; /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy). |
 
-**Combined first-day USD credits across 2 open providers: $1175.**
+**Combined first-day USD credits across 3 open providers: $1675.**
 
 First-day total = signup + channel bonus + first check-in. Site-specific units and token quotas are shown separately.
 
@@ -62,26 +62,26 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - OpenAI Base URL: `https://agentrouter.org/v1`
 ## TeleAgent（电信星辰）
 
-> **Stability & Model Highlights:** China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 starting credits after first valid task, plus optional open-source OpenAI-compatible local proxy links.
+> **Stability & Model Highlights:** China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 credits (≈$500 equivalent value) after first valid task, plus optional open-source OpenAI-compatible local proxy links.
 
-- **Best For:** Direct China Telecom stability, ultra-low multiplier & top Chinese models | **Threshold:** Account signup (3,000 credits on first valid chat/task)
-- **First-day credits:** 3000 points
-- **Signup:** 3000 points
-- **Daily renewal:** Ultra-low multiplier · 3,000 credits (1-month validity) after first valid task
+- **Best For:** Direct China Telecom stability, ≈$500 ultra-low-burn credits & top Chinese models | **Threshold:** Account signup (≈$500 / 3,000 credits on first valid task)
+- **First-day credits:** ≈$500
+- **Signup:** $500
+- **Daily renewal:** 3,000 credits (≈$500 · 1-month validity) · ultra-low multiplier
 - **Status:** Reachable
 - **Available Models:** qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模
 - **Snapshot updated:** 2026-12-11 02:24 UTC
-- **Notes:** China Telecom official; ultra-low burn rate; optional OSS local proxy available
+- **Notes:** China Telecom official; ≈$500 (3,000 credits), ultra-low burn rate, optional OSS proxy
 
 [Open & Register](https://agent.teleai.com.cn/s/ZQFLRTNKD5) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/teleagent/)
 
 ### Onboarding Requirements
 
-Register via the direct link and complete your first valid chat/task to receive 3,000 credits (valid for 1 month). Use the official Harness or expose a local OpenAI endpoint via community proxies (github.com/liao96312/teleagent-proxy or github.com/lizhun781021/teleagent-openai-proxy).
+Register via the direct link and complete your first valid chat/task to receive 3,000 credits (≈$500 value, valid for 1 month). Use the official Harness or expose a local OpenAI endpoint via community proxies (github.com/liao96312/teleagent-proxy or github.com/lizhun781021/teleagent-openai-proxy).
 
 ### Key Caveats
 
-Features top Chinese models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek) at an ultra-low credit burn rate. Community reverse proxies are third-party tools—evaluate platform ToS carefully if you bypass the official Harness.
+Features top Chinese models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek) at an ultra-low credit burn rate (≈$500 equivalent for 3,000 credits). Community reverse proxies are third-party tools—evaluate platform ToS carefully if you bypass the official Harness.
 
 ## 星驰管家
 
