@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T15:13:07.409Z",
+  "generatedAt": "2026-12-12T09:39:44.702Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-11T15:13:01.552Z",
+      "checkedAt": "2026-12-12T09:39:28.320Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 245,
+      "latencyMs": 244,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261208-96f61ed1",
@@ -152,7 +152,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 955,
+        "ms": 1004,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=rk8f"
       },
@@ -181,10 +181,10 @@
     },
     {
       "id": "teleagent",
-      "checkedAt": "2026-12-11T15:12:57.163Z",
+      "checkedAt": "2026-12-12T09:39:23.593Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1530,
+      "latencyMs": 1213,
       "error": null,
       "systemName": null,
       "version": null,
@@ -208,8 +208,8 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1748,
-        "attempts": 1,
+        "ms": 813,
+        "attempts": 2,
         "url": "https://agent.teleai.com.cn/s/ZQFLRTNKD5"
       },
       "mirrors": [],
@@ -221,10 +221,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-11T15:12:56.747Z",
+      "checkedAt": "2026-12-12T09:39:23.271Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1111,
+      "latencyMs": 889,
       "error": null,
       "systemName": null,
       "version": null,
@@ -248,7 +248,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1108,
+        "ms": 949,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_6063051512"
       },
@@ -261,10 +261,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-11T15:12:56.455Z",
+      "checkedAt": "2026-12-12T09:39:23.024Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 807,
+      "latencyMs": 585,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -290,7 +290,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 793,
+        "ms": 586,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=V9AGL7BASCUS"
       },
@@ -303,13 +303,13 @@
     },
     {
       "id": "happycode",
-      "checkedAt": "2026-12-11T15:12:56.652Z",
+      "checkedAt": "2026-12-12T09:39:23.022Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 951,
+      "latencyMs": 622,
       "error": null,
       "systemName": "Happy Code",
-      "version": "0.0.154",
+      "version": "0.0.155",
       "registerOpen": true,
       "passwordRegister": true,
       "checkinEnabled": null,
@@ -333,7 +333,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 883,
+        "ms": 609,
         "attempts": 1,
         "url": "https://happycodeai.com/register?aff=HK4PXXM9VJN9"
       },
@@ -346,10 +346,10 @@
     },
     {
       "id": "openminds",
-      "checkedAt": "2026-12-11T15:12:56.589Z",
+      "checkedAt": "2026-12-12T09:39:23.071Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 946,
+      "latencyMs": 681,
       "error": null,
       "systemName": "OpenMinds 公益站",
       "version": "0.2.26",
@@ -375,7 +375,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 928,
+        "ms": 682,
         "attempts": 1,
         "url": "https://openminds.one/register?aff=35U385GAKGWL"
       },
@@ -388,10 +388,10 @@
     },
     {
       "id": "agizyx",
-      "checkedAt": "2026-12-11T15:13:01.088Z",
+      "checkedAt": "2026-12-12T09:39:27.825Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 21,
+      "latencyMs": 43,
       "error": "invalid json",
       "systemName": "agi",
       "version": "0.2.28",
@@ -417,7 +417,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 906,
+        "ms": 849,
         "attempts": 1,
         "url": "https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"
       },
