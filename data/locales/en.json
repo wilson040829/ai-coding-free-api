@@ -22,7 +22,7 @@
     "submitText": "Know a reliable, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 7 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
+    "intro": "Curated selection of 8 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -163,6 +163,15 @@
       "registration": "Register via the direct link{inviteSuffixEn} on https://agi.zyxzy.top with any email (no domain limit or captcha), then satisfy the 1-invite requirement (a secondary email account works easily) to unlock access.",
       "notes": "Supports Claude, GPT, and Chinese models; check the dashboard at https://agi.zyxzy.top after unlocking for exact model IDs and quota details. Backup QQ group: 1131920144.",
       "remarks": "Claude, GPT & Chinese models; 1-invite unlock (captcha-free alt email works)"
+    },
+    "keyruo": {
+      "summary": "Sub2API v0.2.29 gateway with separated console (keyruo.com) and API endpoint (api.keyruo.com), backed by an 8,800+ member Telegram community — serving full-strength non-degraded gpt-6.3-astra with LinuxDO OAuth & captcha-free signup.",
+      "bestFor": "Full-strength gpt-6.3-astra & separated console/API routing",
+      "threshold": "TG group + LinuxDO or email signup (no captcha)",
+      "registration": "Join the official Telegram group{inviteSuffixEn} for promo codes, then register at https://keyruo.com (no email verification/captcha, or use LinuxDO) and point clients to https://api.keyruo.com.",
+      "notes": "Console: https://keyruo.com; dedicated API gateway: https://api.keyruo.com (/v1 for OpenAI). Supports Anthropic /v1/messages, OpenAI /v1/chat/completions & /v1/responses.",
+      "dailyNote": "Promo codes distributed in the official TG group",
+      "remarks": "Separated gateway api.keyruo.com; full-strength gpt-6.3-astra"
     }
   }
 }

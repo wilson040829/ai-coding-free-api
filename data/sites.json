@@ -21,6 +21,8 @@
       "agi.zyxzy.top",
       "星驰管家",
       "OmniAI",
+      "KEY RUO",
+      "keyruo公益",
       "qwen4-max",
       "kimi-k3.1-pro",
       "glm-5.4",
@@ -543,6 +545,69 @@
       "community": [
         "网关首页：https://agi.zyxzy.top",
         "QQ 群（防失联）：1131920144"
+      ]
+    },
+    {
+      "id": "keyruo",
+      "name": "KEY RUO",
+      "tier": "top",
+      "recommended": true,
+      "bestFor": "已上 gpt-6.3-astra 满血不降智 · 近九千人 TG 大群公益网关",
+      "threshold": "TG 进群 / LinuxDO 免邮箱验证",
+      "tableSummary": "Sub2API v0.2.29 双域分离 · 满血 gpt-6.3-astra · 大群稳态",
+      "noGroup": false,
+      "noAffiliateLink": true,
+      "recommendReason": "基于最新版 Sub2API v0.2.29 架构运行，控制台（keyruo.com）与独立 API 网关（api.keyruo.com）双域名分离且开启 60 秒通道监控，背靠 8800+ 人活跃 TG 公益群（keyruo公益）；现已上线 gpt-6.3-astra（6.3 astra）全系列原生双协议满血不降智，支持免邮箱验证与 LinuxDO 快速注册，进群领码即用。",
+      "subtitle": "Sub2API v0.2.29 双域名分离 · 已上 gpt-6.3-astra 满血不降智，近 9000 人活跃 TG 公益群",
+      "remarks": "控制台 keyruo.com，独立网关 api.keyruo.com；进 TG 群领码 / LinuxDO 注册",
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": "TG 群内领兑换码 · 支持后台兑换",
+        "approx": false,
+        "unit": "usd",
+        "badge": "gpt-6.3-astra 公益",
+        "note": "加入官方 TG 公益群（keyruo公益）获取兑换码，前往 https://keyruo.com 注册（免邮箱验证与验证码，支持 LinuxDO 登录）后在后台兑换使用。"
+      },
+      "signupUrl": "https://t.me/+_fSRiV7A5mA1Yzdh",
+      "homeUrl": "https://keyruo.com",
+      "docsUrl": null,
+      "statusApi": "https://keyruo.com/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": ["Sub2API v0.2.29", "gpt-6.3-astra", "双域名分离", "TG 大群生态", "LinuxDO", "免验证码", "不降智"],
+      "highlights": [
+        "稳定性强（新版 Sub2API v0.2.29 + 双域名隔离）：控制台（keyruo.com）与 API 网关（api.keyruo.com）独立分流并启用 60s 实时通道监控，8800+ 人活跃大群长期维护稳健",
+        "已上 gpt-6.3-astra 满血不降智：实测 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 /v1/responses 全路由在架，主打 gpt-6.3-astra（6.3 astra）原生满血不降智",
+        "注册门槛低：支持免邮箱验证直注与 LinuxDO OAuth 登录，无 Turnstile 滑块拦截，配合群内兑换码即可快速启用"
+      ],
+      "endpoints": {
+        "anthropic": "https://api.keyruo.com",
+        "openai": "https://api.keyruo.com/v1"
+      },
+      "modelsSummary": "gpt-6.3-astra（6.3 astra）",
+      "modelsNote": "已上线 gpt-6.3-astra（6.3 astra）并支持 Anthropic / OpenAI / Responses 全路由直连不降智；API Base URL 请配置独立网关 https://api.keyruo.com，完整可用模型列表请登录后于控制台查看。",
+      "defaultOpenaiModel": "gpt-6.3-astra",
+      "register": {
+        "methods": ["TG 群领码", "LinuxDO OAuth", "免验证邮箱注册"],
+        "requirements": [
+          "点击本页直达入口加入 Telegram 官方公益群（keyruo公益）查看最新公告与兑换码",
+          "前往控制台 https://keyruo.com 注册（免邮箱验证与验证码，亦支持 LinuxDO 登录），在后台兑换后将客户端指向 https://api.keyruo.com"
+        ]
+      },
+      "earnMore": [
+        "关注 TG 群（https://t.me/+_fSRiV7A5mA1Yzdh）内的兑换码发放与最新节点公告"
+      ],
+      "caveats": [
+        "注意区分控制台域名（https://keyruo.com）与 API 独立网关（https://api.keyruo.com），配置客户端 Base URL 请填后者",
+        "未登录状态下未开放模型广场清单，实际可用模型与配额细则请以登录后控制台为准"
+      ],
+      "community": [
+        "Telegram 官方公益群：https://t.me/+_fSRiV7A5mA1Yzdh",
+        "控制台官网：https://keyruo.com",
+        "API 独立网关：https://api.keyruo.com"
       ]
     }
   ]
