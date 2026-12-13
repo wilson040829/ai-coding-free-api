@@ -18,10 +18,10 @@ Curated selection of 7 reliable, responsive, full-strength AI coding API relays 
 | --- | --- | --- | --- | --- |
 | [**AgentRouter**](https://agentrouter.org/register?aff=rk8f)<br><sub>GitHub &gt;= 1 yr or LinuxDO</sub> | [**Open &amp; Register →**](https://agentrouter.org/register?aff=rk8f) | **$175**<br><sub>$25/day · Daily check-in</sub> | `gemini-4-carbon` · `gemini-4-neon` · `gemini-4-neon1` · `gpt-6.2-astra` | Dual-route reliability (main + mainland mirror) with live DeepSeek-V4.1-Flash, GPT-6.2-Sol, and Gemini-4-Carbon/Neon; full-strength native output, $175 first day + $25/day. |
 | [**TeleAgent（电信星辰）**](https://agent.teleai.com.cn/s/ZQFLRTNKD5)<br><sub>Account signup (≈$500 / 3,000 credits on first valid task)</sub> | [**Open &amp; Register →**](https://agent.teleai.com.cn/s/ZQFLRTNKD5) | **≈$500**<br><sub>3,000 credits (≈$500 · 1-month validity) · ultra-low multiplier</sub> | **qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模** | China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 credits (≈$500 equivalent value) after first valid task, plus optional open-source OpenAI-compatible local proxy links. |
-| [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram account (1-click Bot)</sub> | [**Open &amp; Register →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>See dashboard</sub> | **GPT6a** | High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength GPT6a. |
-| [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>Direct web registration (no tasks)</sub> | [**Open &amp; Register →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc. |
+| [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram account (1-click Bot)</sub> | [**Open &amp; Register →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>See dashboard</sub> | **gpt-6.3-astra · GPT6a** | High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength, non-degraded gpt-6.3-astra and GPT6a. |
+| [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>Direct web registration (no tasks)</sub> | [**Open &amp; Register →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **gpt-6.3-astra · GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength, non-degraded gpt-6.3-astra &amp; GPT-6 series API plus daily credit codes at invite.omniai.cc. |
 | [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>Email verification signup (no GitHub age limit)</sub> | [**Open &amp; Register →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | **See dashboard**<br><sub>See dashboard</sub> | **登录后于控制台查看可用模型** | Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic &amp; OpenAI pass-through. |
-| [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://openminds.one/register?aff=35U385GAKGWL) | **See dashboard**<br><sub>Daily claim resets 00:00 UTC+8; 16:00 &amp; 20:00 permanent codes ($50-$200)</sub> | **gpt-6-astra · gpt-6.1-sol（GPT 全系列）** | Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring &amp; transparent TG status alerts — full-strength GPT-6 series (gpt-6-astra, gpt-6.1-sol), daily 00:00 UTC+8 claimable credits plus 16:00/20:00 permanent promo codes. |
+| [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://openminds.one/register?aff=35U385GAKGWL) | **See dashboard**<br><sub>Daily claim resets 00:00 UTC+8; 16:00 &amp; 20:00 permanent codes ($50-$200)</sub> | **gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）** | Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring &amp; transparent TG status alerts — now serving full-strength non-degraded gpt-6.3-astra plus gpt-6.1-sol and gpt-6-astra, with daily 00:00 UTC+8 claimable credits and 16:00/20:00 permanent promo codes. |
 | [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>Any email · 1 invite to unlock (alt email works)</sub> | [**Open &amp; Register →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | **See dashboard**<br><sub>See dashboard</sub> | **Claude 系列 · GPT 系列 · 主流国模** | Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT &amp; top Chinese models across /v1/messages, /v1/chat/completions &amp; /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy). |
 
 **Combined first-day USD credits across 3 open providers: $1675.**
@@ -85,16 +85,16 @@ Features top Chinese models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek) at an 
 
 ## 星驰管家
 
-> **Stability & Model Highlights:** High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength GPT6a.
+> **Stability & Model Highlights:** High-capacity pool with $1,000 starting credits and 0.25x ultra-low multiplier for uninterrupted long coding sessions on full-strength, non-degraded gpt-6.3-astra and GPT6a.
 
-- **Best For:** Heavy sessions & 0.25x low-cost runs | **Threshold:** Telegram account (1-click Bot)
+- **Best For:** Heavy sessions & 0.25x low-cost gpt-6.3-astra runs | **Threshold:** Telegram account (1-click Bot)
 - **First-day credits:** $1000
 - **Direct access claim:** $1000
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
-- **Available Models:** GPT6a
+- **Available Models:** gpt-6.3-astra · GPT6a
 - **Snapshot updated:** 2026-12-13 04:31 UTC
-- **Notes:** 0.25x multiplier; Telegram Bot onboarding
+- **Notes:** 0.25x multiplier; full-strength gpt-6.3-astra & GPT6a
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
 
@@ -104,19 +104,19 @@ Open the direct link in Telegram and press Start to register via @xingchi66bot.
 
 ### Key Caveats
 
-API credentials, Base URL, and model IDs are managed directly inside the Telegram bot.
+Now serves full-strength non-degraded gpt-6.3-astra alongside GPT6a at 0.25x; API credentials, Base URL, and model IDs are managed directly inside the Telegram bot.
 
 ## OmniAI
 
-> **Stability & Model Highlights:** Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength GPT-6 API plus daily credit codes at invite.omniai.cc.
+> **Stability & Model Highlights:** Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength, non-degraded gpt-6.3-astra & GPT-6 series API plus daily credit codes at invite.omniai.cc.
 
-- **Best For:** Unlimited GPT-6 API & direct no-task registration | **Threshold:** Direct web registration (no tasks)
+- **Best For:** Unlimited full-strength gpt-6.3-astra & no-task signup | **Threshold:** Direct web registration (no tasks)
 - **First-day credits:** See dashboard
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
-- **Available Models:** GPT-6 系列
+- **Available Models:** gpt-6.3-astra · GPT-6 系列
 - **Snapshot updated:** 2026-12-13 04:31 UTC
-- **Notes:** No promo tasks required; direct registration & daily codes at invite.omniai.cc
+- **Notes:** Unlimited full-strength gpt-6.3-astra; daily codes at invite.omniai.cc
 
 [Open & Register](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
 
@@ -126,7 +126,7 @@ Open the direct registration link on https://sub.omniai.cc to sign up (no social
 
 ### Key Caveats
 
-Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omniai.cc. Telegram group: https://t.me/omniai_zh (@omniai_cc).
+Supports full-strength gpt-6.3-astra & GPT-6 series. Console: https://sub.omniai.cc. Claim daily credit codes at https://invite.omniai.cc. Telegram group: https://t.me/omniai_zh (@omniai_cc).
 
 - Anthropic Base URL: `https://sub.omniai.cc`
 - OpenAI Base URL: `https://sub.omniai.cc/v1`
@@ -156,15 +156,15 @@ Keep domains distinct: manage keys at https://happycodeai.com, and configure API
 - OpenAI Base URL: `https://happycodeapi.com/v1`
 ## OpenMinds
 
-> **Stability & Model Highlights:** Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring & transparent TG status alerts — full-strength GPT-6 series (gpt-6-astra, gpt-6.1-sol), daily 00:00 UTC+8 claimable credits plus 16:00/20:00 permanent promo codes.
+> **Stability & Model Highlights:** Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring & transparent TG status alerts — now serving full-strength non-degraded gpt-6.3-astra plus gpt-6.1-sol and gpt-6-astra, with daily 00:00 UTC+8 claimable credits and 16:00/20:00 permanent promo codes.
 
-- **Best For:** Daily renewable GPT-6 series credits & email signup | **Threshold:** Mainstream email + Turnstile signup
+- **Best For:** Full-strength gpt-6.3-astra · daily renewable credits | **Threshold:** Mainstream email + Turnstile signup
 - **First-day credits:** See dashboard
 - **Daily renewal:** Daily claim resets 00:00 UTC+8; 16:00 & 20:00 permanent codes ($50-$200)
 - **Status:** Reachable
-- **Available Models:** gpt-6-astra · gpt-6.1-sol（GPT 全系列）
+- **Available Models:** gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）
 - **Snapshot updated:** 2026-12-13 04:31 UTC
-- **Notes:** Resets daily at 00:00 UTC+8; 16:00/20:00 permanent codes on t.me/openminds_one
+- **Notes:** Full-strength gpt-6.3-astra; daily reset & permanent codes on t.me/openminds_one
 
 [Open & Register](https://openminds.one/register?aff=35U385GAKGWL) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/openminds/)
 
@@ -174,7 +174,7 @@ Register via the direct link using a supported mainstream email (Gmail/Outlook/Q
 
 ### Key Caveats
 
-Live models include gpt-6-astra and gpt-6.1-sol for Codex CLI, Claude Code, and Gemini CLI. Personal coding use only; temporary emails are blocked.
+Live models include full-strength non-degraded gpt-6.3-astra, gpt-6.1-sol, and gpt-6-astra for Codex CLI, Claude Code, and Gemini CLI. Personal coding use only; temporary emails are blocked.
 
 - Anthropic Base URL: `https://openminds.one`
 - OpenAI Base URL: `https://openminds.one/v1`

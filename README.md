@@ -15,7 +15,7 @@
   <a href="https://agentrouter.org/register?aff=rk8f"><b>👉 AgentRouter 直达（$175）</b></a> ·
   <a href="https://agent.teleai.com.cn/s/ZQFLRTNKD5"><b>👉 TeleAgent（电信星辰） 直达（≈$500）</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_6063051512"><b>👉 星驰管家 直达（$1000）</b></a> ·
-  <a href="https://sub.omniai.cc/register?aff=V9AGL7BASCUS"><b>👉 OmniAI 直达（GPT-6 无限额度）</b></a> ·
+  <a href="https://sub.omniai.cc/register?aff=V9AGL7BASCUS"><b>👉 OmniAI 直达（gpt-6.3-astra 无限）</b></a> ·
   <a href="https://happycodeai.com/register?aff=HK4PXXM9VJN9"><b>👉 Happy Code 直达（邮箱直注即用）</b></a> ·
   <a href="https://openminds.one/register?aff=35U385GAKGWL"><b>👉 OpenMinds 直达（每日免费领额度）</b></a> ·
   <a href="https://agi.zyxzy.top/register?aff=VAVJQMM6L33R"><b>👉 agi (zyxzy) 直达（邀 1 人激活（可小号））</b></a>
@@ -29,10 +29,10 @@
 
 - **长期主力开发 · 多模型稳定不断供 → [AgentRouter](https://agentrouter.org/register?aff=rk8f)**：老牌公益主力站，主站 + 大陆备用域双线稳态运行；公开在架 DeepSeek-V4.1 / GPT-6.2 / Gemini-4，原生直连满血不降智，首日 $175 + 每日签到 $25 长期续航。
 - **电信官方直连 · 极低倍率顶级国模（Qwen4-Max / Kimi-K3.1-Pro / GLM-5.4 / DeepSeek） → [TeleAgent（电信星辰）](https://agent.teleai.com.cn/s/ZQFLRTNKD5)**：中国电信 TeleAI 官方「星辰超级智能体」出品，国内直连极稳不卡顿！通过入口注册并完成首次有效对话/任务即得 3,000 积分（约合 $500 额度，1 个月有效），搭配极低积分消耗倍率，畅用 qwen4-max、kimi-k3.1-pro、glm-5.4、DeepSeek 等顶级旗舰国模原生满血不降智；支持官方客户端 Harness，不想用官方 Harness 也可接开源反代转为本地 OpenAI 接口。
-- **高频长对话 · 0.25 倍率大额稳跑 → [星驰管家](https://t.me/xingchi66bot?start=inv_6063051512)**：独立高配额号池支撑，连续长程编码不易限流断供；起步 $1000 配合 0.25 超低倍率，满血可用 GPT6a，不降智、耐消耗。
-- **GPT-6 系列无限畅用 · 免任务直接注册 → [OmniAI](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)**：基于成熟 Sub2API 架构稳态运行，无需繁琐任务，通过直达入口即可直接注册使用！主打 GPT-6 系列免费不限额度，原生双协议透传不降智，配套每日兑换码补给。
+- **高频长对话 · 0.25 倍率大额稳跑 gpt-6.3-astra → [星驰管家](https://t.me/xingchi66bot?start=inv_6063051512)**：独立高配额号池支撑，连续长程编码不易限流断供；起步 $1000 配合 0.25 超低倍率，已上线 gpt-6.3-astra（兼顾 GPT6a），全链路满血输出不降智、耐消耗。
+- **已上 gpt-6.3-astra / GPT-6 系列无限畅用 · 免任务直接注册 → [OmniAI](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)**：基于成熟 Sub2API 架构稳态运行，无需繁琐任务，通过直达入口即可直接注册使用！现已上线 gpt-6.3-astra（6.3 astra）等 GPT-6 系列免费不限额度，原生双协议透传满血不降智，配套每日兑换码补给。
 - **稳定双域名分离架构 · 邮箱即注免老 GitHub 号 → [Happy Code](https://happycodeai.com/register?aff=HK4PXXM9VJN9)**：采用控制台（happycodeai.com）与独立 API 网关（happycodeapi.com）双域名分离的 Sub2API 架构，通道纯净稳定；开放普通邮箱验证直接注册（免老 GitHub 号门槛），支持 Anthropic 与 OpenAI 双协议原生输出不降智。
-- **GPT-6 全系列每日免费领额度 · 常用邮箱直接注册 → [OpenMinds](https://openminds.one/register?aff=35U385GAKGWL)**：基于 Sub2API 架构稳态运行，自带节点通道监控与官方 TG 频道（t.me/openminds_one）实时状态播报；支持主流常用邮箱直接注册（免老 GitHub 号），主打 GPT-6 全系列（实测在架 gpt-6-astra、gpt-6.1-sol）原生直出不降智，每天 0 点恢复免费额度，另有 16:00 与 20:00 永久额度福利码。
+- **已上 gpt-6.3-astra · GPT-6 全系列每日免费领额度 → [OpenMinds](https://openminds.one/register?aff=35U385GAKGWL)**：基于 Sub2API 架构稳态运行，自带节点通道监控与官方 TG 频道（t.me/openminds_one）实时状态播报；支持主流常用邮箱直接注册（免老 GitHub 号），现已上线 gpt-6.3-astra（6.3 astra）及 gpt-6.1-sol、gpt-6-astra 全系列原生满血直出不降智，每天 0 点恢复免费额度，另有 16:00 与 20:00 永久额度福利码。
 - **Claude + GPT + 国模全覆盖 · 邀 1 人即可激活（可小号通过） → [agi (zyxzy)](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)**：基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；核心主打同时提供 Claude、GPT 与主流国模（国产大模型），全路由（/v1/messages、/v1/chat/completions、/v1/responses）原生直出不降智！站内激活门槛为邀请 1 人即可使用，由于支持任意邮箱免验证码直注，也可直接注册一个小号轻松通过门槛。
 
 ## 🚀 精选站点总览
@@ -41,10 +41,10 @@
 | :-- | :--: | :-- | :--: | :-- | :-- |
 | 🟢 [**AgentRouter**](https://agentrouter.org/register?aff=rk8f)<br><sub>GitHub 满 1 年 / LinuxDO</sub> | [**立即直达 →**](https://agentrouter.org/register?aff=rk8f) | **$175**<br><sub>$25/天</sub> | Anthropic<br>OpenAI | 5 个可查 | 双线容灾极稳 · 公开多模型直连不降智 |
 | 🟢 [**TeleAgent（电信星辰）**](https://agent.teleai.com.cn/s/ZQFLRTNKD5)<br><sub>手机 / 账号直登（约 $500 / 3,000 积分）</sub> | [**立即直达 →**](https://agent.teleai.com.cn/s/ZQFLRTNKD5) | **≈$500**<br><sub>到账 3,000 积分（约合 $500 · 1 个月有效）· 极低消耗倍率</sub> | 官方 Harness / 开源反代转 OpenAI | **qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模** | 电信官方极稳 · 约 $500 额度极低倍率国模 · 附反代 |
-| 🟢 [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram 一键启动</sub> | [**立即直达 →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>—</sub> | 机器人内一键获取 | **GPT6a** | 高配额池不限流 · 0.25 倍率满血 GPT6a |
-| 🟢 [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>直达入口直接注册（免任务）</sub> | [**立即直达 →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | GPT-6 无限额度<br><sub>每日可在领取中心领额度兑换码</sub> | Anthropic<br>OpenAI | **GPT-6 系列** | Sub2API 稳态直连 · 免任务直注无限 GPT-6 |
+| 🟢 [**星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512)<br><sub>Telegram 一键启动</sub> | [**立即直达 →**](https://t.me/xingchi66bot?start=inv_6063051512) | **$1000**<br><sub>—</sub> | 机器人内一键获取 | **gpt-6.3-astra · GPT6a** | 高配额池不限流 · 0.25 倍率满血 gpt-6.3-astra |
+| 🟢 [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>直达入口直接注册（免任务）</sub> | [**立即直达 →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | gpt-6.3-astra 无限<br><sub>每日可在领取中心领额度兑换码</sub> | Anthropic<br>OpenAI | **gpt-6.3-astra · GPT-6 系列** | Sub2API 稳态直连 · 满血无限 gpt-6.3-astra |
 | 🟢 [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>邮箱验证注册（免老 GitHub 号）</sub> | [**立即直达 →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | 邮箱直注即用<br><sub>—</sub> | Anthropic<br>OpenAI | **登录后于控制台查看可用模型** | 控制台/网关分离 · Sub2API 原生不降智 |
-| 🟢 [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>常用邮箱 + Turnstile 注册</sub> | [**立即直达 →**](https://openminds.one/register?aff=35U385GAKGWL) | 每日免费领额度<br><sub>每日 0 点刷新免费额度 · 16:00/20:00 频道发 $50~$200 永久福利码</sub> | Anthropic<br>OpenAI | **gpt-6-astra · gpt-6.1-sol（GPT 全系列）** | 每日 0 点恢复 + 双时段永久码 · GPT-6 全系列不降智 |
+| 🟢 [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>常用邮箱 + Turnstile 注册</sub> | [**立即直达 →**](https://openminds.one/register?aff=35U385GAKGWL) | 每日免费领额度<br><sub>每日 0 点刷新免费额度 · 16:00/20:00 频道发 $50~$200 永久福利码</sub> | Anthropic<br>OpenAI | **gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）** | 每日 0 点恢复 + 双时段永久码 · 满血 gpt-6.3-astra |
 | 🟢 [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>任意邮箱直注 · 邀 1 人解锁（可用小号自邀）</sub> | [**立即直达 →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | 邀 1 人激活（可小号）<br><sub>—</sub> | Anthropic<br>OpenAI | **Claude 系列 · GPT 系列 · 主流国模** | 覆盖 Claude / GPT / 国模不降智 · 邀 1 人可小号激活 |
 
 > 3 个美元口径可注册站合计首日约 **$1675** 免费额度。
@@ -180,14 +180,14 @@ wire_api = "chat"
 
 ### 🟢 星驰管家 · ⭐ 首推
 
-> **推荐理由**：独立高配额号池支撑，连续长程编码不易限流断供；起步 $1000 配合 0.25 超低倍率，满血可用 GPT6a，不降智、耐消耗。
-> **适合场景**：高频长对话 · 0.25 倍率大额稳跑 ｜ **门槛**：Telegram 一键启动
+> **推荐理由**：独立高配额号池支撑，连续长程编码不易限流断供；起步 $1000 配合 0.25 超低倍率，已上线 gpt-6.3-astra（兼顾 GPT6a），全链路满血输出不降智、耐消耗。
+> **适合场景**：高频长对话 · 0.25 倍率大额稳跑 gpt-6.3-astra ｜ **门槛**：Telegram 一键启动
 
 <a href="https://t.me/xingchi66bot?start=inv_6063051512"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="注册 星驰管家"></a>
 
 - 稳定性强（高配额缓冲）：独立轻量中转架构加上 $1000 起步高配额缓冲，面对大仓库检索、连续代码重构任务不易中途限流或额度见底
-- 模型专注且真实：主推高可用 GPT6a 专场（其余可用模型与实时调用名称可在机器人内直接查阅）
-- 满血不降智 + 0.25 超低倍率：相当于标准倍率四折消耗，保持完整代码生成逻辑与推理深度，输出稳定不敷衍
+- 模型前沿且真实：已上线主力 gpt-6.3-astra（6.3 astra）并继续支持 GPT6a，全系满血直出（其余可用模型与实时调用名称可在机器人内一键查阅）
+- 满血不降智 + 0.25 超低倍率：相当于标准倍率四折消耗，gpt-6.3-astra 保持完整代码生成逻辑与推理深度，输出稳定不敷衍
 
 **额度**：首日 **$1000**（直达通道领取 $1000）
 
@@ -202,12 +202,12 @@ wire_api = "chat"
 
 1. 点击本页直达入口在 Telegram 中打开 @xingchi66bot
 2. 点击 Start / 开始，按机器人提示完成一键注册即可看到 $1000 额度
-3. 在机器人菜单内获取接入地址、API Key 与 GPT6a 调用名，填入客户端即可使用
+3. 在机器人菜单内获取接入地址、API Key 与 gpt-6.3-astra / GPT6a 调用名，填入客户端即可使用
 
 **⚠️ 注意事项**
 - 需使用 Telegram 访问并获取 API 凭证；实际模型名称与最新规则以机器人内公告为准
 
-> 可用 GPT6a，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
+> 已上线 gpt-6.3-astra（6.3 astra）并继续支持 GPT6a，满血不降智，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
 **实时探测**：延迟 1248 ms · 开放注册 — · 每日签到 —
 
@@ -217,16 +217,16 @@ wire_api = "chat"
 
 ### 🟢 OmniAI · ⭐ 首推
 
-> **推荐理由**：基于成熟 Sub2API 架构稳态运行，无需繁琐任务，通过直达入口即可直接注册使用！主打 GPT-6 系列免费不限额度，原生双协议透传不降智，配套每日兑换码补给。
-> **适合场景**：GPT-6 系列无限畅用 · 免任务直接注册 ｜ **门槛**：直达入口直接注册（免任务）
+> **推荐理由**：基于成熟 Sub2API 架构稳态运行，无需繁琐任务，通过直达入口即可直接注册使用！现已上线 gpt-6.3-astra（6.3 astra）等 GPT-6 系列免费不限额度，原生双协议透传满血不降智，配套每日兑换码补给。
+> **适合场景**：已上 gpt-6.3-astra / GPT-6 系列无限畅用 · 免任务直接注册 ｜ **门槛**：直达入口直接注册（免任务）
 
 <a href="https://sub.omniai.cc/register?aff=V9AGL7BASCUS"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
 
 - 稳定性强（成熟 Sub2API 底座）：实测 /v1/messages、/v1/chat/completions 与 /v1/models 路由全天候响应正常，配合每日兑换码领取中心（invite.omniai.cc）维持长期稳态补给
 - 政策极简更省心：通过直达注册入口即可直接注册开通，无需发帖截图等额外任务
-- GPT-6 系列无限畅用且不降智：主打 GPT-6 系列 API 免费不限调用额度与次数，原生 Anthropic / OpenAI 协议直出不缩水模型智商
+- gpt-6.3-astra 无限畅用且不降智：已上线最新 gpt-6.3-astra（6.3 astra）与 GPT-6 系列免费不限调用额度与次数，原生 Anthropic / OpenAI 协议满血直出不缩水智商
 
-**额度**：GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 · 之后每天 **每日可在领取中心领额度兑换码**
+**额度**：已上线 gpt-6.3-astra（6.3 astra）等 GPT-6 系列 API 免费使用不限额度；领取中心 https://invite.omniai.cc 可每日领取额度兑换码。 · 之后每天 **每日可在领取中心领额度兑换码**
 
 <details><summary><b>展开：注册要求 / 接入配置 / 避坑与实时数据</b></summary>
 
@@ -266,7 +266,7 @@ wire_api = "chat"
 **⚠️ 注意事项**
 - 若访问领取中心 invite.omniai.cc 偶遇跳转异常，可在 TG 群 https://t.me/omniai_zh 查看最新入口或联系站长 @omniai_cc
 
-> 主打 GPT-6 系列模型；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
+> 已上线 gpt-6.3-astra（6.3 astra）及 GPT-6 系列模型，实测满血不降智；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
 
 **实时探测**：延迟 898 ms · 开放注册 ✅ · 每日签到 —
 
@@ -336,13 +336,13 @@ wire_api = "chat"
 
 ### 🟢 OpenMinds · ⭐ 首推
 
-> **推荐理由**：基于 Sub2API 架构稳态运行，自带节点通道监控与官方 TG 频道（t.me/openminds_one）实时状态播报；支持主流常用邮箱直接注册（免老 GitHub 号），主打 GPT-6 全系列（实测在架 gpt-6-astra、gpt-6.1-sol）原生直出不降智，每天 0 点恢复免费额度，另有 16:00 与 20:00 永久额度福利码。
-> **适合场景**：GPT-6 全系列每日免费领额度 · 常用邮箱直接注册 ｜ **门槛**：常用邮箱 + Turnstile 注册
+> **推荐理由**：基于 Sub2API 架构稳态运行，自带节点通道监控与官方 TG 频道（t.me/openminds_one）实时状态播报；支持主流常用邮箱直接注册（免老 GitHub 号），现已上线 gpt-6.3-astra（6.3 astra）及 gpt-6.1-sol、gpt-6-astra 全系列原生满血直出不降智，每天 0 点恢复免费额度，另有 16:00 与 20:00 永久额度福利码。
+> **适合场景**：已上 gpt-6.3-astra · GPT-6 全系列每日免费领额度 ｜ **门槛**：常用邮箱 + Turnstile 注册
 
 <a href="https://openminds.one/register?aff=35U385GAKGWL"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenMinds-brightgreen?style=for-the-badge" alt="注册 OpenMinds"></a>
 
 - 稳定性强（内置监控 + 频道实时播报）：采用 Sub2API v0.2.26 架构并开启通道实时监控，官方 TG 频道（t.me/openminds_one）透明同步上游波动与恢复状态
-- 真实 GPT-6 全系列主力（原生不降智）：已公开确认在架可用 gpt-6-astra、gpt-6.1-sol 等 GPT-6 系列模型，完整透传原生推理能力不降智，适配 Codex CLI / Claude Code / Gemini CLI
+- 真实 gpt-6.3-astra 主力（原生满血不降智）：已上线最新 gpt-6.3-astra（6.3 astra），并保留 gpt-6.1-sol、gpt-6-astra 等 GPT-6 全系列模型，完整透传原生推理能力不降智，适配 Codex CLI / Claude Code / Gemini CLI
 - 持续续航双补给：每天北京时间 0 点恢复每日免费额度（openminds.one/claim/），且每日 16:00、20:00 在官方频道发放每份 $50~$200 的永久有效福利码（不占每日领取额度）
 - 注册门槛低：开放 @gmail.com / @qq.com / @163.com / @outlook.com 等 16 种常用主流邮箱验证注册，免老 GitHub 号
 
@@ -387,7 +387,7 @@ wire_api = "chat"
 - 仅供个人使用 Codex CLI、Claude Code、Gemini CLI 编程开发，禁止倒卖、共享 Key、批量自动化刷量，违者封号
 - 仅支持 16 种白名单常用邮箱（Gmail、QQ、163、126、Yeah、Foxmail、Outlook、Hotmail、Live、iCloud、Me、Yahoo、Proton、Sina、Aliyun）注册，不支持一次性临时邮箱
 
-> 主打 GPT-6 全系列，官方公告与运行确认在架模型包括 gpt-6-astra、gpt-6.1-sol，原生适配 Codex CLI、Claude Code 与 Gemini CLI 编程使用。
+> 已上线 gpt-6.3-astra（6.3 astra）并覆盖 gpt-6.1-sol、gpt-6-astra 等 GPT-6 全系列，满血不降智，原生适配 Codex CLI、Claude Code 与 Gemini CLI 编程使用。
 
 **实时探测**：延迟 1019 ms · 开放注册 ✅ · 每日签到 —
 
@@ -477,6 +477,6 @@ GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格�
 
 <p align="center"><b>如果对你有帮助，欢迎点个 ⭐ Star 收藏关注！</b></p>
 
-<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 稳定可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · DeepSeek-V4.1 API · GPT-6 API · AgentRouter · TeleAgent · 星辰超级智能体 · Happy Code · OpenMinds · agi.zyxzy.top · 星驰管家 · OmniAI · qwen4-max · kimi-k3.1-pro · glm-5.4 · gpt-6-astra · gpt-6.1-sol · Claude API · GPT API · 国产大模型 · free claude api · free ai coding api</sub>
+<sub>搜索关键词：Claude Code 免费 API · Claude Code 不降智中转站 · Codex 稳定可用 API · Cursor 免费 API · AI Coding 免费额度 · 公益站导航 · Anthropic 原生中转 · OpenAI 兼容网关 · DeepSeek-V4.1 API · GPT-6 API · AgentRouter · TeleAgent · 星辰超级智能体 · Happy Code · OpenMinds · agi.zyxzy.top · 星驰管家 · OmniAI · qwen4-max · kimi-k3.1-pro · glm-5.4 · gpt-6.3-astra · 6.3 astra · gpt-6-astra · gpt-6.1-sol · Claude API · GPT API · 国产大模型 · free claude api · free ai coding api</sub>
 
 <!-- 本文件由 scripts/build.mjs 自动生成，请勿手改 -->
