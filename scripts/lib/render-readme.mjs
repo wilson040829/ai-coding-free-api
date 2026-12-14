@@ -128,7 +128,7 @@ function accessBlock(site, claude, openai) {
   }
   if (oai) {
     blocks.push(
-      `${F}toml\n# Codex CLI (~/.codex/config.toml)\nmodel = "${openai}"\nmodel_provider = "${site.id}"\n\n[model_providers.${site.id}]\nname = "${site.name}"\nbase_url = "${oai}"\nenv_key = "${site.id.toUpperCase()}_API_KEY"\nwire_api = "chat"\n${F}`,
+      `${F}toml\n# Codex CLI (~/.codex/config.toml)\nmodel = "${openai}"\nmodel_provider = "${site.id}"\n\n[model_providers.${site.id}]\nname = "${site.name}"\nbase_url = "${oai}"\nenv_key = "${site.id.toUpperCase()}_API_KEY"\nwire_api = "${site.wireApi ?? 'chat'}"\n${F}`,
     );
   }
   return blocks.join('\n\n');

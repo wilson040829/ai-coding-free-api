@@ -53,7 +53,7 @@ export function renderClientTabs(site, snap, { compact = false } = {}) {
         `name = "${site.name}"`,
         `base_url = "${oai}"`,
         `env_key = "${site.id.toUpperCase()}_API_KEY"`,
-        'wire_api = "chat"',
+        `wire_api = "${site.wireApi ?? 'chat'}"`,
       ].join('\n'),
     });
     if (!compact) {

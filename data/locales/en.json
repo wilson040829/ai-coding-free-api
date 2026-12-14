@@ -22,7 +22,7 @@
     "submitText": "Know a reliable, full-strength free AI coding gateway? Share it via GitHub Issues.",
     "submit": "Submit Issue",
     "browse": "Browse Issues",
-    "intro": "Curated selection of 8 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
+    "intro": "Curated selection of 9 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.",
     "updated": "Snapshot updated",
     "unknown": "Unknown",
     "site": "Provider",
@@ -104,7 +104,7 @@
       "remarks": "1+ yr GitHub or LinuxDO; live models: DeepSeek-V4.1 / GPT-6.2 / Gemini-4"
     },
     "teleagent": {
-      "summary": "China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 credits (≈$500 equivalent value) after first valid task, plus optional open-source OpenAI-compatible local proxy links.",
+      "summary": "China Telecom TeleAI official platform — direct mainland access with ultra-low credit multiplier across top Chinese flagship models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek), 3,000 credits (≈$500 equivalent value) after first valid task, plus optional open-source OpenAI-compatible local proxy repos (https://github.com/liao96312/teleagent-proxy / https://github.com/lizhun781021/teleagent-openai-proxy).",
       "bestFor": "Direct China Telecom stability, ≈$500 ultra-low-burn credits & top Chinese models",
       "threshold": "Account signup (≈$500 / 3,000 credits on first valid task)",
       "registration": "Register via the direct link{inviteSuffixEn} and complete your first valid chat/task to receive 3,000 credits (≈$500 value, valid for 1 month). Use the official Harness or expose a local OpenAI endpoint via community proxies (github.com/liao96312/teleagent-proxy or github.com/lizhun781021/teleagent-openai-proxy).",
@@ -172,6 +172,15 @@
       "notes": "Console: https://keyruo.com; dedicated API gateway: https://api.keyruo.com (/v1 for OpenAI). Supports Anthropic /v1/messages, OpenAI /v1/chat/completions & /v1/responses.",
       "dailyNote": "Promo codes distributed in the official TG group",
       "remarks": "Separated gateway api.keyruo.com; full-strength gpt-6.3-astra"
+    },
+    "jarvisai": {
+      "summary": "Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in >=$100 for first 3 days, plus $50 cashback per $100 used and supply crates.",
+      "bestFor": "Codex-dedicated full-strength gpt-6.3-astra & >=$100/day check-ins",
+      "threshold": "Mainstream email + Turnstile signup",
+      "registration": "Register via the direct link{inviteSuffixEn} using a whitelisted mainstream email (16 supported providers) and Turnstile check, then check in at https://jarvisai.to/perks/ (starting balance is $0 before check-in) and follow https://jarvisai.to/guide/.",
+      "notes": "Requires wire_api = \"responses\" (Codex >= 0.156.0). Terms include data-processing/training authorization—do NOT send confidential code or secrets. One account per user.",
+      "dailyNote": "First 3 days >=$100/day check-in · $50 cashback per $100 used + supply crates",
+      "remarks": "Codex wire_api=\"responses\"; gpt-6.3-astra & gpt-6.1-sol; public/non-confidential code only"
     }
   }
 }

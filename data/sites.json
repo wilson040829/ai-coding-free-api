@@ -23,6 +23,8 @@
       "OmniAI",
       "KEY RUO",
       "keyruo公益",
+      "贾维斯公益站",
+      "jarvisai.to",
       "qwen4-max",
       "kimi-k3.1-pro",
       "glm-5.4",
@@ -111,7 +113,7 @@
       "threshold": "手机 / 账号直登（约 $500 / 3,000 积分）",
       "tableSummary": "电信官方极稳 · 约 $500 额度极低倍率国模 · 附反代",
       "noGroup": false,
-      "recommendReason": "中国电信 TeleAI 官方「星辰超级智能体」出品，国内直连极稳不卡顿！通过入口注册并完成首次有效对话/任务即得 3,000 积分（约合 $500 额度，1 个月有效），搭配极低积分消耗倍率，畅用 qwen4-max、kimi-k3.1-pro、glm-5.4、DeepSeek 等顶级旗舰国模原生满血不降智；支持官方客户端 Harness，不想用官方 Harness 也可接开源反代转为本地 OpenAI 接口。",
+      "recommendReason": "中国电信 TeleAI 官方「星辰超级智能体」出品，国内直连极稳不卡顿！通过入口注册并完成首次有效对话/任务即得 3,000 积分（约合 $500 额度，1 个月有效），搭配极低积分消耗倍率，畅用 qwen4-max、kimi-k3.1-pro、glm-5.4、DeepSeek 等顶级旗舰国模原生满血不降智；支持官方客户端 Harness，不想用官方 Harness 也可接开源本地反代转为标准 OpenAI 接口（GitHub：https://github.com/liao96312/teleagent-proxy 或 https://github.com/lizhun781021/teleagent-openai-proxy ）。",
       "subtitle": "中国电信官方平台 · 约 $500 额度（3,000 积分）+ 极低倍率跑顶级国模，官方 Harness / 开源反代双用法",
       "remarks": "首次有效对话/任务送 3,000 积分（约合 $500，1 个月有效）；极低倍率国模，可接开源反代转 OpenAI 接口",
       "panel": "relay",
@@ -133,7 +135,7 @@
       "highlights": [
         "稳定性极高（中国电信 TeleAI 官方底座）：原生政企级国内骨干链路直连，无跨境代理波动与个人公益站跑路风险",
         "极低倍率 + 顶级旗舰国模不降智：新手首次有效对话即获 3,000 积分（约合 $500 额度），汇集 qwen4-max、kimi-k3.1-pro、glm-5.4、DeepSeek 等一线顶级国产模型，原生直出不缩水智商且极耐消耗",
-        "官方 Harness + 开源反代双路线：默认可直接在官方桌面端/云电脑 Harness 编程使用；如果不想使用官方 Harness，可配合 GitHub 开源反代项目（teleagent-proxy / teleagent-openai-proxy）转成标准 OpenAI 接口给 Cursor / Cline / SDK 调用"
+        "官方 Harness + 开源反代双路线：默认可直接在官方桌面端/云电脑 Harness 编程使用；如果不想使用官方 Harness，可配合 GitHub 开源反代项目（Windows/跨平台：https://github.com/liao96312/teleagent-proxy ｜ macOS：https://github.com/lizhun781021/teleagent-openai-proxy ）转成标准 OpenAI 接口给 Cursor / Cline / SDK 调用"
       ],
       "modelsSummary": "qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模",
       "modelsNote": "重点提供 qwen4-max、kimi-k3.1-pro、glm-5.4、DeepSeek 等顶级国产旗舰模型，且积分扣除倍率极低；通过直达入口完成首次有效对话/任务即可获得 3,000 积分（约合 $500 额度，1 个月有效）。",
@@ -608,6 +610,71 @@
         "Telegram 官方公益群：https://t.me/+_fSRiV7A5mA1Yzdh",
         "控制台官网：https://keyruo.com",
         "API 独立网关：https://api.keyruo.com"
+      ]
+    },
+    {
+      "id": "jarvisai",
+      "name": "贾维斯公益站",
+      "tier": "top",
+      "recommended": true,
+      "bestFor": "Codex 专属满血 gpt-6.3-astra · 前三天每日至少 $100 + 补给箱",
+      "threshold": "主流邮箱 + Turnstile 注册",
+      "tableSummary": "Sub2API v0.2.29 · 满血 gpt-6.3-astra / gpt-6.1-sol · 签领≥$100/天",
+      "noGroup": false,
+      "recommendReason": "基于最新版 Sub2API v0.2.29 运行的 Codex 专属公益站（jarvisai.to），原生支持 Responses 接口（/v1/responses）及 Anthropic（/v1/messages）直出不降智！现已开放 gpt-6.3-astra（含 6.3 astra）与 gpt-6.1-sol（单会话最高支持 27 万上下文），主流邮箱 + Turnstile 即可注册，注册后每日签到前三天每天至少 $100（连签递增 + 用满 $100 返 $50 + 战甲补给箱）。",
+      "subtitle": "Sub2API v0.2.29 · Codex 专精已上 gpt-6.3-astra / gpt-6.1-sol，前三天签到日均 ≥$100 不降智",
+      "remarks": "Codex 需配置 wire_api = \"responses\"；勿传敏感/公司机密代码（条款含数据加工授权）",
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": 100,
+        "dailyNote": "前三天签到每天至少 $100（连签递增 + 满百返 $50 + 补给箱）",
+        "approx": true,
+        "unit": "usd",
+        "note": "新账号初始余额为 $0，注册后前往左侧「签到 · 战甲补给」（https://jarvisai.to/perks/）签到即可马上到账，新注册前三天每天至少 $100，并支持每满 $100 返 $50 与战甲补给箱。"
+      },
+      "signupUrl": "https://jarvisai.to/register",
+      "homeUrl": "https://jarvisai.to",
+      "docsUrl": "https://jarvisai.to/guide/",
+      "statusApi": "https://jarvisai.to/api/v1/settings/public",
+      "pricingApi": null,
+      "wireApi": "responses",
+      "mirrors": [],
+      "tags": ["Sub2API v0.2.29", "Codex 专精", "gpt-6.3-astra", "gpt-6.1-sol", "每日签到 ≥$100", "邮箱注册", "不降智"],
+      "highlights": [
+        "稳定长上下文体验：基于 Sub2API v0.2.29 专注 Codex 编程场景，单会话最高支持 27 万 tokens 上下文，支持 Codex >= 0.156.0 远程目录同步模型清单",
+        "已上 gpt-6.3-astra + gpt-6.1-sol 满血不降智：官方频道确认开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol，原生 Responses 接口直出不降智",
+        "高频开发续航足：新注册前三天每天签到至少 $100（连签越多额度越高），另享每用满 $100 返 $50（每日最多 10 次）与战甲补给箱（单日用满 $50 / $200 / $500 领箱，可攒不过期）",
+        "新手配置简单：支持 16 种常用主流邮箱 + Turnstile 注册（免老 GitHub 号），官方使用教程页（jarvisai.to/guide/）提供 Codex CLI 一键配置导出"
+      ],
+      "endpoints": {
+        "anthropic": "https://jarvisai.to",
+        "openai": "https://jarvisai.to/v1"
+      },
+      "modelsSummary": "gpt-6.3-astra · gpt-6.1-sol",
+      "modelsNote": "当前官方确认开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol，专精 Codex CLI / 桌面端 / VS Code 插件（须设置 wire_api = \"responses\"，建议配置 model_auto_compact_token_limit = 250000）。",
+      "defaultOpenaiModel": "gpt-6.3-astra",
+      "register": {
+        "methods": ["主流邮箱 + Turnstile"],
+        "requirements": [
+          "点击本页直达入口前往 https://jarvisai.to 使用白名单主流邮箱（Gmail / QQ / 163 / Outlook 等 16 种常用邮箱）完成验证与 Turnstile 校验注册（免老 GitHub 号）",
+          "新号初始余额为 $0，登录后先到左侧「签到 · 战甲补给」（https://jarvisai.to/perks/）签到领取当日额度，再按官方教程（https://jarvisai.to/guide/）一键生成 Codex 配置"
+        ]
+      },
+      "earnMore": [
+        "每日签到（https://jarvisai.to/perks/）：新注册前三天每天至少 $100，连续签到越久每日基础额度越高",
+        "多用返还 & 战甲补给箱：每用满 $100 返 $50（每日最多 10 次）；当天用满 $50 / $200 / $500 各领一个战甲补给箱，可攒不过期"
+      ],
+      "caveats": [
+        "【重要隐私提醒】该站登录协议包含将提交内容用于模型训练与数据加工的授权条款，请勿提交公司保密代码、真实密钥或敏感隐私数据，仅建议用于公开项目测试与个人学习",
+        "协议与号池规范：Codex CLI 需配置 wire_api = \"responses\"（建议 Codex >= 0.156.0，/v1/chat/completions 不开放）；同一人仅限 1 个最早注册账号，严禁脚本或小号批量刷签到/补给箱",
+        "仅支持 16 种常用白名单邮箱（Gmail、QQ、163、126、Yeah、Foxmail、Outlook、Hotmail、Live、iCloud、Me、Yahoo、Proton、Sina、Aliyun）注册，不支持一次性临时邮箱"
+      ],
+      "community": [
+        "公益站网址：https://jarvisai.to",
+        "使用教程：https://jarvisai.to/guide/ ｜ 签到与补给：https://jarvisai.to/perks/",
+        "TG 频道：https://t.me/jarvisai_do ｜ 交流群：https://t.me/jarvisai_do_group ｜ 邮箱：admin@jarvisai.to"
       ]
     }
   ]
