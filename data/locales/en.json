@@ -174,13 +174,13 @@
       "remarks": "Separated gateway api.keyruo.com; full-strength gpt-6.3-astra"
     },
     "jarvisai": {
-      "summary": "Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in >=$100 for first 3 days, plus $50 cashback per $100 used and supply crates.",
-      "bestFor": "Codex-dedicated full-strength gpt-6.3-astra & >=$100/day check-ins",
+      "summary": "40-concurrency Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in >=$100 for first 3 days, plus $50 cashback per $100 used and supply crates.",
+      "bestFor": "40 concurrency · Codex full-strength gpt-6.3-astra & >=$100/day",
       "threshold": "Mainstream email + Turnstile signup",
       "registration": "Register via the direct link{inviteSuffixEn} using a whitelisted mainstream email (16 supported providers) and Turnstile check, then check in at https://jarvisai.to/perks/ (starting balance is $0 before check-in) and follow https://jarvisai.to/guide/.",
-      "notes": "Requires wire_api = \"responses\" (Codex >= 0.156.0). Terms include data-processing/training authorization—do NOT send confidential code or secrets. One account per user.",
-      "dailyNote": "First 3 days >=$100/day check-in · $50 cashback per $100 used + supply crates",
-      "remarks": "Codex wire_api=\"responses\"; gpt-6.3-astra & gpt-6.1-sol; public/non-confidential code only"
+      "notes": "Up to 40 concurrent requests supported. Requires wire_api = \"responses\" (Codex >= 0.156.0). Terms include data-processing/training authorization—do NOT send confidential code or secrets. One account per user.",
+      "dailyNote": "40 concurrency · First 3 days >=$100/day check-in · $50 cashback per $100 used",
+      "remarks": "40 concurrency; Codex wire_api=\"responses\"; public/non-confidential code only"
     }
   }
 }

@@ -617,22 +617,22 @@
       "name": "贾维斯公益站",
       "tier": "top",
       "recommended": true,
-      "bestFor": "Codex 专属满血 gpt-6.3-astra · 前三天每日至少 $100 + 补给箱",
+      "bestFor": "40 并发 Codex 专属满血 gpt-6.3-astra · 前三天每日至少 $100 + 补给箱",
       "threshold": "主流邮箱 + Turnstile 注册",
-      "tableSummary": "Sub2API v0.2.29 · 满血 gpt-6.3-astra / gpt-6.1-sol · 签领≥$100/天",
+      "tableSummary": "40 并发超稳不排队 · 满血 gpt-6.3-astra / gpt-6.1-sol · 签领≥$100/天",
       "noGroup": false,
-      "recommendReason": "基于最新版 Sub2API v0.2.29 运行的 Codex 专属公益站（jarvisai.to），原生支持 Responses 接口（/v1/responses）及 Anthropic（/v1/messages）直出不降智！现已开放 gpt-6.3-astra（含 6.3 astra）与 gpt-6.1-sol（单会话最高支持 27 万上下文），主流邮箱 + Turnstile 即可注册，注册后每日签到前三天每天至少 $100（连签递增 + 用满 $100 返 $50 + 战甲补给箱）。",
-      "subtitle": "Sub2API v0.2.29 · Codex 专精已上 gpt-6.3-astra / gpt-6.1-sol，前三天签到日均 ≥$100 不降智",
-      "remarks": "Codex 需配置 wire_api = \"responses\"；勿传敏感/公司机密代码（条款含数据加工授权）",
+      "recommendReason": "支持高达 40 并发的 Codex 专属公益站（jarvisai.to），基于最新版 Sub2API v0.2.29 运行，多 Agent 并发任务稳如磐石、原生 Responses（/v1/responses）及 Anthropic（/v1/messages）直出不降智！已开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol（单会话 27 万上下文），主流邮箱 + Turnstile 注册，前三天签到每天至少 $100（连签递增 + 用满 $100 返 $50 + 战甲补给箱）。",
+      "subtitle": "40 并发稳态架构 · Sub2API v0.2.29 Codex 专精，满血 gpt-6.3-astra 日均签到 ≥$100",
+      "remarks": "支持 40 并发；Codex 需配置 wire_api = \"responses\"；勿传敏感/公司机密代码（条款含数据加工授权）",
       "panel": "sub2api",
       "credits": {
         "signup": null,
         "invite": null,
         "dailyCheckin": 100,
-        "dailyNote": "前三天签到每天至少 $100（连签递增 + 满百返 $50 + 补给箱）",
+        "dailyNote": "40 并发 · 前三天签到每天至少 $100（连签递增 + 满百返 $50 + 补给箱）",
         "approx": true,
         "unit": "usd",
-        "note": "新账号初始余额为 $0，注册后前往左侧「签到 · 战甲补给」（https://jarvisai.to/perks/）签到即可马上到账，新注册前三天每天至少 $100，并支持每满 $100 返 $50 与战甲补给箱。"
+        "note": "支持 40 并发；新账号初始余额为 $0，注册后前往左侧「签到 · 战甲补给」（https://jarvisai.to/perks/）签到即可马上到账，新注册前三天每天至少 $100，并支持每满 $100 返 $50 与战甲补给箱。"
       },
       "signupUrl": "https://jarvisai.to/register",
       "homeUrl": "https://jarvisai.to",
@@ -641,12 +641,12 @@
       "pricingApi": null,
       "wireApi": "responses",
       "mirrors": [],
-      "tags": ["Sub2API v0.2.29", "Codex 专精", "gpt-6.3-astra", "gpt-6.1-sol", "每日签到 ≥$100", "邮箱注册", "不降智"],
+      "tags": ["40并发", "Sub2API v0.2.29", "Codex 专精", "gpt-6.3-astra", "gpt-6.1-sol", "每日签到 ≥$100", "不降智"],
       "highlights": [
+        "40 并发超强承载力：支持高达 40 并发请求，跑多 Subagent 协作、并行代码重构或自动化评审不易触发并发限流与排队卡顿",
         "稳定长上下文体验：基于 Sub2API v0.2.29 专注 Codex 编程场景，单会话最高支持 27 万 tokens 上下文，支持 Codex >= 0.156.0 远程目录同步模型清单",
         "已上 gpt-6.3-astra + gpt-6.1-sol 满血不降智：官方频道确认开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol，原生 Responses 接口直出不降智",
-        "高频开发续航足：新注册前三天每天签到至少 $100（连签越多额度越高），另享每用满 $100 返 $50（每日最多 10 次）与战甲补给箱（单日用满 $50 / $200 / $500 领箱，可攒不过期）",
-        "新手配置简单：支持 16 种常用主流邮箱 + Turnstile 注册（免老 GitHub 号），官方使用教程页（jarvisai.to/guide/）提供 Codex CLI 一键配置导出"
+        "高频开发续航足：新注册前三天每天签到至少 $100（连签越多额度越高），另享每用满 $100 返 $50（每日最多 10 次）与战甲补给箱（单日用满 $50 / $200 / $500 领箱，可攒不过期）"
       ],
       "endpoints": {
         "anthropic": "https://jarvisai.to",

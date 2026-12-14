@@ -24,7 +24,7 @@ Curated selection of 9 reliable, responsive, full-strength AI coding API relays 
 | [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://openminds.one/register?aff=35U385GAKGWL) | **See dashboard**<br><sub>Daily claim resets 00:00 UTC+8; 16:00 &amp; 20:00 permanent codes ($50-$200)</sub> | **gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）** | Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring &amp; transparent TG status alerts — now serving full-strength non-degraded gpt-6.3-astra plus gpt-6.1-sol and gpt-6-astra, with daily 00:00 UTC+8 claimable credits and 16:00/20:00 permanent promo codes. |
 | [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>Any email · 1 invite to unlock (alt email works)</sub> | [**Open &amp; Register →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | **See dashboard**<br><sub>See dashboard</sub> | **Claude 系列 · GPT 系列 · 主流国模** | Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT &amp; top Chinese models across /v1/messages, /v1/chat/completions &amp; /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy). |
 | [**KEY RUO**](https://t.me/+_fSRiV7A5mA1Yzdh)<br><sub>TG group + LinuxDO or email signup (no captcha)</sub> | [**Open &amp; Register →**](https://t.me/+_fSRiV7A5mA1Yzdh) | **See dashboard**<br><sub>Promo codes distributed in the official TG group</sub> | **gpt-6.3-astra（6.3 astra）** | Sub2API v0.2.29 gateway with separated console (keyruo.com) and API endpoint (api.keyruo.com), backed by an 8,800+ member Telegram community — serving full-strength non-degraded gpt-6.3-astra with LinuxDO OAuth &amp; captcha-free signup. |
-| [**贾维斯公益站**](https://jarvisai.to/register?aff=5PURTZSNGRS5)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://jarvisai.to/register?aff=5PURTZSNGRS5) | **≈$100**<br><sub>≈$100/day · Daily check-in</sub> | **gpt-6.3-astra · gpt-6.1-sol** | Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in &gt;=$100 for first 3 days, plus $50 cashback per $100 used and supply crates. |
+| [**贾维斯公益站**](https://jarvisai.to/register?aff=5PURTZSNGRS5)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://jarvisai.to/register?aff=5PURTZSNGRS5) | **≈$100**<br><sub>≈$100/day · Daily check-in</sub> | **gpt-6.3-astra · gpt-6.1-sol** | 40-concurrency Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in &gt;=$100 for first 3 days, plus $50 cashback per $100 used and supply crates. |
 
 **Combined first-day USD credits across 4 open providers: $1775.**
 
@@ -230,15 +230,15 @@ Console: https://keyruo.com; dedicated API gateway: https://api.keyruo.com (/v1 
 - OpenAI Base URL: `https://api.keyruo.com/v1`
 ## 贾维斯公益站
 
-> **Stability & Model Highlights:** Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in >=$100 for first 3 days, plus $50 cashback per $100 used and supply crates.
+> **Stability & Model Highlights:** 40-concurrency Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in >=$100 for first 3 days, plus $50 cashback per $100 used and supply crates.
 
-- **Best For:** Codex-dedicated full-strength gpt-6.3-astra & >=$100/day check-ins | **Threshold:** Mainstream email + Turnstile signup
+- **Best For:** 40 concurrency · Codex full-strength gpt-6.3-astra & >=$100/day | **Threshold:** Mainstream email + Turnstile signup
 - **First-day credits:** ≈$100
 - **Daily renewal:** ≈$100/day · Daily check-in
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · gpt-6.1-sol
 - **Snapshot updated:** 2026-12-14 07:14 UTC
-- **Notes:** Codex wire_api="responses"; gpt-6.3-astra & gpt-6.1-sol; public/non-confidential code only
+- **Notes:** 40 concurrency; Codex wire_api="responses"; public/non-confidential code only
 
 [Open & Register](https://jarvisai.to/register?aff=5PURTZSNGRS5) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/jarvisai/)
 
@@ -248,7 +248,7 @@ Register via the direct link using a whitelisted mainstream email (16 supported 
 
 ### Key Caveats
 
-Requires wire_api = "responses" (Codex >= 0.156.0). Terms include data-processing/training authorization—do NOT send confidential code or secrets. One account per user.
+Up to 40 concurrent requests supported. Requires wire_api = "responses" (Codex >= 0.156.0). Terms include data-processing/training authorization—do NOT send confidential code or secrets. One account per user.
 
 - Anthropic Base URL: `https://jarvisai.to`
 - OpenAI Base URL: `https://jarvisai.to/v1`

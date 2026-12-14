@@ -37,7 +37,7 @@
 - **已上 gpt-6.3-astra · GPT-6 全系列每日免费领额度 → [OpenMinds](https://openminds.one/register?aff=35U385GAKGWL)**：基于 Sub2API 架构稳态运行，自带节点通道监控与官方 TG 频道（t.me/openminds_one）实时状态播报；支持主流常用邮箱直接注册（免老 GitHub 号），现已上线 gpt-6.3-astra（6.3 astra）及 gpt-6.1-sol、gpt-6-astra 全系列原生满血直出不降智，每天 0 点恢复免费额度，另有 16:00 与 20:00 永久额度福利码。
 - **Claude + GPT + 国模全覆盖 · 邀 1 人即可激活（可小号通过） → [agi (zyxzy)](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)**：基于 Sub2API v0.2.28 架构稳态运行，内置 60 秒级节点通道监控保障链路稳定；核心主打同时提供 Claude、GPT 与主流国模（国产大模型），全路由（/v1/messages、/v1/chat/completions、/v1/responses）原生直出不降智！站内激活门槛为邀请 1 人即可使用，由于支持任意邮箱免验证码直注，也可直接注册一个小号轻松通过门槛。
 - **已上 gpt-6.3-astra 满血不降智 · 近九千人 TG 大群公益网关 → [KEY RUO](https://t.me/+_fSRiV7A5mA1Yzdh)**：基于最新版 Sub2API v0.2.29 架构运行，控制台（keyruo.com）与独立 API 网关（api.keyruo.com）双域名分离且开启 60 秒通道监控，背靠 8800+ 人活跃 TG 公益群（keyruo公益）；现已上线 gpt-6.3-astra（6.3 astra）全系列原生双协议满血不降智，支持免邮箱验证与 LinuxDO 快速注册，进群领码即用。
-- **Codex 专属满血 gpt-6.3-astra · 前三天每日至少 $100 + 补给箱 → [贾维斯公益站](https://jarvisai.to/register?aff=5PURTZSNGRS5)**：基于最新版 Sub2API v0.2.29 运行的 Codex 专属公益站（jarvisai.to），原生支持 Responses 接口（/v1/responses）及 Anthropic（/v1/messages）直出不降智！现已开放 gpt-6.3-astra（含 6.3 astra）与 gpt-6.1-sol（单会话最高支持 27 万上下文），主流邮箱 + Turnstile 即可注册，注册后每日签到前三天每天至少 $100（连签递增 + 用满 $100 返 $50 + 战甲补给箱）。
+- **40 并发 Codex 专属满血 gpt-6.3-astra · 前三天每日至少 $100 + 补给箱 → [贾维斯公益站](https://jarvisai.to/register?aff=5PURTZSNGRS5)**：支持高达 40 并发的 Codex 专属公益站（jarvisai.to），基于最新版 Sub2API v0.2.29 运行，多 Agent 并发任务稳如磐石、原生 Responses（/v1/responses）及 Anthropic（/v1/messages）直出不降智！已开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol（单会话 27 万上下文），主流邮箱 + Turnstile 注册，前三天签到每天至少 $100（连签递增 + 用满 $100 返 $50 + 战甲补给箱）。
 
 ## 🚀 精选站点总览
 
@@ -51,7 +51,7 @@
 | 🟢 [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>常用邮箱 + Turnstile 注册</sub> | [**立即直达 →**](https://openminds.one/register?aff=35U385GAKGWL) | 每日免费领额度<br><sub>每日 0 点刷新免费额度 · 16:00/20:00 频道发 $50~$200 永久福利码</sub> | Anthropic<br>OpenAI | **gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）** | 每日 0 点恢复 + 双时段永久码 · 满血 gpt-6.3-astra |
 | 🟢 [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>任意邮箱直注 · 邀 1 人解锁（可用小号自邀）</sub> | [**立即直达 →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | 邀 1 人激活（可小号）<br><sub>—</sub> | Anthropic<br>OpenAI | **Claude 系列 · GPT 系列 · 主流国模** | 覆盖 Claude / GPT / 国模不降智 · 邀 1 人可小号激活 |
 | 🟢 [**KEY RUO**](https://t.me/+_fSRiV7A5mA1Yzdh)<br><sub>TG 进群 / LinuxDO 免邮箱验证</sub> | [**立即直达 →**](https://t.me/+_fSRiV7A5mA1Yzdh) | gpt-6.3-astra 公益<br><sub>TG 群内领兑换码 · 支持后台兑换</sub> | Anthropic<br>OpenAI | **gpt-6.3-astra（6.3 astra）** | Sub2API v0.2.29 双域分离 · 满血 gpt-6.3-astra · 大群稳态 |
-| 🟢 [**贾维斯公益站**](https://jarvisai.to/register?aff=5PURTZSNGRS5)<br><sub>主流邮箱 + Turnstile 注册</sub> | [**立即直达 →**](https://jarvisai.to/register?aff=5PURTZSNGRS5) | **≈$100**<br><sub>≈$100/天</sub> | Anthropic<br>OpenAI | **gpt-6.3-astra · gpt-6.1-sol** | Sub2API v0.2.29 · 满血 gpt-6.3-astra / gpt-6.1-sol · 签领≥$100/天 |
+| 🟢 [**贾维斯公益站**](https://jarvisai.to/register?aff=5PURTZSNGRS5)<br><sub>主流邮箱 + Turnstile 注册</sub> | [**立即直达 →**](https://jarvisai.to/register?aff=5PURTZSNGRS5) | **≈$100**<br><sub>≈$100/天</sub> | Anthropic<br>OpenAI | **gpt-6.3-astra · gpt-6.1-sol** | 40 并发超稳不排队 · 满血 gpt-6.3-astra / gpt-6.1-sol · 签领≥$100/天 |
 
 > 4 个美元口径可注册站合计首日约 **$1775** 免费额度。
 
@@ -522,15 +522,15 @@ wire_api = "chat"
 
 ### 🟢 贾维斯公益站 · ⭐ 首推
 
-> **推荐理由**：基于最新版 Sub2API v0.2.29 运行的 Codex 专属公益站（jarvisai.to），原生支持 Responses 接口（/v1/responses）及 Anthropic（/v1/messages）直出不降智！现已开放 gpt-6.3-astra（含 6.3 astra）与 gpt-6.1-sol（单会话最高支持 27 万上下文），主流邮箱 + Turnstile 即可注册，注册后每日签到前三天每天至少 $100（连签递增 + 用满 $100 返 $50 + 战甲补给箱）。
-> **适合场景**：Codex 专属满血 gpt-6.3-astra · 前三天每日至少 $100 + 补给箱 ｜ **门槛**：主流邮箱 + Turnstile 注册
+> **推荐理由**：支持高达 40 并发的 Codex 专属公益站（jarvisai.to），基于最新版 Sub2API v0.2.29 运行，多 Agent 并发任务稳如磐石、原生 Responses（/v1/responses）及 Anthropic（/v1/messages）直出不降智！已开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol（单会话 27 万上下文），主流邮箱 + Turnstile 注册，前三天签到每天至少 $100（连签递增 + 用满 $100 返 $50 + 战甲补给箱）。
+> **适合场景**：40 并发 Codex 专属满血 gpt-6.3-astra · 前三天每日至少 $100 + 补给箱 ｜ **门槛**：主流邮箱 + Turnstile 注册
 
 <a href="https://jarvisai.to/register?aff=5PURTZSNGRS5"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E8%B4%BE%E7%BB%B4%E6%96%AF%E5%85%AC%E7%9B%8A%E7%AB%99-brightgreen?style=for-the-badge" alt="注册 贾维斯公益站"></a>
 
+- 40 并发超强承载力：支持高达 40 并发请求，跑多 Subagent 协作、并行代码重构或自动化评审不易触发并发限流与排队卡顿
 - 稳定长上下文体验：基于 Sub2API v0.2.29 专注 Codex 编程场景，单会话最高支持 27 万 tokens 上下文，支持 Codex >= 0.156.0 远程目录同步模型清单
 - 已上 gpt-6.3-astra + gpt-6.1-sol 满血不降智：官方频道确认开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol，原生 Responses 接口直出不降智
 - 高频开发续航足：新注册前三天每天签到至少 $100（连签越多额度越高），另享每用满 $100 返 $50（每日最多 10 次）与战甲补给箱（单日用满 $50 / $200 / $500 领箱，可攒不过期）
-- 新手配置简单：支持 16 种常用主流邮箱 + Turnstile 注册（免老 GitHub 号），官方使用教程页（jarvisai.to/guide/）提供 Codex CLI 一键配置导出
 
 **额度**：首日 **≈$100**（首签 ≈$100） · 之后每天 **≈$100/天**
 
