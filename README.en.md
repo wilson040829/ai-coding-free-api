@@ -4,13 +4,13 @@
 
 Verified Uptime · Authentic Multi-Model Coverage · Full-Strength Quality — Curated Free API Gateways for Claude Code, Codex & Cursor
 
-[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 TeleAgent（电信星辰）**](https://agent.teleai.com.cn/s/ZQFLRTNKD5) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [**👉 Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [**👉 OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL) · [**👉 agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) · [**👉 KEY RUO**](https://t.me/+_fSRiV7A5mA1Yzdh) · [**👉 贾维斯公益站**](https://jarvisai.to/register?aff=5PURTZSNGRS5)
+[**👉 AgentRouter**](https://agentrouter.org/register?aff=rk8f) · [**👉 TeleAgent（电信星辰）**](https://agent.teleai.com.cn/s/ZQFLRTNKD5) · [**👉 星驰管家**](https://t.me/xingchi66bot?start=inv_6063051512) · [**👉 OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [**👉 Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [**👉 OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL) · [**👉 KEY RUO**](https://t.me/+_fSRiV7A5mA1Yzdh) · [**👉 贾维斯公益站**](https://jarvisai.to/register?aff=5PURTZSNGRS5)
 
 [Live Website](https://wilson040829.github.io/ai-coding-free-api/en/) · [GitHub Repo](https://github.com/wilson040829/ai-coding-free-api)
 
-Curated selection of 9 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
+Curated selection of 8 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
 
-**Snapshot updated:** 2026-12-14 07:17 UTC
+**Snapshot updated:** 2026-12-14 11:46 UTC
 
 ## Verified Providers
 
@@ -22,7 +22,6 @@ Curated selection of 9 reliable, responsive, full-strength AI coding API relays 
 | [**OmniAI**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS)<br><sub>Direct web registration (no tasks)</sub> | [**Open &amp; Register →**](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) | **See dashboard**<br><sub>Daily credit codes at invite.omniai.cc</sub> | **gpt-6.3-astra · GPT-6 系列** | Stable Sub2API gateway (sub.omniai.cc) — no promo tasks needed; register directly via the portal link for unlimited full-strength, non-degraded gpt-6.3-astra &amp; GPT-6 series API plus daily credit codes at invite.omniai.cc. |
 | [**Happy Code**](https://happycodeai.com/register?aff=HK4PXXM9VJN9)<br><sub>Email verification signup (no GitHub age limit)</sub> | [**Open &amp; Register →**](https://happycodeai.com/register?aff=HK4PXXM9VJN9) | **See dashboard**<br><sub>See dashboard</sub> | **登录后于控制台查看可用模型** | Sub2API platform with separated web console (happycodeai.com) and API gateway (happycodeapi.com) — email verification signup, full-strength Anthropic &amp; OpenAI pass-through. |
 | [**OpenMinds**](https://openminds.one/register?aff=35U385GAKGWL)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://openminds.one/register?aff=35U385GAKGWL) | **See dashboard**<br><sub>Daily claim resets 00:00 UTC+8; 16:00 &amp; 20:00 permanent codes ($50-$200)</sub> | **gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）** | Sub2API v0.2.26 gateway (openminds.one) with live channel monitoring &amp; transparent TG status alerts — now serving full-strength non-degraded gpt-6.3-astra plus gpt-6.1-sol and gpt-6-astra, with daily 00:00 UTC+8 claimable credits and 16:00/20:00 permanent promo codes. |
-| [**agi (zyxzy)**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R)<br><sub>Any email · 1 invite to unlock (alt email works)</sub> | [**Open &amp; Register →**](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) | **See dashboard**<br><sub>See dashboard</sub> | **Claude 系列 · GPT 系列 · 主流国模** | Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT &amp; top Chinese models across /v1/messages, /v1/chat/completions &amp; /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy). |
 | [**KEY RUO**](https://t.me/+_fSRiV7A5mA1Yzdh)<br><sub>TG group + LinuxDO or email signup (no captcha)</sub> | [**Open &amp; Register →**](https://t.me/+_fSRiV7A5mA1Yzdh) | **See dashboard**<br><sub>Promo codes distributed in the official TG group</sub> | **gpt-6.3-astra（6.3 astra）** | Sub2API v0.2.29 gateway with separated console (keyruo.com) and API endpoint (api.keyruo.com), backed by an 8,800+ member Telegram community — serving full-strength non-degraded gpt-6.3-astra with LinuxDO OAuth &amp; captcha-free signup. |
 | [**贾维斯公益站**](https://jarvisai.to/register?aff=5PURTZSNGRS5)<br><sub>Mainstream email + Turnstile signup</sub> | [**Open &amp; Register →**](https://jarvisai.to/register?aff=5PURTZSNGRS5) | **≈$100**<br><sub>≈$100/day · Daily check-in</sub> | **gpt-6.3-astra · gpt-6.1-sol** | 40-concurrency Sub2API v0.2.29 Codex-focused gateway (jarvisai.to) supporting full-strength gpt-6.3-astra and gpt-6.1-sol (270K context), daily check-in &gt;=$100 for first 3 days, plus $50 cashback per $100 used and supply crates. |
 
@@ -72,7 +71,7 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - **Daily renewal:** 3,000 credits (≈$500 · 1-month validity) · ultra-low multiplier
 - **Status:** Reachable
 - **Available Models:** qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模
-- **Snapshot updated:** 2026-12-14 07:17 UTC
+- **Snapshot updated:** 2026-12-14 11:45 UTC
 - **Notes:** China Telecom official; ≈$500 (3,000 credits), ultra-low burn rate, optional OSS proxy
 
 [Open & Register](https://agent.teleai.com.cn/s/ZQFLRTNKD5) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/teleagent/)
@@ -95,7 +94,7 @@ Features top Chinese models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek) at an 
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · GPT6a
-- **Snapshot updated:** 2026-12-14 07:17 UTC
+- **Snapshot updated:** 2026-12-14 11:45 UTC
 - **Notes:** 0.25x multiplier; full-strength gpt-6.3-astra & GPT6a
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -117,7 +116,7 @@ Now serves full-strength non-degraded gpt-6.3-astra alongside GPT6a at 0.25x; AP
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · GPT-6 系列
-- **Snapshot updated:** 2026-12-14 07:17 UTC
+- **Snapshot updated:** 2026-12-14 11:45 UTC
 - **Notes:** Unlimited full-strength gpt-6.3-astra; daily codes at invite.omniai.cc
 
 [Open & Register](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
@@ -141,7 +140,7 @@ Supports full-strength gpt-6.3-astra & GPT-6 series. Console: https://sub.omniai
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** 登录后于控制台查看可用模型
-- **Snapshot updated:** 2026-12-14 07:17 UTC
+- **Snapshot updated:** 2026-12-14 11:46 UTC
 - **Notes:** Console happycodeai.com; API gateway happycodeapi.com; check dashboard after login
 
 [Open & Register](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/happycode/)
@@ -165,7 +164,7 @@ Keep domains distinct: manage keys at https://happycodeai.com, and configure API
 - **Daily renewal:** Daily claim resets 00:00 UTC+8; 16:00 & 20:00 permanent codes ($50-$200)
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）
-- **Snapshot updated:** 2026-12-14 07:17 UTC
+- **Snapshot updated:** 2026-12-14 11:45 UTC
 - **Notes:** Full-strength gpt-6.3-astra; daily reset & permanent codes on t.me/openminds_one
 
 [Open & Register](https://openminds.one/register?aff=35U385GAKGWL) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/openminds/)
@@ -180,30 +179,6 @@ Live models include full-strength non-degraded gpt-6.3-astra, gpt-6.1-sol, and g
 
 - Anthropic Base URL: `https://openminds.one`
 - OpenAI Base URL: `https://openminds.one/v1`
-## agi (zyxzy)
-
-> **Stability & Model Highlights:** Sub2API v0.2.28 gateway (agi.zyxzy.top) with 60s channel monitoring — full-strength Claude, GPT & top Chinese models across /v1/messages, /v1/chat/completions & /v1/responses. Unlocks with 1 invite (captcha-free any-email signup makes using an alt email easy).
-
-- **Best For:** Claude + GPT + Chinese models · 1-invite unlock | **Threshold:** Any email · 1 invite to unlock (alt email works)
-- **First-day credits:** See dashboard
-- **Daily renewal:** See dashboard
-- **Status:** Reachable
-- **Available Models:** Claude 系列 · GPT 系列 · 主流国模
-- **Snapshot updated:** 2026-12-10 06:04 UTC
-- **Notes:** Claude, GPT & Chinese models; 1-invite unlock (captcha-free alt email works)
-
-[Open & Register](https://agi.zyxzy.top/register?aff=VAVJQMM6L33R) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/agizyx/)
-
-### Onboarding Requirements
-
-Register via the direct link on https://agi.zyxzy.top with any email (no domain limit or captcha), then satisfy the 1-invite requirement (a secondary email account works easily) to unlock access.
-
-### Key Caveats
-
-Supports Claude, GPT, and Chinese models; check the dashboard at https://agi.zyxzy.top after unlocking for exact model IDs and quota details. Backup QQ group: 1131920144.
-
-- Anthropic Base URL: `https://agi.zyxzy.top`
-- OpenAI Base URL: `https://agi.zyxzy.top/v1`
 ## KEY RUO
 
 > **Stability & Model Highlights:** Sub2API v0.2.29 gateway with separated console (keyruo.com) and API endpoint (api.keyruo.com), backed by an 8,800+ member Telegram community — serving full-strength non-degraded gpt-6.3-astra with LinuxDO OAuth & captcha-free signup.
@@ -213,7 +188,7 @@ Supports Claude, GPT, and Chinese models; check the dashboard at https://agi.zyx
 - **Daily renewal:** Promo codes distributed in the official TG group
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra（6.3 astra）
-- **Snapshot updated:** 2026-12-14 07:17 UTC
+- **Snapshot updated:** 2026-12-14 11:45 UTC
 - **Notes:** Separated gateway api.keyruo.com; full-strength gpt-6.3-astra
 
 [Open & Register](https://t.me/+_fSRiV7A5mA1Yzdh) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/keyruo/)
@@ -237,7 +212,7 @@ Console: https://keyruo.com; dedicated API gateway: https://api.keyruo.com (/v1 
 - **Daily renewal:** ≈$100/day · Daily check-in
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · gpt-6.1-sol
-- **Snapshot updated:** 2026-12-14 07:17 UTC
+- **Snapshot updated:** 2026-12-14 11:45 UTC
 - **Notes:** 40 concurrency; Codex wire_api="responses"; public/non-confidential code only
 
 [Open & Register](https://jarvisai.to/register?aff=5PURTZSNGRS5) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/jarvisai/)
