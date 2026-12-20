@@ -10,7 +10,7 @@ Verified Uptime · Authentic Multi-Model Coverage · Full-Strength Quality — C
 
 Curated selection of 8 reliable, responsive, full-strength AI coding API relays with transparent live model tracking and zero watered-down responses.
 
-**Snapshot updated:** 2026-12-19 21:23 UTC
+**Snapshot updated:** 2026-12-20 05:07 UTC
 
 ## Verified Providers
 
@@ -71,7 +71,7 @@ Claude Opus 5.5 is temporarily limited/offline per site notices; deepseek-v4.1-f
 - **Daily renewal:** 3,000 credits (≈$500 · 1-month validity) · ultra-low multiplier
 - **Status:** Reachable
 - **Available Models:** qwen4-max · kimi-k3.1-pro · glm-5.4 · DeepSeek 等顶级国模
-- **Snapshot updated:** 2026-12-19 21:22 UTC
+- **Snapshot updated:** 2026-12-20 05:07 UTC
 - **Notes:** China Telecom official; ≈$500 (3,000 credits), ultra-low burn rate, optional OSS proxy
 
 [Open & Register](https://agent.teleai.com.cn/s/ZQFLRTNKD5) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/teleagent/)
@@ -94,7 +94,7 @@ Features top Chinese models (qwen4-max, kimi-k3.1-pro, glm-5.4, DeepSeek) at an 
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · GPT6a
-- **Snapshot updated:** 2026-12-19 21:22 UTC
+- **Snapshot updated:** 2026-12-20 05:07 UTC
 - **Notes:** 0.25x multiplier; full-strength gpt-6.3-astra & GPT6a
 
 [Open & Register](https://t.me/xingchi66bot?start=inv_6063051512) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/xingchi/)
@@ -116,7 +116,7 @@ Now serves full-strength non-degraded gpt-6.3-astra alongside GPT6a at 0.25x; AP
 - **Daily renewal:** Daily credit codes at invite.omniai.cc
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · GPT-6 系列
-- **Snapshot updated:** 2026-12-19 21:22 UTC
+- **Snapshot updated:** 2026-12-20 05:07 UTC
 - **Notes:** Unlimited full-strength gpt-6.3-astra; daily codes at invite.omniai.cc
 
 [Open & Register](https://sub.omniai.cc/register?aff=V9AGL7BASCUS) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/omniai/)
@@ -140,7 +140,7 @@ Supports full-strength gpt-6.3-astra & GPT-6 series. Console: https://sub.omniai
 - **Daily renewal:** See dashboard
 - **Status:** Reachable
 - **Available Models:** 登录后于控制台查看可用模型
-- **Snapshot updated:** 2026-12-19 21:22 UTC
+- **Snapshot updated:** 2026-12-20 05:07 UTC
 - **Notes:** Console happycodeai.com; API gateway happycodeapi.com; check dashboard after login
 
 [Open & Register](https://happycodeai.com/register?aff=HK4PXXM9VJN9) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/happycode/)
@@ -164,7 +164,7 @@ Keep domains distinct: manage keys at https://happycodeai.com, and configure API
 - **Daily renewal:** Daily claim resets 00:00 UTC+8; 16:00 & 20:00 permanent codes ($50-$200)
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · gpt-6.1-sol · gpt-6-astra（GPT 全系列）
-- **Snapshot updated:** 2026-12-19 21:22 UTC
+- **Snapshot updated:** 2026-12-20 05:07 UTC
 - **Notes:** Full-strength gpt-6.3-astra; daily reset & permanent codes on t.me/openminds_one
 
 [Open & Register](https://openminds.one/register?aff=35U385GAKGWL) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/openminds/)
@@ -188,7 +188,7 @@ Live models include full-strength non-degraded gpt-6.3-astra, gpt-6.1-sol, and g
 - **Daily renewal:** Promo codes distributed in the official TG group
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra（6.3 astra）
-- **Snapshot updated:** 2026-12-19 21:22 UTC
+- **Snapshot updated:** 2026-12-20 05:07 UTC
 - **Notes:** Separated gateway api.keyruo.com; full-strength gpt-6.3-astra
 
 [Open & Register](https://t.me/+_fSRiV7A5mA1Yzdh) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/keyruo/)
@@ -212,7 +212,7 @@ Console: https://keyruo.com; dedicated API gateway: https://api.keyruo.com (/v1 
 - **Daily renewal:** ≈$100/day · Daily check-in
 - **Status:** Reachable
 - **Available Models:** gpt-6.3-astra · gpt-6.1-sol
-- **Snapshot updated:** 2026-12-19 21:22 UTC
+- **Snapshot updated:** 2026-12-20 05:07 UTC
 - **Notes:** 40 concurrency; Codex wire_api="responses"; public/non-confidential code only
 
 [Open & Register](https://jarvisai.to/register?aff=5PURTZSNGRS5) · [Details](https://wilson040829.github.io/ai-coding-free-api/en/sites/jarvisai/)
