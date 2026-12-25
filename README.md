@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%A5%E9%80%89%E5%8F%AF%E7%94%A8-8%20%E7%AB%99-blue" alt="严选可用">
   <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%9C%A8%E7%BA%BF-8%2F8-brightgreen" alt="实测在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E6%9C%80%E9%AB%98-%241000-success" alt="首日最高">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--25%2013.53%20UTC-informational" alt="最近测活">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%B5%8B%E6%B4%BB-2026--12--25%2022.59%20UTC-informational" alt="最近测活">
 </p>
 
 <p align="center">
@@ -131,7 +131,7 @@ wire_api = "chat"
 | `gemini-4-neon` | 2 | $4 | $20 | gemini / openai |
 | `gemini-4-neon1` | 0.5 | $1 | $1 | gemini / openai |
 
-**实时探测**：延迟 317 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
+**实时探测**：延迟 277 ms · 开放注册 — · 每日签到 —（沿用 2026-11-26 09:21 UTC 快照）
 
 **备用入口**
 - 大陆高速备用入口：https://ps.air-outer.com/register?aff=rk8f
@@ -174,7 +174,7 @@ wire_api = "chat"
 
 > 重点提供 qwen4-max、kimi-k3.1-pro、glm-5.4、DeepSeek 等顶级国产旗舰模型，且积分扣除倍率极低；通过直达入口完成首次有效对话/任务即可获得 3,000 积分（约合 $500 额度，1 个月有效）。
 
-**实时探测**：延迟 1817 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1541 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -211,7 +211,7 @@ wire_api = "chat"
 
 > 已上线 gpt-6.3-astra（6.3 astra）并继续支持 GPT6a，满血不降智，倍率 0.25，额度充足。完整模型列表与实时调用 ID 请在机器人菜单内查看。
 
-**实时探测**：延迟 1203 ms · 开放注册 — · 每日签到 —
+**实时探测**：延迟 1229 ms · 开放注册 — · 每日签到 —
 
 </details>
 
@@ -270,7 +270,7 @@ wire_api = "chat"
 
 > 已上线 gpt-6.3-astra（6.3 astra）及 GPT-6 系列模型，实测满血不降智；具体可用模型 ID 与分组权限请登录 https://sub.omniai.cc 控制台确认。
 
-**实时探测**：延迟 1127 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 852 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -330,7 +330,7 @@ wire_api = "chat"
 
 > 支持 Anthropic 与 OpenAI 双协议接入，客户端 Base URL 请填写独立网关 https://happycodeapi.com；具体可用模型 ID 与配额请登录后在 https://happycodeai.com 控制台确认。
 
-**实时探测**：延迟 1255 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 897 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -391,7 +391,7 @@ wire_api = "chat"
 
 > 已上线 gpt-6.3-astra（6.3 astra）并覆盖 gpt-6.1-sol、gpt-6-astra 等 GPT-6 全系列，满血不降智，原生适配 Codex CLI、Claude Code 与 Gemini CLI 编程使用。
 
-**实时探测**：延迟 1094 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 927 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -451,7 +451,7 @@ wire_api = "chat"
 
 > 已上线 gpt-6.3-astra（6.3 astra）并支持 Anthropic / OpenAI / Responses 全路由直连不降智；API Base URL 请配置独立网关 https://api.keyruo.com，完整可用模型列表请登录后于控制台查看。
 
-**实时探测**：延迟 1784 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 941 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -513,7 +513,7 @@ wire_api = "responses"
 
 > 当前官方确认开放 gpt-6.3-astra（6.3 astra）与 gpt-6.1-sol，专精 Codex CLI / 桌面端 / VS Code 插件（须设置 wire_api = "responses"，建议配置 model_auto_compact_token_limit = 250000）。
 
-**实时探测**：延迟 1134 ms · 开放注册 ✅ · 每日签到 —
+**实时探测**：延迟 1018 ms · 开放注册 ✅ · 每日签到 —
 
 </details>
 
@@ -521,7 +521,7 @@ wire_api = "responses"
 
 ## 🔔 自动更新与订阅
 
-GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 75 次快照，覆盖约 29.2 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
+GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 76 次快照，覆盖约 29.6 天）。点右上角 **Watch → Custom → Releases** 或订阅 [Atom Feed](https://wilson040829.github.io/ai-coding-free-api/feed.xml) 可接收重要变动提醒。
 
 最近变动：
 - `2026-12-14` 🆕 新收录 贾维斯公益站：每日签到 $100
